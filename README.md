@@ -65,6 +65,8 @@ python3 -m http.server 8000
 
 Building AI tools and teaching Italian are two sides of the same work for me: both are about breaking complex systems down into clear, usable steps that help people get real results. As an Italian tutor for adults on Preply and YouTube, I build automations and interactive web tools to improve how I teach, run my independent businesses, and share practical learning experiences at scale.
 
+**[Filosofia di ragionamento (diagramma a flusso)](https://mtascone92-boop.github.io/matteo-ai-portfolio/philosophy/)**
+
 ## Get in touch
 
 - YouTube: [Italian with Matteo](https://www.youtube.com/@SpeakItalianWithMatteo)
