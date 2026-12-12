@@ -1,0 +1,125 @@
+/* 3D Italian Lessons — Phase 1: layout & style (dark moonlight + warm gold) */
+:root{
+  --bg:#0b1020; --bg2:#121a33; --ink:#eef1fb; --muted:#a9b2cf;
+  --gold:#f2c46d; --gold2:#e6a93f; --moon:#dfe6f5; --card:rgba(255,255,255,.05);
+  --line:rgba(242,196,109,.25); --radius:22px;
+  --chalk:#f7f4ea; --board:#22382e; --wood:#8a5a33;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:radial-gradient(1200px 700px at 80% -10%,#24305a 0%,transparent 60%),linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);min-height:100vh;line-height:1.55;overflow-x:hidden}
+.sky{position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(1.2px 1.2px at 12% 18%,#fff8 50%,transparent 51%),radial-gradient(1px 1px at 32% 72%,#fff6 50%,transparent 51%),radial-gradient(1.4px 1.4px at 68% 12%,#fff9 50%,transparent 51%),radial-gradient(1px 1px at 84% 46%,#fff5 50%,transparent 51%),radial-gradient(1.2px 1.2px at 52% 38%,#fff6 50%,transparent 51%),radial-gradient(1px 1px at 92% 82%,#fff5 50%,transparent 51%),radial-gradient(1px 1px at 6% 62%,#fff5 50%,transparent 51%)}
+a{color:var(--gold)}
+h1,h2{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:.2em 0 .4em}
+h1{font-size:clamp(2.3rem,5vw,3.8rem);background:linear-gradient(90deg,#fff,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(1.6rem,3vw,2.3rem)}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;color:var(--gold);margin:0;font-weight:600}
+.lead{font-size:1.12rem;color:var(--muted);max-width:46ch}
+.muted{color:var(--muted)}
+main{max-width:1180px;margin:0 auto;padding:0 22px 40px}
+
+.topbar{max-width:1180px;margin:0 auto;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.back{text-decoration:none;font-weight:600;color:var(--ink);opacity:.9}
+.back:hover{color:var(--gold)}
+.toplinks{display:flex;gap:10px}
+.toplinks a{text-decoration:none;border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-size:.9rem}
+.toplinks a:hover{background:rgba(242,196,109,.12)}
+
+/* Hero */
+.hero{padding:18px 0 34px}
+.hero-copy{margin-bottom:22px}
+.hero-stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;align-items:start}
+.portrait{margin:0;position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 80px -30px #000,0 0 0 1px var(--line),0 0 90px -20px rgba(223,230,245,.35);will-change:transform;transform-style:preserve-3d}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
+.portrait figcaption{position:absolute;left:14px;right:14px;bottom:14px;padding:10px 14px;border-radius:14px;background:rgba(11,16,32,.72);backdrop-filter:blur(6px);font-family:Caveat,cursive;font-size:1.35rem;color:var(--gold)}
+.side{display:flex;flex-direction:column;gap:22px}
+
+/* Chalkboard (lavagna) */
+.chalkboard{position:relative;border-radius:16px;padding:14px;background:linear-gradient(135deg,#a06a3c,#7a4a26 45%,#9b6537);box-shadow:0 22px 50px -24px #000,inset 0 0 0 2px rgba(255,255,255,.08),inset 0 -3px 0 rgba(0,0,0,.25);transform:rotate(-1.2deg)}
+.chalk-surface{position:relative;border-radius:8px;padding:26px 24px 30px;min-height:170px;display:flex;flex-direction:column;justify-content:center;gap:10px;background:radial-gradient(120% 90% at 30% 20%,#2f4a3d 0%,var(--board) 55%,#1a2b23 100%);box-shadow:inset 0 0 40px rgba(0,0,0,.45);overflow:hidden}
+.chalk-surface::before{content:"";position:absolute;inset:0;opacity:.18;background:radial-gradient(60% 20% at 70% 70%,#fff3 0%,transparent 70%),radial-gradient(40% 14% at 25% 40%,#fff2 0%,transparent 70%);pointer-events:none}
+.chalk-line{margin:0;font-family:"Gochi Hand",Caveat,cursive;color:var(--chalk);text-shadow:0 0 1px #fff,0 0 6px rgba(255,255,255,.25);letter-spacing:.02em;position:relative}
+.chalk-main{font-size:clamp(1.55rem,3vw,2.15rem);line-height:1.15}
+.chalk-sub{font-size:clamp(1.15rem,2.2vw,1.5rem);color:#f6dd8f;opacity:.95}
+.chalk-sub::after{content:"";display:block;width:62%;height:3px;margin-top:6px;border-radius:3px;background:rgba(247,244,234,.55);filter:blur(.4px)}
+.chalk-doodle{position:absolute;right:18px;top:14px;color:#f6dd8f;font-size:1.4rem;opacity:.8}
+.chalk-tray{height:10px;margin:8px 10% 0;border-radius:4px;background:#6b4223;position:relative}
+.chalk-stick{position:absolute;left:18%;top:-5px;width:34px;height:8px;border-radius:4px;background:#fbf8ef;box-shadow:0 1px 2px #0006}
+/* chalk "writing" reveal, triggered by animations.js */
+.chalkboard.writing .chalk-line{clip-path:inset(0 100% 0 0)}
+.chalkboard.written .chalk-line{clip-path:inset(0 0 0 0);transition:clip-path 1.6s steps(28,end)}
+.chalkboard.written .chalk-sub{transition-delay:1.5s}
+
+/* Mascot + speech bubble */
+.mascot{display:grid;grid-template-columns:minmax(0,1fr) 230px;grid-template-areas:"bubble parrot" "name name";align-items:center;gap:6px 14px}
+.bubble{grid-area:bubble;position:relative;background:#fffaf0;color:#1d1b26;border-radius:22px;padding:16px 18px 30px;box-shadow:0 14px 40px -18px #000;transition:box-shadow .3s,transform .3s}
+.bubble::after{content:"";position:absolute;right:-12px;top:44%;border:12px solid transparent;border-left-color:#fffaf0;border-right:0}
+.bubble-text{margin:0;font-weight:600;font-size:1.05rem}
+.bubble.is-speaking{box-shadow:0 0 0 3px rgba(242,196,109,.55),0 0 36px rgba(242,196,109,.45),0 14px 40px -18px #000;animation:bubblePulse 1.2s ease-in-out infinite}
+@keyframes bubblePulse{50%{transform:scale(1.02)}}
+.talk-dots{position:absolute;left:18px;bottom:10px;display:flex;gap:6px}
+.talk-dots i{width:8px;height:8px;border-radius:50%;background:#e01e37;opacity:.25;transition:opacity .2s}
+.bubble.is-speaking .talk-dots i{opacity:1;animation:dot 1s ease-in-out infinite}
+.bubble.is-speaking .talk-dots i:nth-child(2){animation-delay:.15s;background:var(--gold2)}
+.bubble.is-speaking .talk-dots i:nth-child(3){animation-delay:.3s;background:#2f7de1}
+@keyframes dot{0%,100%{transform:translateY(0) scale(.8)}40%{transform:translateY(-6px) scale(1.15)}}
+.parrot-btn{grid-area:parrot;background:none;border:0;padding:0;cursor:pointer;border-radius:24px}
+.parrot-btn:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.parrot{width:100%;height:auto;display:block;overflow:visible;filter:drop-shadow(0 16px 20px rgba(0,0,0,.45))}
+.parrot .p-body{transform-origin:110px 222px}
+.parrot .p-head{transform-origin:104px 110px;transition:transform .25s}
+.parrot .p-beak-lower{transform-box:view-box;transform-origin:64px 92px}
+.parrot .p-lid{transform-box:view-box;transform-origin:88px 62px;transform:scaleY(0)}
+.parrot .p-wing{transform-box:view-box;transform-origin:138px 122px}
+.parrot.blink .p-lid{transform:scaleY(1);transition:transform .07s}
+.parrot.is-speaking .p-beak-lower{animation:chomp .22s ease-in-out infinite alternate}
+.parrot.is-speaking .p-head{animation:nod 1.1s ease-in-out infinite}
+.parrot-btn:hover .p-wing{animation:flap .5s ease-in-out 2}
+@keyframes chomp{from{transform:rotate(0)}to{transform:rotate(16deg)}}
+@keyframes nod{0%,100%{transform:rotate(0)}30%{transform:rotate(-4deg)}70%{transform:rotate(3deg)}}
+@keyframes flap{50%{transform:rotate(-14deg)}}
+.mascot-name{grid-area:name;margin:0;text-align:right;color:var(--muted);font-size:.9rem}
+.mascot-name span{color:var(--gold)}
+
+/* Lesson */
+.lesson{padding:30px 0}
+.lesson-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;align-items:stretch}
+.stage-wrap{position:relative}
+.stage{position:relative;height:440px;border-radius:var(--radius);overflow:hidden;background:radial-gradient(80% 80% at 70% 20%,#1d2850,#0b1020);box-shadow:0 0 0 1px var(--line),0 30px 70px -30px #000;cursor:grab;touch-action:none}
+.stage:active{cursor:grabbing}
+.stage canvas{display:block;width:100%;height:100%}
+.stage-fallback{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;color:var(--muted)}
+.stage-hint{margin:8px 4px 0;font-size:.85rem;color:var(--muted)}
+.lesson-panel{display:flex;flex-direction:column;gap:18px}
+.preps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.preps button,.pill,.listen{font:inherit;cursor:pointer;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);transition:background .2s,transform .15s,border-color .2s}
+.preps button{padding:14px 8px;font-family:Fraunces,serif;font-size:1.3rem;font-weight:700}
+.preps button:hover,.pill:hover,.listen:hover{background:rgba(242,196,109,.12);transform:translateY(-2px)}
+.preps button[aria-pressed="true"]{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#1d1b26;border-color:transparent}
+.example{flex:1;border-radius:var(--radius);padding:22px;background:var(--card);border:1px solid var(--line)}
+.ex-it{margin:0 0 6px;font-family:Fraunces,serif;font-size:1.6rem}
+.ex-en{margin:0 0 16px;color:var(--muted)}
+.listen{padding:10px 16px}
+
+/* Phrases */
+.phrases{padding:20px 0}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pill{padding:10px 18px;border-radius:999px}
+.pill.active{border-color:var(--gold);box-shadow:0 0 18px rgba(242,196,109,.35)}
+.voice-note{color:var(--muted);font-size:.85rem}
+
+.footer{max-width:1180px;margin:0 auto;padding:26px 22px 40px;display:flex;flex-wrap:wrap;gap:10px;color:var(--muted);border-top:1px solid rgba(255,255,255,.06)}
+
+@media (max-width:900px){
+  .hero-stage,.lesson-grid{grid-template-columns:1fr}
+  .portrait{max-width:520px;width:100%;margin:0 auto}
+  .stage{height:360px}
+}
+@media (max-width:520px){
+  .mascot{grid-template-columns:minmax(0,1fr) 140px}
+  .preps{grid-template-columns:repeat(3,1fr)}
+  .chalk-surface{padding:20px 16px 24px;min-height:140px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}

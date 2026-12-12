@@ -14,13 +14,11 @@ Self-publishing on Amazon KDP generates fragmented reports across marketplaces, 
 ### 3D Italian Lessons with Three.js
 Grammar concepts like spatial prepositions and everyday scenarios are often taught through static tables that learners struggle to internalize. This project brings Italian language lessons into interactive 3D web spaces built with Three.js, allowing students to explore objects, movement, and context visually right in the browser. It is designed primarily for adult learners — from pre-intermediate to advanced students — as well as curious visual learners who want a more engaging, intuitive way to grasp Italian structure and vocabulary. By pairing direct visual interaction with clear explanations, the lessons bridge the gap between textbook rules and real comprehension.
 
-![Three.js lesson: the word "Ciao" on a 3D cube](assets/threejs-lesson-2-ciao.svg)
+<img src="assets/matteo-moon.jpg" alt="Matteo Tascone — 3D Italian Lessons" width="320">
 
-*Lesson 2: a word placed on one face of a 3D object.*
+*Matteo, under the moon, with Pino the talking parrot: the new interactive lesson page.*
 
-<img src="assets/threejs-prepositions-mobile.svg" alt="Interactive 3D Italian prepositions lesson on mobile" width="320">
-
-*"Le preposizioni in 3D": tap a preposition (a, in, su, di, da, con, tra/fra), see the 3D scene, and read an Italian example with its English translation.*
+**[Open the interactive 3D Italian Lessons page](https://mtascone92-boop.github.io/matteo-ai-portfolio/lessons-3d/)**: tap an Italian preposition (su, in, sotto, vicino, davanti, tra), watch the glowing sphere move in a moonlit Three.js scene, and hear Pino read the sentence in a natural Italian voice.
 
 ## Tech
 
