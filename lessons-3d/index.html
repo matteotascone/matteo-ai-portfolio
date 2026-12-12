@@ -4,182 +4,194 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>3D Italian Lessons — Speak Italian with Matteo</title>
-  <meta name="description" content="Interactive 3D Italian lessons by Matteo Tascone: explore Italian prepositions in a moonlit Three.js scene, with a talking parrot mascot.">
-  <meta property="og:title" content="3D Italian Lessons — Speak Italian with Matteo">
-  <meta property="og:image" content="https://mtascone92-boop.github.io/matteo-ai-portfolio/assets/matteo-moon.jpg">
+  <meta name="description" content="Interactive Italian lessons by Matteo Tascone: lesson video, a talking avatar with natural Italian voice, and a 3D whiteboard for Italian prepositions.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Gochi+Hand&family=Caveat:wght@600&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Gochi+Hand&family=Caveat:wght@600&display=swap"></noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Kalam:wght@400;700&display=swap" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="sky" aria-hidden="true"></div>
-
   <header class="topbar">
-    <a class="back" href="../">← Matteo Tascone · Portfolio</a>
+    <a class="back" href="../">← Portfolio</a>
+    <div class="brand">
+      <span class="pino-badge" id="pinoBadge" title="Pino, la mascotte">
+        <svg class="pino" id="pino" viewBox="0 0 220 260" aria-hidden="true">
+            <defs>
+              <radialGradient id="pBody" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#ff5a5f"/><stop offset=".6" stop-color="#e01e37"/><stop offset="1" stop-color="#a5122a"/></radialGradient>
+              <linearGradient id="pWing" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e01e37"/><stop offset=".38" stop-color="#ffc93c"/><stop offset=".55" stop-color="#3fb27f"/><stop offset=".72" stop-color="#2f7de1"/><stop offset="1" stop-color="#1f4fb5"/></linearGradient>
+            </defs>
+            <rect x="20" y="222" width="180" height="14" rx="7" fill="#a87447"/>
+            <path d="M104 200 L92 258 L108 252 Z" fill="#2f7de1"/><path d="M114 200 L118 260 L130 250 Z" fill="#e01e37"/>
+            <g class="p-body">
+              <ellipse cx="110" cy="160" rx="52" ry="62" fill="url(#pBody)"/>
+              <g fill="#6b6b78"><ellipse cx="94" cy="222" rx="9" ry="6"/><ellipse cx="124" cy="222" rx="9" ry="6"/></g>
+              <path class="p-wing" d="M138 118 C172 128 176 182 150 214 C140 200 128 168 130 140 Z" fill="url(#pWing)"/>
+              <g class="p-head">
+                <circle cx="104" cy="78" r="46" fill="#e8283f"/>
+                <ellipse cx="86" cy="80" rx="24" ry="20" fill="#fff6ee"/>
+                <circle cx="88" cy="74" r="10" fill="#fff"/><circle cx="90" cy="74" r="7" fill="#1d1b26"/><circle cx="92.5" cy="71" r="2.6" fill="#fff"/>
+                <rect class="p-lid" x="76" y="62" width="24" height="24" rx="12" fill="#e8283f"/>
+                <ellipse cx="104" cy="94" rx="7" ry="4" fill="#ff9aa2" opacity=".7"/>
+                <path class="p-beak-lower" d="M58 92 C54 104 62 112 72 108 C70 102 66 98 62 92 Z" fill="#2b2a33"/>
+                <path d="M74 70 C56 68 44 82 50 102 C54 96 58 92 64 92 C68 86 72 80 74 70 Z" fill="#f4ead9"/>
+              </g>
+            </g>
+          </svg>
+      </span>
+      <div>
+        <p class="brand-title">Speak Italian with Matteo</p>
+        <p class="brand-sub">Lezioni di italiano con Matteo</p>
+      </div>
+    </div>
     <nav class="toplinks" aria-label="Links">
       <a href="https://www.youtube.com/@SpeakItalianWithMatteo" target="_blank" rel="noopener">YouTube</a>
       <a href="https://preply.com/en/tutor/8893470" target="_blank" rel="noopener">Preply</a>
     </nav>
   </header>
 
-  <main>
-    <!-- ===== Phase 1 · Hero: portrait + chalkboard + parrot ===== -->
-    <section class="hero" aria-labelledby="title">
-      <div class="hero-copy">
-        <p class="eyebrow">Speak Italian with Matteo</p>
-        <h1 id="title">3D Italian Lessons</h1>
-        <p class="lead">Learn Italian prepositions by <em>seeing</em> them. Tap a word, watch the moonlit 3D scene move, and let Pino the parrot say it out loud.</p>
+  <main class="split">
+    <!-- LEFT 50%: lesson video + 3D whiteboard -->
+    <section class="panel panel-left" aria-labelledby="leftTitle">
+      <h1 id="leftTitle" class="marker-title">Benvenuti a <span class="mk-blue">Speak Italian with Matteo</span></h1>
+      <div class="tabs" role="tablist" aria-label="Lesson view">
+        <button role="tab" id="tabVideo" aria-controls="viewVideo" aria-selected="true" type="button">Video della lezione</button>
+        <button role="tab" id="tab3d" aria-controls="view3d" aria-selected="false" tabindex="-1" type="button">Lavagna 3D (Three.js)</button>
       </div>
-
-      <div class="hero-stage">
-        <figure class="portrait" id="portrait">
-          <img src="../assets/matteo-moon.jpg" alt="Matteo Tascone smiling in front of a full-moon wall art" width="1000" height="1774">
-          <figcaption>Ciao! Sono Matteo, il tuo insegnante d'italiano.</figcaption>
-        </figure>
-
-        <div class="side">
-          <div class="chalkboard" id="chalkboard" role="img" aria-label="Lavagna: Benvenuti a Speak with Matteo. Lezioni di chitarra con Matteo.">
-            <div class="chalk-surface">
-              <p class="chalk-line chalk-main">Benvenuti a Speak with Matteo</p>
-              <p class="chalk-line chalk-sub">Lezioni di chitarra con Matteo</p>
-              <span class="chalk-doodle" aria-hidden="true">✦</span>
-            </div>
-            <div class="chalk-tray" aria-hidden="true"><span class="chalk-stick"></span></div>
-          </div>
-
-          <div class="mascot">
-            <div class="bubble" id="bubble" aria-live="polite">
-              <p class="bubble-text" id="bubbleText">Ciao! Clicca su di me!</p>
-              <span class="talk-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-            </div>
-            <button class="parrot-btn" id="parrotBtn" type="button" aria-label="Pino the parrot: click to hear Italian">
-              <svg class="parrot" id="parrot" viewBox="0 0 220 260" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <defs>
-                  <radialGradient id="pBody" cx="40%" cy="35%" r="70%">
-                    <stop offset="0" stop-color="#ff5a5f"/><stop offset=".6" stop-color="#e01e37"/><stop offset="1" stop-color="#a5122a"/>
-                  </radialGradient>
-                  <radialGradient id="pHead" cx="40%" cy="35%" r="70%">
-                    <stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#d81b35"/>
-                  </radialGradient>
-                  <linearGradient id="pWing" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0" stop-color="#e01e37"/><stop offset=".38" stop-color="#ffc93c"/><stop offset=".55" stop-color="#3fb27f"/><stop offset=".72" stop-color="#2f7de1"/><stop offset="1" stop-color="#1f4fb5"/>
-                  </linearGradient>
-                </defs>
-                <!-- perch -->
-                <rect x="20" y="222" width="180" height="14" rx="7" fill="#8a5a33"/>
-                <rect x="20" y="222" width="180" height="5" rx="2.5" fill="#a87447"/>
-                <!-- tail -->
-                <g class="p-tail">
-                  <path d="M104 200 L92 258 L108 252 Z" fill="#2f7de1"/>
-                  <path d="M114 200 L118 260 L130 250 Z" fill="#e01e37"/>
-                </g>
-                <g class="p-body">
-                  <!-- body -->
-                  <ellipse cx="110" cy="160" rx="52" ry="62" fill="url(#pBody)"/>
-                  <ellipse cx="102" cy="168" rx="26" ry="34" fill="#ff7a7a" opacity=".35"/>
-                  <!-- feet -->
-                  <g fill="#6b6b78"><ellipse cx="94" cy="222" rx="9" ry="6"/><ellipse cx="124" cy="222" rx="9" ry="6"/></g>
-                  <!-- wing -->
-                  <g class="p-wing">
-                    <path d="M138 118 C172 128 176 182 150 214 C140 200 128 168 130 140 Z" fill="url(#pWing)"/>
-                    <path d="M146 150 C156 170 154 192 148 204" stroke="#fff" stroke-opacity=".25" stroke-width="3" fill="none" stroke-linecap="round"/>
-                  </g>
-                  <!-- head -->
-                  <g class="p-head" id="parrotHead">
-                    <circle cx="104" cy="78" r="46" fill="url(#pHead)"/>
-                    <path d="M88 44 C92 30 104 26 110 34 C112 26 124 26 124 38" fill="#ff6b6b"/>
-                    <!-- white face patch -->
-                    <ellipse cx="86" cy="80" rx="24" ry="20" fill="#fff6ee"/>
-                    <path d="M70 86 q8 3 14 0 M72 92 q8 3 14 0" stroke="#e7cfc4" stroke-width="2" fill="none" stroke-linecap="round"/>
-                    <!-- eye -->
-                    <g class="p-eye">
-                      <circle cx="88" cy="74" r="10" fill="#fff"/>
-                      <circle cx="90" cy="74" r="7" fill="#1d1b26"/>
-                      <circle cx="92.5" cy="71" r="2.6" fill="#fff"/>
-                      <circle cx="87" cy="77" r="1.2" fill="#fff" opacity=".8"/>
-                      <rect class="p-lid" x="76" y="62" width="24" height="24" rx="12" fill="#ff6b6b"/>
-                    </g>
-                    <!-- cheek -->
-                    <ellipse cx="104" cy="94" rx="7" ry="4" fill="#ff9aa2" opacity=".7"/>
-                    <!-- beak -->
-                    <g class="p-beak">
-                      <path class="p-beak-lower" d="M58 92 C54 104 62 112 72 108 C70 102 66 98 62 92 Z" fill="#2b2a33"/>
-                      <path class="p-beak-upper" d="M74 70 C56 68 44 82 50 102 C54 96 58 92 64 92 C68 86 72 80 74 70 Z" fill="#f4ead9"/>
-                      <path d="M56 80 C60 76 66 74 72 74" stroke="#d8c8ae" stroke-width="2" fill="none" stroke-linecap="round"/>
-                    </g>
-                  </g>
-                </g>
-              </svg>
-            </button>
-            <p class="mascot-name">Pino, la mascotte parlante · <span>click me!</span></p>
+      <div class="view" id="viewVideo" role="tabpanel" aria-labelledby="tabVideo">
+        <div class="video-frame" id="videoFrame">
+          <div class="video-placeholder">
+            <span class="play" aria-hidden="true">▶</span>
+            <p class="ph-title">Video della lezione di Matteo</p>
+            <p class="ph-sub">Pronto per il link YouTube/MP4</p>
           </div>
         </div>
+      </div>
+      <div class="view" id="view3d" role="tabpanel" aria-labelledby="tab3d" hidden>
+        <div class="stage" id="stage" aria-label="3D whiteboard: a wooden cube, a white cube and a sphere that moves to show each Italian preposition"></div>
+        <p class="hint">Trascina per ruotare · Drag to rotate</p>
+      </div>
+      <div class="lesson">
+        <p class="lesson-label">Le preposizioni · <em>Dov'è la palla?</em></p>
+        <div class="preps" id="preps" role="group" aria-label="Italian prepositions">
+          <button type="button" data-prep="su">su</button>
+          <button type="button" data-prep="in">in</button>
+          <button type="button" data-prep="sotto">sotto</button>
+          <button type="button" data-prep="vicino">vicino</button>
+          <button type="button" data-prep="davanti">davanti</button>
+          <button type="button" data-prep="tra">tra</button>
+        </div>
+        <p class="example"><strong id="exIt">La palla è sul cubo.</strong> <span id="exEn">The ball is on the cube.</span></p>
       </div>
     </section>
 
-    <!-- ===== Phase 2 · Three.js lesson ===== -->
-    <section class="lesson" aria-labelledby="lessonTitle">
-      <div class="lesson-head">
-        <p class="eyebrow">Lezione · Le preposizioni in 3D</p>
-        <h2 id="lessonTitle">Dov'è la sfera?</h2>
-        <p class="muted">Tap a preposition. The glowing sphere moves, Pino reads the sentence, and you can drag the scene to look around.</p>
-      </div>
-
-      <div class="lesson-grid">
-        <div class="stage-wrap">
-          <div class="stage" id="stage" aria-label="Interactive 3D scene: a wooden cube, a marble cube and a glowing sphere under the moon"></div>
-          <p class="stage-hint">Drag to rotate · Trascina per ruotare</p>
+    <!-- RIGHT 50%: talking avatar of Matteo -->
+    <section class="panel panel-right" aria-labelledby="rightTitle">
+      <h2 id="rightTitle" class="sr-only">Matteo, il tuo insegnante</h2>
+      <div class="avatar-card">
+        <button class="avatar-btn" id="avatarBtn" type="button" aria-label="Click Matteo to hear a greeting in Italian">
+          <svg class="avatar" id="avatar" data-mouth="smile" viewBox="0 0 400 440" role="img" aria-labelledby="avTitle">
+              <title id="avTitle">Illustrated avatar of Matteo: short dark hair, dark beard, black t-shirt, friendly smile</title>
+              <circle cx="200" cy="215" r="190" fill="#e0f2fe"/>
+              <circle cx="200" cy="215" r="190" fill="url(#avDots)" opacity=".5"/>
+              <defs>
+                <pattern id="avDots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#93c5fd"/></pattern>
+                <clipPath id="avClip"><circle cx="200" cy="215" r="190"/></clipPath>
+              </defs>
+              <g clip-path="url(#avClip)">
+                <g class="av-body" id="avBody">
+                  <!-- black crew-neck t-shirt -->
+                  <path d="M40 440 C46 360 92 330 150 318 L250 318 C308 330 354 360 360 440 Z" fill="#111827"/>
+                  <path d="M150 318 C168 344 232 344 250 318" fill="none" stroke="#1f2937" stroke-width="10" stroke-linecap="round"/>
+                  <path d="M120 360 C130 380 128 410 124 440 M280 360 C270 380 272 410 276 440" stroke="#1f2937" stroke-width="4" fill="none" opacity=".7"/>
+                </g>
+                <!-- neck -->
+                <path d="M168 270 L168 322 C184 340 216 340 232 322 L232 270 Z" fill="#d9a07e"/>
+                <path d="M168 300 C184 314 216 314 232 300 L232 290 C216 304 184 304 168 290 Z" fill="#c98e6c" opacity=".6"/>
+                <g class="av-head" id="avHead">
+                  <!-- ears -->
+                  <ellipse cx="122" cy="188" rx="15" ry="24" fill="#e2a988"/><ellipse cx="278" cy="188" rx="15" ry="24" fill="#e2a988"/>
+                  <ellipse cx="124" cy="188" rx="7" ry="13" fill="#c98e6c"/><ellipse cx="276" cy="188" rx="7" ry="13" fill="#c98e6c"/>
+                  <!-- face -->
+                  <path d="M128 150 C128 92 162 66 200 66 C238 66 272 92 272 150 L272 200 C272 252 242 290 200 290 C158 290 128 252 128 200 Z" fill="#ebb594"/>
+                  <!-- buzzed hair -->
+                  <path d="M128 160 C122 98 158 60 200 60 C242 60 278 98 272 160 C266 132 262 112 252 104 C226 94 174 94 148 104 C138 112 134 132 128 160 Z" fill="#2a211c"/>
+                  <path d="M150 102 C176 90 224 90 250 102" stroke="#3d322b" stroke-width="3" fill="none" opacity=".6"/>
+                  <!-- beard -->
+                  <path d="M130 196 C132 236 152 280 200 292 C248 280 268 236 270 196 C262 214 256 226 246 232 C236 222 222 218 200 218 C178 218 164 222 154 232 C144 226 138 214 130 196 Z" fill="#2b2420"/>
+                  <path d="M150 236 C160 270 180 284 200 286 C220 284 240 270 250 236" fill="#2b2420"/>
+                  <!-- mustache -->
+                  <path d="M166 232 C178 220 192 222 200 228 C208 222 222 220 234 232 C222 234 210 236 200 236 C190 236 178 234 166 232 Z" fill="#231c18"/>
+                  <!-- brows -->
+                  <path class="av-brow" d="M150 146 C162 136 178 136 188 142" stroke="#2a211c" stroke-width="7" stroke-linecap="round" fill="none"/>
+                  <path class="av-brow" d="M212 142 C222 136 238 136 250 146" stroke="#2a211c" stroke-width="7" stroke-linecap="round" fill="none"/>
+                  <!-- eyes -->
+                  <g class="av-eyes">
+                    <ellipse cx="170" cy="168" rx="14" ry="10" fill="#fff"/><ellipse cx="230" cy="168" rx="14" ry="10" fill="#fff"/>
+                    <circle cx="171" cy="168" r="7.5" fill="#5b3a24"/><circle cx="231" cy="168" r="7.5" fill="#5b3a24"/>
+                    <circle cx="171" cy="168" r="3.6" fill="#1a1210"/><circle cx="231" cy="168" r="3.6" fill="#1a1210"/>
+                    <circle cx="174" cy="165" r="2" fill="#fff"/><circle cx="234" cy="165" r="2" fill="#fff"/>
+                    <path d="M156 176 C164 182 176 182 184 176 M216 176 C224 182 236 182 244 176" stroke="#d39a7a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                    <rect class="av-lid" x="154" y="156" width="32" height="24" rx="12" fill="#ebb594"/>
+                    <rect class="av-lid" x="214" y="156" width="32" height="24" rx="12" fill="#ebb594"/>
+                  </g>
+                  <!-- nose -->
+                  <path d="M200 172 C198 188 192 198 190 204 C194 210 206 210 210 204" stroke="#c98e6c" stroke-width="4" fill="none" stroke-linecap="round"/>
+                  <!-- cheeks -->
+                  <ellipse cx="150" cy="200" rx="12" ry="7" fill="#f2a08a" opacity=".45"/><ellipse cx="250" cy="200" rx="12" ry="7" fill="#f2a08a" opacity=".45"/>
+                  <!-- mouth shapes (state machine: closed / half / open / smile) -->
+                  <g class="av-mouth">
+                    <path class="m m-closed" d="M182 246 C194 250 206 250 218 246" stroke="#7a2e2a" stroke-width="5" fill="none" stroke-linecap="round"/>
+                    <g class="m m-half"><path d="M180 243 C192 240 208 240 220 243 C214 256 186 256 180 243 Z" fill="#7a2e2a"/><path d="M186 244 C196 242 204 242 214 244 L213 247 C203 245 197 245 187 247 Z" fill="#fff"/></g>
+                    <g class="m m-open"><path d="M180 240 C192 236 208 236 220 240 C218 266 182 266 180 240 Z" fill="#6b2422"/><path d="M185 241 C196 238 204 238 215 241 L214 245 C204 243 196 243 186 245 Z" fill="#fff"/><ellipse cx="200" cy="256" rx="11" ry="5" fill="#e0726b"/></g>
+                    <g class="m m-smile"><path d="M176 240 C190 246 210 246 224 240 C220 262 180 262 176 240 Z" fill="#7a2e2a"/><path d="M180 241 C192 246 208 246 220 241 L219 246 C206 250 194 250 181 246 Z" fill="#fff"/></g>
+                  </g>
+                </g>
+              </g>
+            </svg>
+        </button>
+        <div class="bubble" id="bubble" aria-live="polite">
+          <span class="talk-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <p class="subtitle" id="subtitle">Ciao! Sono Matteo. Clicca una frase e parliamo italiano!</p>
+          <p class="subtitle-en" id="subtitleEn">Hi! I'm Matteo. Click a phrase and let's speak Italian!</p>
         </div>
-
-        <div class="lesson-panel">
-          <div class="preps" id="preps" role="group" aria-label="Italian prepositions">
-            <button type="button" data-prep="su">su</button>
-            <button type="button" data-prep="in">in</button>
-            <button type="button" data-prep="sotto">sotto</button>
-            <button type="button" data-prep="vicino">vicino</button>
-            <button type="button" data-prep="davanti">davanti</button>
-            <button type="button" data-prep="tra">tra</button>
-          </div>
-          <div class="example" id="example" aria-live="polite">
-            <p class="ex-it" id="exIt">La sfera è sul cubo.</p>
-            <p class="ex-en" id="exEn">The sphere is on the cube.</p>
-            <button type="button" class="listen" id="listenBtn">🔊 Ascolta</button>
-          </div>
+      </div>
+      <div class="phrases">
+        <p class="lesson-label">Frasi utili · tap to hear</p>
+        <div class="pills" id="pills">
+          <button type="button" class="pill" data-say="Ciao! Come stai?" data-en="Hi! How are you?">Ciao! Come stai?</button>
+          <button type="button" class="pill" data-say="Piacere di conoscerti!" data-en="Nice to meet you!">Piacere!</button>
+          <button type="button" class="pill" data-say="Benvenuti a Speak Italian with Matteo!" data-en="Welcome to Speak Italian with Matteo!">Benvenuti!</button>
+          <button type="button" class="pill" data-say="Parliamo italiano insieme." data-en="Let's speak Italian together.">Parliamo italiano</button>
+          <button type="button" class="pill" data-say="Come ti chiami?" data-en="What's your name?">Come ti chiami?</button>
+          <button type="button" class="pill" data-say="A presto!" data-en="See you soon!">A presto!</button>
+        </div>
+        <div class="controls">
+          <button type="button" class="btn" id="stopBtn">■ Stop</button>
+          <p class="voice-note" id="voiceNote">Voce: italiana del browser</p>
         </div>
       </div>
-    </section>
-
-    <!-- ===== Phrases ===== -->
-    <section class="phrases" aria-labelledby="phrasesTitle">
-      <h2 id="phrasesTitle">Frasi utili · Tap to hear</h2>
-      <div class="pills" id="pills">
-        <button type="button" class="pill" data-say="Ciao! Come stai?" data-en="Hi! How are you?">Ciao! Come stai?</button>
-        <button type="button" class="pill" data-say="Piacere di conoscerti!" data-en="Nice to meet you!">Piacere di conoscerti!</button>
-        <button type="button" class="pill" data-say="Benvenuti a Speak with Matteo!" data-en="Welcome to Speak with Matteo!">Benvenuti!</button>
-        <button type="button" class="pill" data-say="Parliamo italiano insieme." data-en="Let's speak Italian together.">Parliamo italiano insieme.</button>
-        <button type="button" class="pill" data-say="Che bella luna stasera!" data-en="What a beautiful moon tonight!">Che bella luna stasera!</button>
-        <button type="button" class="pill" data-say="A presto!" data-en="See you soon!">A presto!</button>
-      </div>
-      <p class="voice-note" id="voiceNote">Voice: your browser's Italian voice.</p>
     </section>
   </main>
 
   <footer class="footer">
-    <a href="../">← Back to the portfolio</a>
-    <span>·</span>
-    <a href="https://www.youtube.com/@SpeakItalianWithMatteo" target="_blank" rel="noopener">Italian with Matteo on YouTube</a>
-    <span>·</span>
-    <a href="https://preply.com/en/tutor/8893470" target="_blank" rel="noopener">Lessons on Preply</a>
+    <a href="../">← Matteo Tascone · Portfolio</a>
+    <a href="https://www.youtube.com/@SpeakItalianWithMatteo" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://preply.com/en/tutor/8893470" target="_blank" rel="noopener">Preply</a>
   </footer>
 
   <script type="module">
     import { initScene } from "./scene3d.js";
+    import { initVideoPanel, createAvatarSpeaker } from "./media-avatar.js";
     import { initAllAnimations } from "./animations.js";
-    // Animations start right away; the 3D scene joins as soon as Three.js is ready.
-    const scenePromise = initScene(document.getElementById("stage"));
-    initAllAnimations({ moveTo: (prep) => scenePromise.then((s) => s.moveTo(prep)) });
+
+    // The 3D whiteboard loads lazily, the first time its tab (or a preposition) needs it.
+    let scenePromise = null, lastPrep = "su";
+    const ensureScene = () => (scenePromise ??= initScene(document.getElementById("stage")).then((s) => { s.moveTo(lastPrep); return s; }));
+    const scene = { moveTo: (prep) => { lastPrep = prep; if (scenePromise) scenePromise.then((s) => s.moveTo(prep)); } };
+
+    initVideoPanel({ onShow3D: ensureScene });
+    const speaker = createAvatarSpeaker();
+    initAllAnimations({ scene, speaker });
   </script>
 </body>
 </html>

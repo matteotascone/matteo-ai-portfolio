@@ -1,4 +1,4 @@
-// 3D Italian Lessons — Phase 2: Three.js moonlit lesson stage
+// 3D Italian Lessons — Phase 2: Three.js bright whiteboard lesson stage
 // Exposes initScene(container) -> { ok, moveTo(prep) }. Falls back gracefully without WebGL.
 const THREE_URL = "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js";
 
@@ -22,7 +22,7 @@ function webglAvailable() {
 function fallback(container, msg) {
   const d = document.createElement("div");
   d.className = "stage-fallback";
-  d.innerHTML = "<p>🌙 " + msg + "<br><small>The lesson still works: tap a preposition to hear and read it.</small></p>";
+  d.innerHTML = "<p>✏️ " + msg + "<br><small>The lesson still works: tap a preposition to hear and read it.</small></p>";
   container.appendChild(d);
   return { ok: false, moveTo() {} };
 }
@@ -77,43 +77,31 @@ export async function initScene(container) {
   container.appendChild(renderer.domElement);
 
   const scene = new THREE.Scene();
-  scene.fog = new THREE.Fog(0x0b1020, 9, 22);
+  scene.fog = new THREE.Fog(0xffffff, 12, 26);
   const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
   camera.position.set(1.6, 3.0, 6.6);
 
-  // Lights: cool moonlight + warm gold fill
-  scene.add(new THREE.HemisphereLight(0xbcd0ff, 0x1a1530, 0.55));
-  const moonLight = new THREE.DirectionalLight(0xdfe6ff, 1.5);
-  moonLight.position.set(-4, 7, 3); moonLight.castShadow = true;
-  moonLight.shadow.mapSize.set(1024, 1024);
-  scene.add(moonLight);
-  const warm = new THREE.PointLight(0xf2c46d, 6, 9, 2); warm.position.set(3, 2, 3); scene.add(warm);
-
-  // Moon in the sky
-  const moon = new THREE.Mesh(new THREE.SphereGeometry(1.1, 48, 48), new THREE.MeshBasicMaterial({ color: 0xe8edf7 }));
-  moon.position.set(-3.6, 3.9, -8); scene.add(moon);
-  const halo = new THREE.Mesh(new THREE.SphereGeometry(1.6, 32, 32), new THREE.MeshBasicMaterial({ color: 0xbcd0ff, transparent: true, opacity: 0.12 }));
-  halo.position.copy(moon.position); scene.add(halo);
-
-  // Stars
-  const starGeo = new THREE.BufferGeometry(); const N = 500; const pos = new Float32Array(N * 3);
-  for (let i = 0; i < N; i++) { pos[i*3] = (Math.random() - 0.5) * 40; pos[i*3+1] = Math.random() * 16 + 1; pos[i*3+2] = -Math.random() * 18 - 4; }
-  starGeo.setAttribute("position", new THREE.BufferAttribute(pos, 3));
-  scene.add(new THREE.Points(starGeo, new THREE.PointsMaterial({ color: 0xffffff, size: 0.05, transparent: true, opacity: 0.8 })));
+  // Lights: bright daylight for the whiteboard
+  scene.add(new THREE.HemisphereLight(0xffffff, 0xdbe4ef, 1.6));
+  const keyLight = new THREE.DirectionalLight(0xffffff, 1.8);
+  keyLight.position.set(-4, 7, 3); keyLight.castShadow = true;
+  keyLight.shadow.mapSize.set(1024, 1024);
+  scene.add(keyLight);
+  const warm = new THREE.PointLight(0xfff1d6, 3, 9, 2); warm.position.set(3, 2, 3); scene.add(warm);
 
   // Lesson group (rotatable)
   const group = new THREE.Group(); group.position.x = -0.6; scene.add(group);
 
-  const floor = new THREE.Mesh(new THREE.CircleGeometry(4.2, 64), new THREE.MeshStandardMaterial({ color: 0x1b2340, roughness: 0.9 }));
+  const floor = new THREE.Mesh(new THREE.CircleGeometry(4.2, 64), new THREE.MeshStandardMaterial({ color: 0xf1f5f9, roughness: 0.95 }));
   floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; group.add(floor);
-  const ring = new THREE.Mesh(new THREE.RingGeometry(4.1, 4.2, 64), new THREE.MeshBasicMaterial({ color: 0xf2c46d, transparent: true, opacity: 0.5, side: THREE.DoubleSide }));
+  const ring = new THREE.Mesh(new THREE.RingGeometry(4.1, 4.2, 64), new THREE.MeshBasicMaterial({ color: 0x2563eb, transparent: true, opacity: 0.6, side: THREE.DoubleSide }));
   ring.rotation.x = -Math.PI / 2; ring.position.y = 0.005; group.add(ring);
 
   // Main wooden cube, floating so "sotto" is visible
   const woodMat = new THREE.MeshStandardMaterial({ map: woodTexture(THREE), roughness: 0.65, transparent: true, opacity: 1 });
   const cube = new THREE.Mesh(new THREE.BoxGeometry(1.2, 1.2, 1.2), woodMat);
   cube.position.set(0, 1.2, 0); cube.castShadow = true; group.add(cube);
-  const cubeEdges = new THREE.LineSegments(new THREE.EdgesGeometry(cube.geometry), new THREE.LineBasicMaterial({ color: 0xf2c46d, transparent: true, opacity: 0.0 }));
+  const cubeEdges = new THREE.LineSegments(new THREE.EdgesGeometry(cube.geometry), new THREE.LineBasicMaterial({ color: 0x2563eb, transparent: true, opacity: 0.0 }));
   cube.add(cubeEdges);
 
   // Marble cube (for "tra")
@@ -121,9 +109,9 @@ export async function initScene(container) {
   marble.position.set(2.4, 0.45, 0); marble.castShadow = true; marble.receiveShadow = true; group.add(marble);
 
   // Glowing orb
-  const orb = new THREE.Mesh(new THREE.SphereGeometry(0.26, 40, 40), new THREE.MeshStandardMaterial({ color: 0xffd98a, emissive: 0xf2a93f, emissiveIntensity: 1.4, roughness: 0.3 }));
+  const orb = new THREE.Mesh(new THREE.SphereGeometry(0.26, 40, 40), new THREE.MeshStandardMaterial({ color: 0xdc2626, emissive: 0x7f1d1d, emissiveIntensity: 0.35, roughness: 0.35 }));
   orb.castShadow = true; group.add(orb);
-  const orbLight = new THREE.PointLight(0xffc970, 3, 4, 2); orb.add(orbLight);
+  const orbLight = new THREE.PointLight(0xffb4b4, 0.8, 3, 2); orb.add(orbLight);
   const target = new THREE.Vector3(...POSITIONS.su); orb.position.copy(target);
   let cubeOpacity = 1, cubeOpacityTarget = 1;
 
@@ -167,7 +155,6 @@ export async function initScene(container) {
     cubeOpacity += (cubeOpacityTarget - cubeOpacity) * 0.08;
     woodMat.opacity = cubeOpacity; woodMat.depthWrite = cubeOpacity > 0.95;
     cubeEdges.material.opacity = 1 - cubeOpacity;
-    halo.scale.setScalar(1 + Math.sin(t) * 0.03);
     renderer.render(scene, camera);
   }
   tick();
