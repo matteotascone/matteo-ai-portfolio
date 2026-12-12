@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Filosofia di ragionamento — Matteo Tascone</title>
+  <meta name="description" content="La filosofia di ragionamento di Matteo Tascone: un ciclo a flusso dal problema all'analisi, ai punti forti e deboli, al recap, all'azione, al risultato e all'iterazione.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../">Matteo Tascone — Portfolio</a>
+      <nav class="nav" aria-label="Navigazione">
+        <a href="../">← Torna al portfolio</a>
+        <a href="../lessons-3d/">3D Italian Lessons</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero">
+      <h1>Filosofia di ragionamento</h1>
+      <p>Come affronto un problema: lo trovo, lo analizzo, ne valuto i punti forti e deboli, faccio un recap, agisco, guardo il risultato e ripeto il ciclo migliorando ogni volta.</p>
+    </section>
+
+    <section class="card" aria-label="Diagramma a flusso">
+      <div class="flow">
+        <div class="node n-problem"><span class="num">1</span><span class="label">Trovare il problema</span></div>
+        <div class="conn c-down a1" aria-hidden="true"></div>
+
+        <div class="node n-analyze"><span class="num">2</span><span class="label">Analizzare la situazione</span></div>
+        <div class="conn split" aria-hidden="true">
+          <span class="stem"></span>
+          <span class="bar only-desktop"></span>
+          <span class="leg l only-desktop"></span>
+          <span class="leg r only-desktop"></span>
+          <span class="head l"></span>
+          <span class="head r only-desktop"></span>
+        </div>
+
+        <div class="node n-strengths"><span class="num">3</span><span class="label">Punti forti</span></div>
+        <div class="conn c-down m1 only-mobile" aria-hidden="true"></div>
+        <div class="node n-weak"><span class="num">4</span><span class="label">Punti deboli</span></div>
+
+        <div class="conn merge" aria-hidden="true">
+          <span class="leg l only-desktop"></span>
+          <span class="leg r only-desktop"></span>
+          <span class="bar only-desktop"></span>
+          <span class="stem"></span>
+          <span class="head"></span>
+        </div>
+        <div class="node n-recap"><span class="num">5</span><span class="label">Recap</span></div>
+        <div class="conn c-down a2" aria-hidden="true"></div>
+
+        <div class="node n-action"><span class="num">6</span><span class="label">Azione 1</span></div>
+        <div class="conn c-down a3" aria-hidden="true"></div>
+
+        <div class="node n-result"><span class="num">7</span><span class="label">Vedere il risultato</span></div>
+        <div class="conn c-down a4" aria-hidden="true"></div>
+
+        <div class="node n-iterate"><span class="num">8</span><span class="label">Iterare</span></div>
+
+        <div class="loop-line" aria-hidden="true"></div>
+        <div class="loop-head" aria-hidden="true"></div>
+        <div class="loop-label">ciclo:<br>si ripete</div>
+      </div>
+
+      <ul class="legend">
+        <li><span class="dot blue"></span>Passaggi del ciclo</li>
+        <li><span class="dot green"></span>Punti forti</li>
+        <li><span class="dot red"></span>Punti deboli</li>
+        <li><span class="dot purple"></span>Iterare: ritorno all'analisi</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <a href="../">← Torna al portfolio</a>
+      <a href="../lessons-3d/">3D Italian Lessons</a>
+    </footer>
+  </main>
+</body>
+</html>
