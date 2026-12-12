@@ -84,3 +84,4 @@ Building AI tools and teaching Italian are two sides of the same work for me: bo
 - TikTok: [Speak Italian with Matteo (@italianwithmatteo)](https://www.tiktok.com/@italianwithmatteo)
 - Portfolio: [Matteo Tascone Web Portfolio](https://mtascone92-boop.github.io/matteo-ai-portfolio/)
 - Instagram: [@m.tascone92](https://www.instagram.com/m.tascone92/)
+- Facebook: [Matteo Tascone on Facebook](https://www.facebook.com/people/Matteo-Tascone/pfbid06YXYm2jAFp3H3DfGSZf3Z2z1Yc2iHPKBYcFpFczBSYJrMVw85SMumkJAarqAE869l/)
