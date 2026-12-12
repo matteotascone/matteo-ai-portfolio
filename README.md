@@ -11,11 +11,6 @@ Self-publishing on Amazon KDP generates fragmented reports across marketplaces, 
 
 *Studio KDP dashboard overview, rendered from the project's built-in demo fixture (invented data, clearly flagged "DATI DEMO" in the UI). The interface is in Italian because it is built for my own day-to-day use.*
 
-### Claudian
-Running multiple AI workflows without oversight quickly leads to scattered context, unverified actions, and lost decisions. Claudian is a local AI coordination system designed to keep AI-assisted work structured, transparent, and accountable. It maintains persistent project memory across sessions, pauses for explicit human approval before consequential steps are executed, and records every action in a verifiable, hash-chained audit log. Paired with a clean visual HTML console, it lets a solo operator supervise automated tasks with full traceability rather than blind trust.
-
-*Claudian is a private, local-only project, so no public screenshots or source are included here. A technical walkthrough is available on request.*
-
 ### 3D Italian Lessons with Three.js
 Grammar concepts like spatial prepositions and everyday scenarios are often taught through static tables that learners struggle to internalize. This project brings Italian language lessons into interactive 3D web spaces built with Three.js, allowing students to explore objects, movement, and context visually right in the browser. It is designed primarily for adult learners — from pre-intermediate to advanced students — as well as curious visual learners who want a more engaging, intuitive way to grasp Italian structure and vocabulary. By pairing direct visual interaction with clear explanations, the lessons bridge the gap between textbook rules and real comprehension.
 
@@ -67,10 +62,6 @@ python3 -m http.server 8000
 #   http://localhost:8000/lezione-2/index.html
 #   http://localhost:8000/preposizioni/preposizioni-3d.html   (loads Three.js from a CDN, needs internet)
 ```
-
-### Claudian
-
-Claudian is a document-and-workflow system (project library, approval folders, and a SHA-256 approval register), not a packaged application, so it has no start command.
 
 ## Why this profile
 
