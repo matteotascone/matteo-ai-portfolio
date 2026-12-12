@@ -10,7 +10,7 @@
 
 ## Lived-experience context
 
-I teach Italian to adults on Preply (Business and Conversational Italian) and English on AmazingTalker. The method I use with them is "do what you like in another language". The same idea is on YouTube and TikTok as [Italian with Matteo](10-content-and-brand.md).
+I teach Italian to adults on Preply (Business and Conversational Italian) and English on AmazingTalker. The method I use with them is "do what you like in another language". The same idea is on YouTube and TikTok as [Italian with Matteo](10-italian-with-matteo.md).
 
 ## The problem
 
@@ -46,4 +46,4 @@ The cycle behind the lesson design is the same eight-step loop I use on client w
 
 *Filosofia di ragionamento. 1 Trovare il problema, 2 Analizzare la situazione, 3 Punti forti, 4 Punti deboli, 5 Recap, 6 Azione 1, 7 Vedere il risultato, 8 Iterare, then back to step 2.*
 
-[← All projects](../README.md#projects) · [Content and brand](10-content-and-brand.md)
+[← All projects](../README.md#projects) · [Italian with Matteo](10-italian-with-matteo.md)
