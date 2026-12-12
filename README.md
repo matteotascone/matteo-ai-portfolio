@@ -25,7 +25,7 @@ Building AI tools and teaching Italian are two sides of the same work for me: bo
 
 - YouTube: [Italian with Matteo](https://www.youtube.com/@SpeakItalianWithMatteo)
 - Preply: [Matteo Tascone on Preply](https://preply.com/en/tutor/8893470)
-- AmazingTalker (English): [AmazingTalker profile]
+- AmazingTalker (English): [Matteo Tascone on AmazingTalker](https://en.amazingtalker.com/teachers-and-tutors/matteo-tascone)
 - TikTok: [Speak Italian with Matteo (@italianwithmatteo)](https://www.tiktok.com/@italianwithmatteo)
 - Portfolio: [Matteo Tascone Web Portfolio](https://alpine-signal-rv8e.here.now/)
 - Instagram: [Instagram profile]
