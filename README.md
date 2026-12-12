@@ -2,7 +2,7 @@
 
 > **I build tools for problems I have lived:** on the restaurant floor, in the auto-parts warehouse, in the workshop, and as a customer, traveler, and tutor.
 
-I am Matteo Tascone, an independent AI builder, automation creator, and Italian language tutor. The ten projects below start from work I have actually done.
+I am Matteo Tascone, an independent AI builder, automation creator, and Italian language tutor. The eleven projects below start from work I have actually done.
 
 | | | |
 |---|---|---|
@@ -31,7 +31,7 @@ Two pages are already live on this site:
 - **Missing** — the work says the figure is not available
 - **Estimate** — only when the source itself calls it an estimate
 
-[All ten write-ups](case-studies/README.md)
+[All eleven write-ups](case-studies/README.md)
 
 ## Projects
 
@@ -46,7 +46,8 @@ Two pages are already live on this site:
 | Studio KDP | ![Live](https://img.shields.io/badge/Live-166534) | One offline view of KDP royalties and ads | [Read](case-studies/07-studio-kdp.md) |
 | 3D Italian Lessons | ![Live](https://img.shields.io/badge/Live-166534) | Spatial prepositions you can see, hear, and tap | [Read](case-studies/08-italian-lessons-3d.md) |
 | MotoGP Buriram 2027 & 80/20 Pipeline | ![Concept & Research](https://img.shields.io/badge/Concept_%26_Research-6b21a8) | An event-weekend offer, plus a [16-page method](docs/Pipeline_servizi_80-20_ristoranti_caffe.pdf) for local businesses | [Read](case-studies/09-motogp-buriram-and-local-pipeline.md) |
-| Content & Brand | ![In Progress](https://img.shields.io/badge/In_Progress-1d4ed8) | Channels that teach something, and a faceless story format | [Read](case-studies/10-content-and-brand.md) |
+| Italian with Matteo | ![Live](https://img.shields.io/badge/Live-166534) | Teach one useful thing on each public channel | [Read](case-studies/10-italian-with-matteo.md) |
+| What Heroes Hide | ![In Progress](https://img.shields.io/badge/In_Progress-1d4ed8) | A faceless story: the hard moment, the feeling, the lesson | [Read](case-studies/11-what-heroes-hide.md) |
 
 Hospitality Rota and the GMF concept have workflow diagrams in their case studies. No product screenshot exists for either, so none is shown here.
 
@@ -110,9 +111,13 @@ Grammar concepts like spatial prepositions and everyday scenarios are often taug
 
 *Cover of the 16-page method, version 1, 10 December 2026. **[Open the PDF](docs/Pipeline_servizi_80-20_ristoranti_caffe.pdf).** [Case study](case-studies/09-motogp-buriram-and-local-pipeline.md).*
 
-### Content & brand
+### Italian with Matteo
 
-Italian with Matteo (YouTube, TikTok, Instagram) and What Heroes Hide, a faceless storytelling format. The lessons screenshot above is the public face of the teaching brand. No separate image is published for the story format. [Case study](case-studies/10-content-and-brand.md).
+YouTube, TikTok, and Instagram, under the name Italian with Matteo. Each place is meant to teach one useful thing and point to the lessons. The live page carries "Speak Italian with Matteo" / *Lezioni di italiano con Matteo*. The lessons screenshot in the [3D Italian Lessons](#3d-italian-lessons) section is that page. [Case study](case-studies/10-italian-with-matteo.md).
+
+### What Heroes Hide
+
+A faceless storytelling format on Instagram and TikTok. The beat of a post is a character's hard moment, what they feel, then the lesson. The production rule is no anime clips, and no generated images of the characters. No separate image is published for this format. [Case study](case-studies/11-what-heroes-hide.md).
 
 ## Tech
 
@@ -159,7 +164,7 @@ python3 -m http.server 8000
 
 Building AI tools and teaching Italian are two sides of the same work for me: both are about breaking complex systems down into clear, usable steps that help people get real results. As an Italian tutor for adults on Preply and YouTube, I build automations and interactive web tools to improve how I teach, run my independent businesses, and share practical learning experiences at scale.
 
-The ten case studies are that habit applied to rooms I have worked in, parts I have sold, and lessons I teach. The live map of the habit is **[Filosofia di ragionamento (diagramma a flusso)](https://mtascone92-boop.github.io/matteo-ai-portfolio/philosophy/)**.
+The eleven case studies are that habit applied to rooms I have worked in, parts I have sold, lessons I teach, and a faceless story format. The live map of the habit is **[Filosofia di ragionamento (diagramma a flusso)](https://mtascone92-boop.github.io/matteo-ai-portfolio/philosophy/)**.
 
 ## Get in touch
 

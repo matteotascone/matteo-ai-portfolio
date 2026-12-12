@@ -1,6 +1,6 @@
 # Case studies
 
-Ten projects, each written the same way: lived-experience context, the problem, the thinking, what exists today, and the figures that have a source.
+Eleven projects, each written the same way: lived-experience context, the problem, the thinking, what exists today, and the figures that have a source.
 
 Labels used below: **Verified** (read from a named source), **Proposed** (a decision or a plan), **Missing** (the work says the data is not available), **Estimate** (only when the source itself calls a figure an estimate).
 
@@ -15,7 +15,8 @@ Labels used below: **Verified** (read from a named source), **Proposed** (a deci
 | 7 | Studio KDP | Live | [Analytics dashboard and kit](07-studio-kdp.md) |
 | 8 | 3D Italian Lessons | Live | [Interactive lessons and the reasoning cycle](08-italian-lessons-3d.md) |
 | 9 | MotoGP Buriram 2027 & 80/20 Pipeline | Concept & Research | [Event offer and the 16-page method](09-motogp-buriram-and-local-pipeline.md) |
-| 10 | Content & Brand | In Progress | [Italian with Matteo and What Heroes Hide](10-content-and-brand.md) |
+| 10 | Italian with Matteo | Live | [Teaching channels and the lessons page](10-italian-with-matteo.md) |
+| 11 | What Heroes Hide | In Progress | [Faceless storytelling format](11-what-heroes-hide.md) |
 
 The 16-page method for restaurants, cafés, and local businesses: [Pipeline servizi 80/20 (PDF)](../docs/Pipeline_servizi_80-20_ristoranti_caffe.pdf).
 
