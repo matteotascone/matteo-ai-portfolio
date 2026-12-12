@@ -83,5 +83,4 @@ Building AI tools and teaching Italian are two sides of the same work for me: bo
 - AmazingTalker (English): [Matteo Tascone on AmazingTalker](https://en.amazingtalker.com/teachers-and-tutors/matteo-tascone)
 - TikTok: [Speak Italian with Matteo (@italianwithmatteo)](https://www.tiktok.com/@italianwithmatteo)
 - Portfolio: [Matteo Tascone Web Portfolio](https://mtascone92-boop.github.io/matteo-ai-portfolio/)
-- Instagram: [Instagram profile]
-- Facebook: [Facebook profile]
+- Instagram: [@m.tascone92](https://www.instagram.com/m.tascone92/)
