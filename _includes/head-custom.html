@@ -1,0 +1,43 @@
+<!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+{% include head-custom-google-analytics.html %}
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="{{ '/favicon.ico' | relative_url }}" -->
+
+<!-- GitHub renders ```mermaid fences on github.com. This page is GitHub Pages,
+     where the fence arrives as a code block. Load Mermaid only when one is present. -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var codes = document.querySelectorAll("code.language-mermaid");
+  if (!codes.length) {
+    codes = document.querySelectorAll("div.language-mermaid code, pre.language-mermaid code");
+  }
+  if (!codes.length) return;
+
+  var script = document.createElement("script");
+  script.src = "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js";
+  script.onload = function () {
+    if (!window.mermaid) return;
+    window.mermaid.initialize({
+      startOnLoad: false,
+      theme: "neutral",
+      securityLevel: "strict"
+    });
+    var nodes = [];
+    codes.forEach(function (code) {
+      var host = document.createElement("div");
+      host.className = "mermaid";
+      host.textContent = code.textContent;
+      var block = code.closest(".highlighter-rouge") || code.closest("pre") || code;
+      block.replaceWith(host);
+      nodes.push(host);
+    });
+    window.mermaid.run({ nodes: nodes }).catch(function () {});
+  };
+  document.body.appendChild(script);
+});
+</script>
+
+<!-- end custom head snippets -->
