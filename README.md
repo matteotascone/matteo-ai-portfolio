@@ -1,5 +1,7 @@
 # Matteo Tascone — AI Builder & Automation
 
+**[Open the designed site →](https://mtascone92-boop.github.io/matteo-ai-portfolio/)** · **[Page for agencies →](https://mtascone92-boop.github.io/matteo-ai-portfolio/agencies/)**
+
 > **I build tools for problems I have lived:** on the restaurant floor, in the auto-parts warehouse, in the workshop, and as a customer, traveler, and tutor.
 
 I am Matteo Tascone, an independent AI builder and automation creator. I build n8n automations that agencies can resell under their own brand.
@@ -42,6 +44,50 @@ Every Monday at 8:00 the workflow pulls campaign numbers, computes leads, cost p
 
 1. **Free audit.** I look at how your leads, bookings, and reports move today and send you three concrete points.
 2. **Standard package: 3 workflows + 30 days of support, €990–1,490.** Built on your accounts, under your brand, handed over with notes. A single workflow: €290–490.
+
+## Selected work
+
+Screenshots of real pages and builds. Each says what it is: **Live**, **Demo**, **Design study** (not published), or **In progress**.
+
+| | |
+|---|---|
+| [![Agency page with three demo n8n workflows on white cards](assets/work/agencies-demos.jpg)](https://mtascone92-boop.github.io/matteo-ai-portfolio/agencies/) **Demo** · Page for agencies | ![Dark offer page hero with hand-drawn coloured rays: Too many workflows. Not enough hands?](assets/work/offer-hook.jpg) **Design study** · Offer page, the question first |
+| ![Black and white block frame around the headline Your brand. My builds.](assets/work/offer-frame.jpg) **Design study** · Block frame | ![Dotted lawn that reveals an early-client gift when you drag across it](assets/work/offer-lawn.jpg) **Design study** · Mow the lawn, a canvas game |
+| [![3D lessons page with a Three.js whiteboard and a talking avatar](assets/work/lessons.jpg)](https://mtascone92-boop.github.io/matteo-ai-portfolio/lessons-3d/) **Live** · 3D lessons | [![Eight-step reasoning flowchart](assets/work/philosophy.jpg)](https://mtascone92-boop.github.io/matteo-ai-portfolio/philosophy/) **Live** · Reasoning flowchart |
+
+## The code behind it
+
+Short excerpts. No keys, no client data.
+
+**n8n Code node: lead score** (from the speed-to-lead demo)
+
+```javascript
+return $input.all().map(i => {
+  const l = i.json; let s = 0; const why = [];
+  if (l.budget >= 2000) { s += 40; why.push('budget'); }
+  if (/urgent|asap|this week/i.test(l.message)) { s += 25; why.push('urgency'); }
+  if (l.service) { s += 15; why.push('service'); }
+  if (!/@(gmail|yahoo|outlook)\./i.test(l.email)) { s += 20; why.push('company email'); }
+  return { json: { ...l, score: s, reasons: why.join(', '), tier: s >= 60 ? 'hot' : 'nurture' } };
+});
+```
+
+**Python: Google Places lead search** (from my own lead-research pipeline)
+
+```python
+def search(q):
+    req = urllib.request.Request(
+        "https://places.googleapis.com/v1/places:searchText",
+        data=json.dumps({"textQuery": q, "pageSize": 20}).encode(),
+        headers={"X-Goog-Api-Key": KEY,  # read from an environment variable
+                 "X-Goog-FieldMask": FIELDS})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r).get("places", [])
+
+for p in search("digital marketing agency"):
+    if p.get("businessStatus") not in (None, "OPERATIONAL"):
+        continue  # closed places never reach the sheet
+```
 
 ## Other projects
 
