@@ -16,7 +16,7 @@ The house sits near Chang International Circuit in Buriram. The [MotoGP 2027 dra
 
 ## The problem
 
-Nearby competitors have few reviews and mostly sell a bed plus the distance to the circuit. The real differences — the lake, the garden, the bas-relief, the rock-wall room — were not told clearly. The Thai auto-translation of the listing called the place "Ko Samet island".
+Nearby competitors have few reviews and mostly sell a bed plus the distance to the circuit. The real differences — the lake, the garden, the bas-relief, the rock-wall room — were not told clearly.
 
 ## Thinking breakdown
 
