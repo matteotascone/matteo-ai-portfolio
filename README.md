@@ -41,7 +41,7 @@ Every Monday at 8:00 the workflow pulls campaign numbers, computes leads, cost p
 ### How we start
 
 1. **Free audit.** I look at how your leads, bookings, and reports move today and send you three concrete points.
-2. **Standard package: 3 workflows + 30 days of support, €1,500–2,500.** Built on your accounts, under your brand, handed over with notes.
+2. **Standard package: 3 workflows + 30 days of support, €990–1,490.** Built on your accounts, under your brand, handed over with notes. A single workflow: €290–490.
 
 ## Other projects
 
