@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>n8n automations for agencies · Matteo Tascone</title>
+<meta name="claude:search" content="A one-page offer for agencies selling white-label n8n automations. Three demo workflows, speed-to-lead, no-show recovery and a weekly client report, are drawn as vertical node lines with a moving dot. A black band shows a free audit and a Standard package price. Also a portfolio, case study or services page.">
+<meta name="description" content="White-label n8n automations for agencies: speed-to-lead, no-show recovery and weekly client reports. Free audit, then 3 workflows with 30 days of support.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--alt:#f5f5f7;--ink:#1d1d1f;--mute:#6e6e73;--line:#d2d2d7;--r:#ea4335;--y:#fbbc04;--g:#34a853;--b:#4285f4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Inter,-apple-system,system-ui,sans-serif;letter-spacing:-.01em;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.band{padding:clamp(64px,10vw,128px) max(5vw,18px)}
+.alt{background:var(--alt)}
+.in{max-width:1100px;margin:0 auto}
+.c{text-align:center}
+h1,h2,h3{letter-spacing:-.035em;line-height:1.05;margin:0}
+h1{font-size:clamp(42px,7vw,84px);font-weight:800;max-width:14ch;margin:0 auto 22px;text-shadow:1px 1px 0 var(--r),2px 2px 0 var(--r),3px 3px 0 var(--y),4px 4px 0 var(--y),5px 5px 0 var(--g),6px 6px 0 var(--g),7px 7px 0 var(--b),8px 8px 0 var(--b)}
+h2{font-size:clamp(34px,5vw,56px);font-weight:800;margin-bottom:16px}
+.lead{font-size:clamp(19px,2.2vw,25px);color:var(--mute);line-height:1.4;max-width:36ch;margin:0 auto}
+.kick{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:18px}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:34px;padding:16px 30px;min-height:48px;background:var(--ink);color:#fff;border-radius:999px;font-weight:700;text-decoration:none;box-shadow:5px 5px 0 var(--b)}
+.cta:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+.cta.light{background:#fff;color:var(--ink);box-shadow:5px 5px 0 var(--y)}
+
+/* hero: bent light, not straight rays */
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.hero svg.bg{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+
+/* demos */
+.demos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:26px;margin-top:48px;text-align:left}
+.card{background:#fff;border-radius:26px;padding:30px 28px 26px;box-shadow:10px 10px 0 var(--ink);display:flex;flex-direction:column}
+.tag{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.06em;color:#fff;background:#b45309;border-radius:7px;padding:4px 9px;margin-bottom:16px}
+.card h3{font-size:28px;font-weight:800;margin-bottom:8px}
+.card .pb{color:var(--mute);margin:0 0 22px}
+.wire{list-style:none;margin:0 0 22px;padding:0 0 0 34px;position:relative}
+.wire::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:2px;background:var(--line)}
+.wire::after{content:"";position:absolute;left:4px;top:0;width:12px;height:12px;border-radius:50%;background:var(--c,var(--b));box-shadow:0 0 0 5px color-mix(in srgb,var(--c,var(--b)) 22%,transparent);animation:run 5.5s cubic-bezier(.6,.05,.3,1) infinite}
+@keyframes run{0%{top:4px;opacity:0}8%{opacity:1}88%{opacity:1}100%{top:calc(100% - 16px);opacity:0}}
+.wire li{position:relative;padding:7px 0}
+.wire li::before{content:"";position:absolute;left:-30px;top:13px;width:12px;height:12px;border-radius:50%;background:#fff;border:2.5px solid var(--k,var(--ink))}
+.wire b{font-weight:700}.wire span{color:var(--mute);font-size:15px}
+.wire .fork{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.wire .fork div{background:var(--alt);border-radius:12px;padding:8px 10px;font-size:14px;line-height:1.35}
+.wire .fork em{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);display:block}
+.res{margin-top:auto;border-top:1px solid #e5e5ea;padding-top:16px;font-size:15px;color:var(--mute)}
+.res a{font-weight:700;color:var(--ink)}
+
+/* steps */
+.mt{list-style:none;padding:0;margin:56px auto 0;max-width:980px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative}
+.mt::before{content:"";position:absolute;left:12.5%;right:12.5%;top:13px;height:2px;background:var(--line)}
+.mt li{position:relative;text-align:center;padding:0 10px}
+.mt i{display:block;width:28px;height:28px;margin:0 auto 18px;border-radius:50%;background:var(--c);box-shadow:0 0 0 8px var(--bg),4px 4px 0 var(--ink)}
+.mt b{display:block;font-size:20px;letter-spacing:-.02em}.mt span{color:var(--mute);font-size:15px}
+@media(max-width:700px){.mt{grid-template-columns:1fr;gap:30px;max-width:420px}.mt::before{left:13px;right:auto;top:14px;bottom:14px;width:2px;height:auto}.mt li{text-align:left;padding-left:58px}.mt i{position:absolute;left:0;top:0;margin:0}}
+
+/* price band */
+.black{background:#000;color:#f5f5f7}
+.black .lead{color:#a1a1a6}
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-top:46px;text-align:left}
+.pk{border:1px solid #2c2c2e;border-radius:26px;padding:32px 28px}
+.pk.main{background:#f5f5f7;color:var(--ink);box-shadow:10px 10px 0 var(--b);border-color:transparent}
+.pk h3{font-size:16px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;opacity:.7;margin-bottom:10px}
+.pk .pr{font-size:clamp(34px,4vw,46px);font-weight:800;letter-spacing:-.04em;line-height:1;margin-bottom:16px;white-space:nowrap}
+.pk ul{list-style:none;margin:0;padding:0}.pk li{padding:10px 0;border-top:1px solid #2c2c2e}.pk.main li{border-color:#d2d2d7}
+.other{margin-top:26px;color:#a1a1a6;font-size:15px}
+
+/* honesty */
+.note{max-width:720px;margin:0 auto;font-size:clamp(19px,2vw,22px);line-height:1.5}
+.note b{background:linear-gradient(transparent 62%,color-mix(in srgb,var(--y) 55%,transparent) 0)}
+@media(max-width:600px){h1{text-shadow:1px 1px 0 var(--r),2px 2px 0 var(--y),3px 3px 0 var(--g),4px 4px 0 var(--b)}.card,.pk.main{box-shadow:6px 6px 0 var(--ink)}.pk.main{box-shadow:6px 6px 0 var(--b)}.demos{padding-right:6px}}
+footer{padding:40px max(5vw,18px);color:var(--mute);font-size:14px;text-align:center}
+footer a{font-weight:600}
+@media (prefers-reduced-motion:reduce){.wire::after{animation:none;opacity:0}html{scroll-behavior:auto}}
+</style></head><body>
+
+<section class="band c hero"><div class="in">
+<svg class="bg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+ <g fill="none" stroke-linecap="round" stroke-width="2.2">
+  <path d="M600 330 C 470 250, 330 270, 40 120" stroke="#ea4335" opacity=".22"/>
+  <path d="M600 330 C 520 180, 470 90, 380 -20" stroke="#fbbc04" opacity=".30"/>
+  <path d="M600 330 C 650 200, 760 110, 860 -20" stroke="#34a853" opacity=".22"/>
+  <path d="M600 330 C 760 260, 930 280, 1180 140" stroke="#4285f4" opacity=".22"/>
+  <path d="M600 330 C 800 400, 980 380, 1210 520" stroke="#ea4335" opacity=".14"/>
+  <path d="M600 330 C 400 420, 250 380, -10 560" stroke="#34a853" opacity=".14"/>
+  <path d="M600 330 C 560 470, 640 600, 560 820" stroke="#4285f4" opacity=".12"/>
+ </g>
+ <g fill="#1d1d1f" opacity=".5"><circle cx="330" cy="268" r="4"/><circle cx="470" cy="98" r="4"/><circle cx="760" cy="112" r="4"/><circle cx="930" cy="280" r="4"/><circle cx="250" cy="384" r="4"/><circle cx="980" cy="380" r="4"/></g>
+</svg>
+<span class="kick">White-label n8n · for agencies</span>
+<h1>Automations your clients think you built.</h1>
+<p class="lead">I build n8n workflows inside your accounts, under your brand. Your client sees only you.</p>
+<a class="cta" href="#start">Start with a free audit →</a>
+</div></section>
+
+<section class="band alt c" id="demos"><div class="in">
+<h2>Three builds you can resell.</h2>
+<p class="lead">Each one exists in my n8n Cloud and ran once in test mode with sample data. None has been delivered to a client yet.</p>
+<div class="demos">
+
+ <article class="card">
+  <span class="tag">DEMO · NOT A CLIENT BUILD</span>
+  <h3>Speed-to-lead</h3>
+  <p class="pb">A form lead arrives at 9 pm. By morning it has written to two other agencies.</p>
+  <ol class="wire" style="--c:#ea4335">
+   <li style="--k:#ea4335"><b>Webhook</b> <span>new form lead</span></li>
+   <li style="--k:#6e6e73"><b>Set</b> <span>clean name, email, budget</span></li>
+   <li style="--k:#fbbc04"><b>Code</b> <span>score 0–100 on budget, urgency, service, company email</span></li>
+   <li style="--k:#34a853"><b>IF score ≥ 60</b>
+    <div class="fork"><div><em>Hot</em>Slack alert with the reasons, then a Gmail reply with a booking link</div><div><em>Not yet</em>Google Sheets nurture list</div></div></li>
+  </ol>
+  <p class="res">7 nodes. <a href="https://github.com/mtascone92-boop/matteo-ai-portfolio/blob/main/case-studies/12-n8n-speed-to-lead.md">How it works →</a></p>
+ </article>
+
+ <article class="card">
+  <span class="tag">DEMO · NOT A CLIENT BUILD</span>
+  <h3>No-show recovery</h3>
+  <p class="pb">A booked call is missed. Everyone means to follow up. Nobody does.</p>
+  <ol class="wire" style="--c:#fbbc04">
+   <li style="--k:#ea4335"><b>Webhook</b> <span>calendar event</span></li>
+   <li style="--k:#34a853"><b>IF status = no_show</b></li>
+   <li style="--k:#fbbc04"><b>Code</b> <span>3 messages: email at 15 min, SMS at 24 h, last email at 72 h with STOP</span></li>
+   <li style="--k:#ea4335"><b>Gmail</b> <span>sends step 1</span></li>
+   <li style="--k:#34a853"><b>Google Sheets</b> <span>logs when step 2 is due</span></li>
+  </ol>
+  <p class="res">6 nodes. <a href="https://github.com/mtascone92-boop/matteo-ai-portfolio/blob/main/case-studies/13-n8n-no-show-recovery.md">How it works →</a></p>
+ </article>
+
+ <article class="card">
+  <span class="tag">DEMO · NOT A CLIENT BUILD</span>
+  <h3>Weekly client report</h3>
+  <p class="pb">Monday morning goes on copying ad numbers into emails, for every client.</p>
+  <ol class="wire" style="--c:#4285f4">
+   <li style="--k:#ea4335"><b>Schedule</b> <span>every Monday, 8:00</span></li>
+   <li style="--k:#4285f4"><b>HTTP Request</b> <span>campaign data</span></li>
+   <li style="--k:#fbbc04"><b>Code</b> <span>leads, cost per lead, change vs last week</span></li>
+   <li style="--k:#4285f4"><b>AI comment</b> <span>3 plain bullets, no guesses beyond the numbers</span></li>
+   <li style="--k:#ea4335"><b>Gmail</b> <span>sent under your agency's name</span></li>
+  </ol>
+  <p class="res">6 nodes. <a href="https://github.com/mtascone92-boop/matteo-ai-portfolio/blob/main/case-studies/14-n8n-weekly-client-report.md">How it works →</a></p>
+ </article>
+
+</div>
+</div></section>
+
+<section class="band c"><div class="in">
+<h2>How it works.</h2>
+<ol class="mt">
+ <li style="--c:#ea4335"><i></i><b>Free audit</b><span>Three concrete points on your leads, bookings and reports</span></li>
+ <li style="--c:#fbbc04"><i></i><b>I build</b><span>In your n8n, under your brand</span></li>
+ <li style="--c:#34a853"><i></i><b>You test</b><span>Sign off before anything goes live</span></li>
+ <li style="--c:#4285f4"><i></i><b>You deliver</b><span>Your client sees only you</span></li>
+</ol>
+</div></section>
+
+<section class="band black c" id="start"><div class="in">
+<h2>One clear price.</h2>
+<p class="lead">Start with the free audit. If it is useful, the Standard package is the usual next step.</p>
+<div class="price">
+ <div class="pk"><h3>Step 1</h3><div class="pr">Free</div><ul><li>Audit of your current flow</li><li>Three concrete points</li><li>No commitment</li></ul></div>
+ <div class="pk main"><h3>Standard</h3><div class="pr">€1,500–2,500</div><ul><li>3 workflows</li><li>30 days of support</li><li>Built in your accounts, handed over with notes</li></ul></div>
+</div>
+<p class="other">Also: a single workflow from €490, or ongoing capacity from €300 a month. Prices in euro, before any VAT.</p>
+<a class="cta light" href="https://github.com/mtascone92-boop/matteo-ai-portfolio">Reply to my email to book the audit</a>
+</div></section>
+
+<section class="band alt"><div class="in">
+<p class="note">A straight answer: <b>these are demo builds, not client results.</b> I will not quote numbers I have not measured. When the first agency goes live, its real figures go here, with its permission.</p>
+</div></section>
+
+<footer>Matteo Tascone · AI builder &amp; automation · <a href="https://github.com/mtascone92-boop/matteo-ai-portfolio">Full portfolio on GitHub</a></footer>
+</body></html>
