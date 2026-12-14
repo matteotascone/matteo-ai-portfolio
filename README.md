@@ -8,37 +8,37 @@ I am Matteo Tascone, an independent AI builder and automation creator. I build n
 
 ## n8n automations for agencies
 
-White-label workflows: your client sees your agency's name, not mine and not n8n. The three below are **demo builds**. They exist in my n8n Cloud instance and each ran once in test mode with sample data on 14 December 2026. **None has been delivered to a client yet**, so there are no client results to quote, and none are invented here.
+White-label workflows: your client sees your agency's name, not mine and not n8n. The three below are **demo builds** with AI, a CRM, duplicate checks and error branches. They exist in my n8n Cloud instance and ran in test mode with sample data on 14 December 2026. **None has been delivered to a client yet**, so there are no client results to quote, and none are invented here. The screenshots are the real n8n canvas and the real output of the test runs.
 
-| Demo | The problem | n8n nodes | Write-up |
+| Demo | The problem | What it does | Write-up |
 |---|---|---|---|
-| **Speed-to-lead** | A form lead waits until morning and writes to other agencies | Webhook → Set → Code (score) → IF → Slack + Gmail, or Sheets | [Read](case-studies/12-n8n-speed-to-lead.md) |
-| **No-show recovery** | A booked call is missed and nobody follows up | Webhook → IF → Code (3-step sequence) → Gmail → Sheets | [Read](case-studies/13-n8n-no-show-recovery.md) |
-| **Weekly client report** | Monday morning spent copying ad numbers into emails | Schedule → HTTP → Code (KPIs) → AI comment → Gmail | [Read](case-studies/14-n8n-weekly-client-report.md) |
+| **Speed-to-lead** (17 nodes) | A form lead waits until morning and writes to other agencies | AI reads the message, rules score it, hot leads get HubSpot + Slack + a booking email | [Read](case-studies/12-n8n-speed-to-lead.md) |
+| **No-show recovery** (11 nodes) | A client misses the appointment and nobody calls | AI writes a kind rebook SMS, email if the SMS fails, booking marked for follow-up | [Read](case-studies/13-n8n-no-show-recovery.md) |
+| **Weekly client report** (10 nodes) | Friday afternoon spent copying numbers into slides | Week-on-week KPIs, AI summary, branded email, Slack flag when a client is off track | [Read](case-studies/14-n8n-weekly-client-report.md) |
 
 ### Speed-to-lead
 
-A web-form lead is cleaned, scored from 0 to 100 on budget, urgency words, chosen service, and company email. At 60 or more, sales gets a Slack alert with the reasons and the lead gets a booking link by email straight away. Below 60, the lead goes to a nurture sheet.
+![Speed-to-lead workflow on the n8n canvas: intake with 200 and 422 replies, skip repeat submissions, AI qualify lead, score, route by tier to HubSpot, Slack, Gmail and Google Sheets, with a Slack alert if the CRM fails](assets/case-studies/12-n8n-speed-to-lead-canvas.jpg)
 
-![Speed-to-lead workflow in n8n: webhook, clean data, score, IF score at least 60, then Slack alert and Gmail reply, or Google Sheets nurture list](assets/case-studies/12-n8n-speed-to-lead.png)
+![Test run output: three leads read by the AI and scored hot 100, warm 40 and cold 0, the Slack alert and the booking email built for the hot lead](assets/case-studies/12-n8n-speed-to-lead-output.jpg)
 
-*Demo, not a client build. [Case study](case-studies/12-n8n-speed-to-lead.md).*
+*Demo, not a client build. Estimated time saved: about 5 minutes per lead (estimate, not measured). [Case study](case-studies/12-n8n-speed-to-lead.md).*
 
 ### No-show recovery
 
-When the calendar marks a call as `no_show`, the workflow writes three messages: email after 15 minutes, SMS after 24 hours, a last email after 72 hours that offers STOP. It sends the first and logs when the next one is due.
+![No-show recovery workflow on the n8n canvas: every 15 minutes, find no-shows, skip already contacted, AI write rebook message, SMS with email fallback, mark as contacted](assets/case-studies/13-n8n-no-show-recovery-canvas.jpg)
 
-![No-show recovery workflow in n8n: webhook, IF no-show, build 3-step sequence, first email, log in Google Sheets; other events take no action](assets/case-studies/13-n8n-no-show-recovery.png)
+![Test run output: the rebook SMS and email written by the AI for two clients who missed their appointment](assets/case-studies/13-n8n-no-show-recovery-output.jpg)
 
-*Demo, not a client build. [Case study](case-studies/13-n8n-no-show-recovery.md).*
+*Demo, not a client build. Estimated time saved: about 10 minutes per no-show (estimate, not measured). [Case study](case-studies/13-n8n-no-show-recovery.md).*
 
 ### Weekly client report
 
-Every Monday at 8:00 the workflow pulls campaign numbers, computes leads, cost per lead, and the change against last week, asks an AI model for three plain bullet points with no guesses beyond the numbers, and emails the client under the agency's name.
+![Weekly client report workflow on the n8n canvas: Monday 08:00, 14 days of KPIs, this week vs last week, AI summary, branded HTML email with an error alert, off-track flag to the account manager](assets/case-studies/14-n8n-weekly-client-report-canvas.jpg)
 
-![Weekly client report workflow in n8n: Monday schedule, campaign data, KPIs against last week, AI comment, compose email, send under the agency's name](assets/case-studies/14-n8n-weekly-client-report.png)
+![Test run output: the HTML weekly report for a client with leads down 38 percent and the Slack flag sent to the account manager](assets/case-studies/14-n8n-weekly-client-report-output.jpg)
 
-*Demo, not a client build. [Case study](case-studies/14-n8n-weekly-client-report.md).*
+*Demo, not a client build. Estimated time saved: about 30 minutes per client per week (estimate, not measured). [Case study](case-studies/14-n8n-weekly-client-report.md).*
 
 ### How we start
 
@@ -51,7 +51,7 @@ Screenshots of real pages and builds. Each says what it is: **Live**, **Demo**, 
 
 | | |
 |---|---|
-| [![Agency page with three demo n8n workflows on white cards](assets/work/agencies-demos.jpg)](https://mtascone92-boop.github.io/matteo-ai-portfolio/agencies/) **Demo** · Page for agencies | ![Dark offer page hero with hand-drawn coloured rays: Too many workflows. Not enough hands?](assets/work/offer-hook.jpg) **Design study** · Offer page, the question first |
+| [![Agency page with the real n8n canvas of the speed-to-lead demo](assets/work/agencies-demos.jpg)](https://mtascone92-boop.github.io/matteo-ai-portfolio/agencies/) **Demo** · Page for agencies | ![Dark offer page hero with hand-drawn coloured rays: Too many workflows. Not enough hands?](assets/work/offer-hook.jpg) **Design study** · Offer page, the question first |
 | ![Black and white block frame around the headline Your brand. My builds.](assets/work/offer-frame.jpg) **Design study** · Block frame | ![Dotted lawn that reveals an early-client gift when you drag across it](assets/work/offer-lawn.jpg) **Design study** · Mow the lawn, a canvas game |
 | [![3D lessons page with a Three.js whiteboard and a talking avatar](assets/work/lessons.jpg)](https://mtascone92-boop.github.io/matteo-ai-portfolio/lessons-3d/) **Live** · 3D lessons | [![Eight-step reasoning flowchart](assets/work/philosophy.jpg)](https://mtascone92-boop.github.io/matteo-ai-portfolio/philosophy/) **Live** · Reasoning flowchart |
 
@@ -59,17 +59,21 @@ Screenshots of real pages and builds. Each says what it is: **Live**, **Demo**, 
 
 Short excerpts. No keys, no client data.
 
-**n8n Code node: lead score** (from the speed-to-lead demo)
+**n8n Code node: lead score** (from the speed-to-lead demo; the AI fields come from the node before it)
 
 ```javascript
-return $input.all().map(i => {
-  const l = i.json; let s = 0; const why = [];
-  if (l.budget >= 2000) { s += 40; why.push('budget'); }
-  if (/urgent|asap|this week/i.test(l.message)) { s += 25; why.push('urgency'); }
-  if (l.service) { s += 15; why.push('service'); }
-  if (!/@(gmail|yahoo|outlook)\./i.test(l.email)) { s += 20; why.push('company email'); }
-  return { json: { ...l, score: s, reasons: why.join(', '), tier: s >= 60 ? 'hot' : 'nurture' } };
-});
+const lead = $('Normalize lead').item.json;
+const ai = $json.output || {};          // intent, urgency, summary from the AI node
+let score = 0; const reasons = [];
+const budget = parseInt(String(lead.budget).replace(/[^0-9]/g, ''), 10) || 0;
+if (budget >= 3000) { score += 40; reasons.push('budget ' + lead.budget); }
+else if (budget >= 1000) { score += 20; reasons.push('budget ' + lead.budget); }
+if (ai.intent === 'buy_now') { score += 30; reasons.push('ready to buy'); }
+if (ai.urgency === 'high') { score += 20; reasons.push('urgent'); }
+if (lead.company) { score += 10; reasons.push('company given'); }
+if (ai.intent === 'spam') score = 0;
+const tier = score >= 70 ? 'hot' : score >= 40 ? 'warm' : 'cold';
+return { json: { ...lead, ...ai, score, tier, reasons: reasons.join(', ') } };
 ```
 
 **Python: Google Places lead search** (from my own lead-research pipeline)

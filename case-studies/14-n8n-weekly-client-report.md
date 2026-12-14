@@ -1,6 +1,6 @@
 # n8n demo: Weekly client report
 
-**Every Monday, the client gets last week's numbers and three plain sentences about them**
+**Every client gets a clear report on Monday morning, and the account manager hears about problems first**
 
 **Status:** Demo build, not delivered to a client
 
@@ -10,35 +10,32 @@
 
 ## The problem
 
-An account manager spends Monday morning copying ad numbers into a slide or an email for each client. It is the same work every week. When it is late or skipped, the client feels the agency is not watching their money.
+An agency spends Friday afternoon copying numbers from ad platforms into slides, one client at a time. The report is a table nobody reads, and when a campaign goes wrong the client often spots it before the agency does.
 
 ## The workflow
 
-Six n8n nodes. A schedule starts it every Monday at 8:00 (London time). The numbers are pulled from an API, a code node computes this week against last week, an AI model writes three short bullet points, and the email goes out under the agency's name.
+10 nodes in n8n, every Monday at 08:00. This is the real canvas, not a drawing.
 
-```mermaid
-flowchart LR
-  A[Schedule<br/>Monday 8:00] --> B[HTTP Request<br/>campaign data]
-  B --> C[Code<br/>KPIs: spend, leads,<br/>clicks, cost per lead,<br/>% vs last week]
-  C --> D[HTTP Request<br/>AI comment<br/>3 bullet points]
-  D --> E[Set<br/>compose HTML email]
-  E --> F[Gmail<br/>send with the<br/>agency's name]
-```
+![The weekly client report workflow on the n8n canvas: schedule, get 14 days of KPIs, compare this week with last week, AI write the summary with a DeepSeek model, build branded HTML, email the client with an error alert, off track check and Slack flag to the account manager](../assets/case-studies/14-n8n-weekly-client-report-canvas.jpg)
 
-![Weekly client report workflow: Monday schedule, campaign data, KPI calculation, AI comment, compose email, send under the agency's name](../assets/case-studies/14-n8n-weekly-client-report.png)
+| Stage | What happens |
+|---|---|
+| **Numbers** | Reads 14 days of KPIs (sessions, leads, spend) for every client and compares this week with last week. A drop of 20% or more in leads, or a cost per lead up 25% or more, is flagged. |
+| **Write** | An AI node writes four plain lines: the headline, the win, what to watch, and one next step. A code node puts them in a branded HTML email. |
+| **Deliver** | Each client gets the email. If a send fails, `#ops-alerts` is told. A client that is off track also pings the account manager on Slack with the suggested next step. |
 
-### What the client reads
+## What the test run produced
 
-- Leads this week, and the change against last week in %
-- Cost per lead
-- Three bullet points written by the AI model. Its instruction is: plain English, no hype, no guesses beyond the numbers.
+Two sample clients with 14 days of made-up numbers, run in test mode on 14 December 2026 (2.4 seconds). One was doing well, one was off track. The email and the Slack text below are the real output of that run. Gmail and Slack were not connected, so nothing was delivered.
 
-The sender name is the agency's (`[AGENCY NAME]`). The client never sees my name or n8n: this is white-label.
+![Output of the test run: the HTML weekly report for Oakline Roofing, with leads down 38% and cost per lead up 69%, the Slack flag to the account manager, and the one-line headline for Harbour Kitchens, which was on track](../assets/case-studies/14-n8n-weekly-client-report-output.jpg)
 
-## Result
+## Time saved (estimate)
 
-- **Built and run:** the workflow exists in my n8n Cloud instance and ran once in test mode, with sample data, on 14 December 2026. The run succeeded.
-- **Not yet measured:** no client uses it, so there is no real time-saved figure.
-- **For a client:** the demo calls a placeholder URL (`example.com`) for campaign data. In setup it is pointed at the ad platform or the sheet the agency already uses.
+A hand-made weekly report takes about 30 minutes per client. With 10 clients that is about 5 hours every week. **This is an estimate, not a measurement:** no client uses this workflow yet.
+
+## For a client
+
+The data sources (GA4, Google Ads, Meta Ads or a sheet), the KPIs, the alert thresholds, the logo and colours of the email are set during setup, under the agency's brand.
 
 [← Portfolio](../README.md#n8n-automations-for-agencies)
