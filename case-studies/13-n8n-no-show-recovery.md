@@ -1,6 +1,6 @@
 # n8n demo: No-show recovery
 
-**When a booked call is missed, start a polite 3-step rebooking sequence**
+**Win back the client who missed the appointment, the same afternoon**
 
 **Status:** Demo build, not delivered to a client
 
@@ -10,37 +10,33 @@
 
 ## The problem
 
-A prospect books a sales call and does not show up. The salesperson means to follow up, gets busy, and the lead goes cold. The calendar slot was paid for with ad money, and nobody tries to win it back.
+A clinic, salon or studio loses the slot when a client does not show up, and usually loses the client too, because nobody has time to call them that day. A week later the client feels awkward about it and books somewhere else.
 
 ## The workflow
 
-Six n8n nodes. A calendar event arrives by webhook. If its status is `no_show`, a code node prepares three messages with their send times, the first email goes out, and the case is logged.
+11 nodes in n8n, every 15 minutes. This is the real canvas, not a drawing.
 
-```mermaid
-flowchart LR
-  A[Webhook<br/>calendar event] --> B{IF<br/>status = no_show?}
-  B -- yes --> C[Code<br/>build 3-step<br/>sequence]
-  C --> D[Gmail<br/>step 1 email]
-  D --> E[Google Sheets<br/>no-show log<br/>+ next step time]
-  B -- no --> F[No action]
-```
+![The no-show recovery workflow on the n8n canvas: schedule, read today's appointments, find no-shows, skip already contacted, AI write rebook message with a DeepSeek model, has mobile number, send SMS with an email fallback on error, send email, mark as contacted](../assets/case-studies/13-n8n-no-show-recovery-canvas.jpg)
 
-![No-show recovery workflow: webhook, IF no-show, build 3-step sequence, Gmail first email, Google Sheets log; other events take no action](../assets/case-studies/13-n8n-no-show-recovery.png)
+| Stage | What happens |
+|---|---|
+| **Find** | Reads today's bookings and keeps the ones still "booked" 15 to 180 minutes after the start time. A booking that was already messaged is skipped, so nobody gets two texts. |
+| **Write** | An AI node writes a short, kind SMS and an email with the next free slots and the booking link. No blame, signed with the business name. |
+| **Send** | SMS if there is a mobile number. If the SMS fails, the error branch sends the email instead. No number: email straight away. |
+| **Log** | The booking is marked "no-show: contacted" with a follow-up date two days later. |
 
-### The sequence
+## What the test run produced
 
-| Step | Channel | When, after the missed start time | Message |
-|---|---|---|---|
-| 1 | Email | 15 minutes | "Hi {first name}, we missed you today. Want to pick a new time?" + rebooking link |
-| 2 | SMS | 24 hours | "{first name}, still keen? Two slots left this week" + link |
-| 3 | Email | 72 hours | "Last note from us. If now is not the right time, reply STOP and we will not chase." |
+Four sample bookings, run once in test mode on 14 December 2026 (3.6 seconds, 777 AI tokens): two no-shows, one client already checked in, one only 5 minutes late. Only the two no-shows went on. The texts below are the real AI output of that run. Twilio and Gmail were not connected, so nothing was delivered.
 
-The demo sends step 1 and writes the time of step 2 into the log. Sending steps 2 and 3 is set up per client, on the SMS provider and calendar tool they already use.
+![Output of the test run: the SMS written for James, 34 minutes late, and the email written for Priya, who had no mobile number](../assets/case-studies/13-n8n-no-show-recovery-output.jpg)
 
-## Result
+## Time saved (estimate)
 
-- **Built and run:** the workflow exists in my n8n Cloud instance and ran once in test mode, with sample data, on 14 December 2026. The run succeeded.
-- **Not yet measured:** no client uses it, so there is no real rebooking rate.
-- **For a client:** the rebooking link (`[REBOOK_LINK]`), the calendar source, and the wording are set during setup. Step 3 always offers STOP.
+Checking the diary, writing a message and updating the booking takes about 10 minutes per no-show. With 5 no-shows a week that is close to an hour a week, and the message goes out while the client still remembers the appointment. **This is an estimate, not a measurement:** no client uses this workflow yet.
+
+## For a client
+
+The booking source (Google Sheets, Calendly, Cal.com or the clinic's own system), the SMS provider, the tone of the message and the follow-up rule are set during setup, under the agency's brand.
 
 [← Portfolio](../README.md#n8n-automations-for-agencies)

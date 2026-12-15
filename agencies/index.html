@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>n8n automations for agencies · Matteo Tascone</title>
-<meta name="claude:search" content="A one-page offer for agencies selling white-label n8n automations. Three demo workflows, speed-to-lead, no-show recovery and a weekly client report, are drawn as vertical node lines with a moving dot. A black band shows a free audit and a Standard package price. Also a portfolio, case study or services page.">
+<meta name="claude:search" content="A one-page offer for agencies selling white-label n8n automations. Three demo workflows, speed-to-lead, no-show recovery and a weekly client report, are shown as real n8n canvas screenshots with the output of their test runs. A black band shows a free audit and a Standard package price. Also a portfolio, case study or services page.">
 <meta name="description" content="White-label n8n automations for agencies: speed-to-lead, no-show recovery and weekly client reports. Free audit, then 3 workflows with 30 days of support.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -29,21 +29,23 @@ h2{font-size:clamp(34px,5vw,56px);font-weight:800;margin-bottom:16px}
 .hero svg.bg{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 
 /* demos */
-.demos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:26px;margin-top:48px;text-align:left}
-.card{background:#fff;border-radius:26px;padding:30px 28px 26px;box-shadow:10px 10px 0 var(--ink);display:flex;flex-direction:column}
-.tag{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.06em;color:#fff;background:#b45309;border-radius:7px;padding:4px 9px;margin-bottom:16px}
-.card h3{font-size:28px;font-weight:800;margin-bottom:8px}
-.card .pb{color:var(--mute);margin:0 0 22px}
-.wire{list-style:none;margin:0 0 22px;padding:0 0 0 34px;position:relative}
-.wire::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:2px;background:var(--line)}
-.wire::after{content:"";position:absolute;left:4px;top:0;width:12px;height:12px;border-radius:50%;background:var(--c,var(--b));box-shadow:0 0 0 5px color-mix(in srgb,var(--c,var(--b)) 22%,transparent);animation:run 5.5s cubic-bezier(.6,.05,.3,1) infinite}
-@keyframes run{0%{top:4px;opacity:0}8%{opacity:1}88%{opacity:1}100%{top:calc(100% - 16px);opacity:0}}
-.wire li{position:relative;padding:7px 0}
-.wire li::before{content:"";position:absolute;left:-30px;top:13px;width:12px;height:12px;border-radius:50%;background:#fff;border:2.5px solid var(--k,var(--ink))}
-.wire b{font-weight:700}.wire span{color:var(--mute);font-size:15px}
-.wire .fork{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
-.wire .fork div{background:var(--alt);border-radius:12px;padding:8px 10px;font-size:14px;line-height:1.35}
-.wire .fork em{font-style:normal;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);display:block}
+.sw{display:none}@media(max-width:760px){.sw{display:inline}}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.06em;color:#fff;background:#b45309;border-radius:7px;padding:4px 9px}
+.demo{background:#fff;border-radius:26px;padding:30px 28px 26px;box-shadow:10px 10px 0 var(--ink);margin-top:44px;text-align:left}
+.demo .dh h3{font-size:30px;font-weight:800;margin:6px 0 6px}
+.demo .pb{color:var(--mute);margin:0 0 18px}
+.canvas{margin:0 -8px 22px}
+.canvas .sc{overflow-x:auto;border-radius:16px;border:1px solid var(--line);-webkit-overflow-scrolling:touch}
+.canvas img{display:block;width:100%;min-width:760px;height:auto}
+@media(max-width:760px){.canvas img{min-width:980px}}
+figcaption{font-size:13px;color:var(--mute);margin-top:8px}
+.dg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:start}
+.steps{list-style:none;margin:0;padding:0 0 0 22px;border-left:3px solid var(--c)}
+.steps li{padding:0 0 14px}.steps b{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase}.steps span{color:var(--mute);font-size:15.5px;line-height:1.45}
+.out{margin:0}.out img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.kpi{list-style:none;margin:24px 0 6px;padding:18px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.kpi b{display:block;font-size:18px}.kpi span{font-size:13px;color:var(--mute)}
+@media(max-width:760px){.dg{grid-template-columns:1fr}.kpi{grid-template-columns:1fr}.demo{padding:24px 18px 20px;box-shadow:6px 6px 0 var(--ink)}}
 .res{margin-top:auto;border-top:1px solid #e5e5ea;padding-top:16px;font-size:15px;color:var(--mute)}
 .res a{font-weight:700;color:var(--ink)}
 
@@ -72,7 +74,7 @@ h2{font-size:clamp(34px,5vw,56px);font-weight:800;margin-bottom:16px}
 @media(max-width:600px){h1{text-shadow:1px 1px 0 var(--r),2px 2px 0 var(--y),3px 3px 0 var(--g),4px 4px 0 var(--b)}.card,.pk.main{box-shadow:6px 6px 0 var(--ink)}.pk.main{box-shadow:6px 6px 0 var(--b)}.demos{padding-right:6px}}
 footer{padding:40px max(5vw,18px);color:var(--mute);font-size:14px;text-align:center}
 footer a{font-weight:600}
-@media (prefers-reduced-motion:reduce){.wire::after{animation:none;opacity:0}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 
 <section class="band c hero"><div class="in">
@@ -96,52 +98,35 @@ footer a{font-weight:600}
 
 <section class="band alt c" id="demos"><div class="in">
 <h2>Three builds you can resell.</h2>
-<p class="lead">Each one exists in my n8n Cloud and ran once in test mode with sample data. None has been delivered to a client yet.</p>
-<div class="demos">
+<p class="lead">Real n8n canvas, real output from the test runs. Built in my n8n Cloud and run with sample data on 14 December 2026. None has been delivered to a client yet.</p>
 
- <article class="card">
-  <span class="tag">DEMO · NOT A CLIENT BUILD</span>
-  <h3>Speed-to-lead</h3>
-  <p class="pb">A form lead arrives at 9 pm. By morning it has written to two other agencies.</p>
-  <ol class="wire" style="--c:#ea4335">
-   <li style="--k:#ea4335"><b>Webhook</b> <span>new form lead</span></li>
-   <li style="--k:#6e6e73"><b>Set</b> <span>clean name, email, budget</span></li>
-   <li style="--k:#fbbc04"><b>Code</b> <span>score 0–100 on budget, urgency, service, company email</span></li>
-   <li style="--k:#34a853"><b>IF score ≥ 60</b>
-    <div class="fork"><div><em>Hot</em>Slack alert with the reasons, then a Gmail reply with a booking link</div><div><em>Not yet</em>Google Sheets nurture list</div></div></li>
-  </ol>
-  <p class="res">7 nodes. <a href="https://github.com/mtascone92-boop/matteo-ai-portfolio/blob/main/case-studies/12-n8n-speed-to-lead.md">How it works →</a></p>
- </article>
+<article class="demo" style="--c:#ea4335">
+ <div class="dh"><span class="tag">DEMO · NOT A CLIENT BUILD</span><h3>Speed-to-lead</h3><p class="pb">A form lead arrives at 9 pm. By morning it has written to two other agencies.</p></div>
+ <figure class="canvas"><div class="sc"><img src="../assets/case-studies/12-n8n-speed-to-lead-canvas.jpg" alt="Speed-to-lead workflow on the real n8n canvas" loading="lazy"></div><figcaption>The workflow in n8n.<span class="sw"> Swipe to see every node.</span></figcaption></figure>
+ <div class="dg"><ol class="steps"><li><b>Intake</b> <span>bad email gets a 422, a good one gets 200 at once</span></li><li><b>Qualify</b> <span>skips repeat submissions; AI reads intent and urgency; rules give a 0–100 score</span></li><li><b>Route</b> <span>hot: HubSpot, Slack alert and a booking email · warm: nurture sheet · cold: logged</span></li><li><b>Errors</b> <span>if the CRM fails, #ops-alerts hears about it</span></li></ol>
+ <figure class="out"><picture><source media="(max-width:760px)" srcset="../assets/case-studies/12-n8n-speed-to-lead-output-mobile.jpg"><img src="../assets/case-studies/12-n8n-speed-to-lead-output.jpg" alt="Output of the Speed-to-lead test run" loading="lazy"></picture><figcaption>What the test run produced.</figcaption></figure></div>
+ <ul class="kpi"><li><b>17 nodes</b><span>in n8n</span></li><li><b>3.0 s for 4 test forms</b><span>test run</span></li><li><b>~5 min per lead</b><span>time saved, estimate</span></li></ul>
+ <p class="res"><a href="https://github.com/mtascone92-boop/matteo-ai-portfolio/blob/main/case-studies/12-n8n-speed-to-lead.md">Full write-up →</a></p>
+</article>
 
- <article class="card">
-  <span class="tag">DEMO · NOT A CLIENT BUILD</span>
-  <h3>No-show recovery</h3>
-  <p class="pb">A booked call is missed. Everyone means to follow up. Nobody does.</p>
-  <ol class="wire" style="--c:#fbbc04">
-   <li style="--k:#ea4335"><b>Webhook</b> <span>calendar event</span></li>
-   <li style="--k:#34a853"><b>IF status = no_show</b></li>
-   <li style="--k:#fbbc04"><b>Code</b> <span>3 messages: email at 15 min, SMS at 24 h, last email at 72 h with STOP</span></li>
-   <li style="--k:#ea4335"><b>Gmail</b> <span>sends step 1</span></li>
-   <li style="--k:#34a853"><b>Google Sheets</b> <span>logs when step 2 is due</span></li>
-  </ol>
-  <p class="res">6 nodes. <a href="https://github.com/mtascone92-boop/matteo-ai-portfolio/blob/main/case-studies/13-n8n-no-show-recovery.md">How it works →</a></p>
- </article>
+<article class="demo" style="--c:#fbbc04">
+ <div class="dh"><span class="tag">DEMO · NOT A CLIENT BUILD</span><h3>No-show recovery</h3><p class="pb">A client misses the appointment. Everyone means to call. Nobody does.</p></div>
+ <figure class="canvas"><div class="sc"><img src="../assets/case-studies/13-n8n-no-show-recovery-canvas.jpg" alt="No-show recovery workflow on the real n8n canvas" loading="lazy"></div><figcaption>The workflow in n8n.<span class="sw"> Swipe to see every node.</span></figcaption></figure>
+ <div class="dg"><ol class="steps"><li><b>Find</b> <span>bookings still open 15–180 min after start; never the same one twice</span></li><li><b>Write</b> <span>AI writes a kind SMS and email with the next free slots</span></li><li><b>Send</b> <span>SMS first; if it fails, or there is no number, email</span></li><li><b>Log</b> <span>marked as contacted, follow-up in 2 days</span></li></ol>
+ <figure class="out"><picture><source media="(max-width:760px)" srcset="../assets/case-studies/13-n8n-no-show-recovery-output-mobile.jpg"><img src="../assets/case-studies/13-n8n-no-show-recovery-output.jpg" alt="Output of the No-show recovery test run" loading="lazy"></picture><figcaption>What the test run produced.</figcaption></figure></div>
+ <ul class="kpi"><li><b>11 nodes</b><span>in n8n</span></li><li><b>3.6 s for 4 test bookings</b><span>test run</span></li><li><b>~10 min per no-show</b><span>time saved, estimate</span></li></ul>
+ <p class="res"><a href="https://github.com/mtascone92-boop/matteo-ai-portfolio/blob/main/case-studies/13-n8n-no-show-recovery.md">Full write-up →</a></p>
+</article>
 
- <article class="card">
-  <span class="tag">DEMO · NOT A CLIENT BUILD</span>
-  <h3>Weekly client report</h3>
-  <p class="pb">Monday morning goes on copying ad numbers into emails, for every client.</p>
-  <ol class="wire" style="--c:#4285f4">
-   <li style="--k:#ea4335"><b>Schedule</b> <span>every Monday, 8:00</span></li>
-   <li style="--k:#4285f4"><b>HTTP Request</b> <span>campaign data</span></li>
-   <li style="--k:#fbbc04"><b>Code</b> <span>leads, cost per lead, change vs last week</span></li>
-   <li style="--k:#4285f4"><b>AI comment</b> <span>3 plain bullets, no guesses beyond the numbers</span></li>
-   <li style="--k:#ea4335"><b>Gmail</b> <span>sent under your agency's name</span></li>
-  </ol>
-  <p class="res">6 nodes. <a href="https://github.com/mtascone92-boop/matteo-ai-portfolio/blob/main/case-studies/14-n8n-weekly-client-report.md">How it works →</a></p>
- </article>
+<article class="demo" style="--c:#4285f4">
+ <div class="dh"><span class="tag">DEMO · NOT A CLIENT BUILD</span><h3>Weekly client report</h3><p class="pb">Friday afternoon goes on copying numbers into slides, one client at a time.</p></div>
+ <figure class="canvas"><div class="sc"><img src="../assets/case-studies/14-n8n-weekly-client-report-canvas.jpg" alt="Weekly client report workflow on the real n8n canvas" loading="lazy"></div><figcaption>The workflow in n8n.<span class="sw"> Swipe to see every node.</span></figcaption></figure>
+ <div class="dg"><ol class="steps"><li><b>Numbers</b> <span>14 days of KPIs, this week against last week, drops flagged</span></li><li><b>Write</b> <span>AI writes headline, win, watch and next step; branded HTML email</span></li><li><b>Deliver</b> <span>each client gets the email; failed sends alert #ops-alerts</span></li><li><b>Warn</b> <span>an off-track client pings the account manager on Slack</span></li></ol>
+ <figure class="out"><picture><source media="(max-width:760px)" srcset="../assets/case-studies/14-n8n-weekly-client-report-output-mobile.jpg"><img src="../assets/case-studies/14-n8n-weekly-client-report-output.jpg" alt="Output of the Weekly client report test run" loading="lazy"></picture><figcaption>What the test run produced.</figcaption></figure></div>
+ <ul class="kpi"><li><b>10 nodes</b><span>in n8n</span></li><li><b>2.4 s for 2 test clients</b><span>test run</span></li><li><b>~30 min per client a week</b><span>time saved, estimate</span></li></ul>
+ <p class="res"><a href="https://github.com/mtascone92-boop/matteo-ai-portfolio/blob/main/case-studies/14-n8n-weekly-client-report.md">Full write-up →</a></p>
+</article>
 
-</div>
 </div></section>
 
 <section class="band c"><div class="in">
