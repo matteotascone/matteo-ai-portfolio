@@ -68,6 +68,8 @@ h2{font-size:clamp(32px,4.4vw,54px);max-width:18ch}
 .w:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(0,0,0,.25)}
 .w[hidden]{display:none}
 .shot{background:var(--soft);aspect-ratio:16/9;overflow:hidden;border-bottom:1px solid var(--line)}
+.shot{position:relative}
+.when{position:absolute;top:12px;right:12px;z-index:2;font-size:12px;font-weight:500;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.92);border:1px solid var(--line);color:var(--ink);backdrop-filter:blur(6px)}
 .shot img{width:100%;height:100%;object-fit:cover}
 .meta{padding:24px 26px 28px;display:flex;flex-direction:column;gap:10px;flex:1}
 .tag{display:flex;gap:8px;flex-wrap:wrap;font-size:12.5px;color:var(--mute)}
@@ -158,49 +160,49 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 
 <div class="work">
 
-<article class="w rv" data-c="app"><div class="shot"><img src="assets/work-2026/1-landlord-radar.jpg" alt="Landlord Radar prototype: three questions on the left, a timeline of deadlines with days left on the right" loading="lazy" width="1600" height="900"></div>
+<article class="w rv" data-c="app"><div class="shot"><time class="when" datetime="2026-12">Dec 2026</time><img src="assets/work-2026/1-landlord-radar.jpg" alt="Landlord Radar prototype: three questions on the left, a timeline of deadlines with days left on the right" loading="lazy" width="1600" height="900"></div>
 <div class="meta"><div class="tag"><span>Web app</span><span>Prototype</span></div>
 <h3>A deadline radar for small landlords</h3>
 <p><strong>Three questions, one personal timeline</strong> with days left and the yearly register fee.</p>
 <p>UK landlords with 1–5 homes face rental reform, a new register and quarterly digital tax at once. Every date is checked against official sources.</p><a class="more-l" href="work/landlord-radar/" aria-label="Full case: A deadline radar for small landlords">See the full case <span aria-hidden="true">→</span></a></div></article>
 
-<article class="w rv" data-c="app"><div class="shot"><img src="assets/work-2026/2-energy-calculator.jpg" alt="Energy calculator result: 660 baht saved per month, paid back in 6.8 months, 22 percent of the bill" loading="lazy" width="1600" height="900"></div>
+<article class="w rv" data-c="app"><div class="shot"><time class="when" datetime="2026-12">Dec 2026</time><img src="assets/work-2026/2-energy-calculator.jpg" alt="Energy calculator result: 660 baht saved per month, paid back in 6.8 months, 22 percent of the bill" loading="lazy" width="1600" height="900"></div>
 <div class="meta"><div class="tag"><span>Calculator</span><span>16 countries</span></div>
 <h3>What empty rooms really cost</h3>
 <p><strong>Monthly saving, device cost and payback</strong> for guesthouses and small rentals.</p>
 <p>A built-in reality check rejects any estimate above the bill or outside the usual 10–25% range, so the owner never gets an inflated promise.</p><a class="more-l" href="work/energy-calculator/" aria-label="Full case: What empty rooms really cost">See the full case <span aria-hidden="true">→</span></a></div></article>
 
-<article class="w rv" data-c="app"><div class="shot"><img src="assets/work-2026/3-instagram-app.jpg" alt="Vetrina mobile app: before and after slider on a restaurant photo and the upload screen" loading="lazy" width="1600" height="900"></div>
+<article class="w rv" data-c="app"><div class="shot"><time class="when" datetime="2026-12">Dec 2026</time><img src="assets/work-2026/3-instagram-app.jpg" alt="Vetrina mobile app: before and after slider on a restaurant photo and the upload screen" loading="lazy" width="1600" height="900"></div>
 <div class="meta"><div class="tag"><span>Mobile app</span><span>Prototype · EN/IT</span></div>
 <h3>Restaurant photos fixed in one tap</h3>
 <p><strong>About 10 minutes a week</strong> for a restaurant's whole Instagram.</p>
 <p>Sharpens and resizes photos to 1080×1350, plans 5 stories a week and writes the bio and captions.</p><a class="more-l" href="work/instagram-app/" aria-label="Full case: Restaurant photos fixed in one tap">See the full case <span aria-hidden="true">→</span></a></div></article>
 
-<article class="w rv" data-c="auto"><div class="shot"><img src="assets/work-2026/4-automation-approval-alerts.jpg" alt="Automation diagram: new request, AI draft, approve or edit on Telegram, and an alert path when a step fails" loading="lazy" width="1600" height="900"></div>
+<article class="w rv" data-c="auto"><div class="shot"><time class="when" datetime="2026-12">Dec 2026</time><img src="assets/work-2026/4-automation-approval-alerts.jpg" alt="Automation diagram: new request, AI draft, approve or edit on Telegram, and an alert path when a step fails" loading="lazy" width="1600" height="900"></div>
 <div class="meta"><div class="tag"><span>n8n automation</span><span>Telegram</span></div>
 <h3>Nothing goes out without your approval</h3>
 <p><strong>The AI drafts, you approve on your phone.</strong> Nothing fails silently.</p>
 <p>Every failed step sends an email and a Telegram alert with the step and the reason.</p><a class="more-l" href="work/approval-automation/" aria-label="Full case: Nothing goes out without your approval">See the full case <span aria-hidden="true">→</span></a></div></article>
 
-<article class="w rv" data-c="auto"><div class="shot"><img src="assets/work-2026/8-ai-assistant-demo.jpg" alt="AI assistant demo: the firm's source pages with on/off switches and an answer that cites its source" loading="lazy" width="1600" height="900"></div>
+<article class="w rv" data-c="auto"><div class="shot"><time class="when" datetime="2026-12">Dec 2026</time><img src="assets/work-2026/8-ai-assistant-demo.jpg" alt="AI assistant demo: the firm's source pages with on/off switches and an answer that cites its source" loading="lazy" width="1600" height="900"></div>
 <div class="meta"><div class="tag"><span>AI assistant</span><span>Demo</span></div>
 <h3>An assistant that answers from your own pages</h3>
 <p><strong>Every answer cites its source.</strong> When the answer isn't there, it doesn't guess.</p>
 <p>Instead it asks 4 short questions and drafts a clear email to the firm. Each source can be switched off.</p><a class="more-l" href="work/ai-assistant/" aria-label="Full case: An assistant that answers from your own pages">See the full case <span aria-hidden="true">→</span></a></div></article>
 
-<article class="w rv" data-c="site"><div class="shot"><img src="assets/work-2026/5-landing-before-after.jpg" alt="Landing page before and after: score 7.1 out of 10 before, 8.4 after" loading="lazy" width="1600" height="900"></div>
+<article class="w rv" data-c="site"><div class="shot"><time class="when" datetime="2026-12">Dec 2026</time><img src="assets/work-2026/5-landing-before-after.jpg" alt="Landing page before and after: score 7.1 out of 10 before, 8.4 after" loading="lazy" width="1600" height="900"></div>
 <div class="meta"><div class="tag"><span>Landing page</span><span>Demo company</span></div>
 <h3>Landing page raised from 7.1 to 8.4</h3>
 <p><strong>Local search 6 → 9 out of 10</strong>, mobile PageSpeed 96/100.</p>
 <p>One improvement round with 4 AI models, each change checked by hand. The whole round cost $0.84.</p><a class="more-l" href="work/landing-page/" aria-label="Full case: Landing page raised from 7.1 to 8.4">See the full case <span aria-hidden="true">→</span></a></div></article>
 
-<article class="w rv" data-c="site"><div class="shot"><img src="assets/work-2026/7-clinic-redesign-concept.jpg" alt="Clinic page concept: a 'Where does it hurt?' body map and care grouped into four needs" loading="lazy" width="1600" height="900"></div>
+<article class="w rv" data-c="site"><div class="shot"><time class="when" datetime="2026-12">Dec 2026</time><img src="assets/work-2026/7-clinic-redesign-concept.jpg" alt="Clinic page concept: a 'Where does it hurt?' body map and care grouped into four needs" loading="lazy" width="1600" height="900"></div>
 <div class="meta"><div class="tag"><span>Redesign</span><span>Concept</span></div>
 <h3>Patients find the right care in one tap</h3>
 <p><strong>8 common problems, 4 kinds of care</strong>, one "Book for this" button each.</p>
 <p>Instead of a list of dozens of treatments, the page starts from "Where does it hurt?". No real clinic data shown.</p><a class="more-l" href="work/clinic-concept/" aria-label="Full case: Patients find the right care in one tap">See the full case <span aria-hidden="true">→</span></a></div></article>
 
-<article class="w rv" data-c="book"><div class="shot"><img src="assets/work-2026/6-kdp-cover-test.jpg" alt="Amigurumi book cover next to the same cover at phone size, in black and white and blurred" loading="lazy" width="1600" height="900"></div>
+<article class="w rv" data-c="book"><div class="shot"><time class="when" datetime="2026-12">Dec 2026</time><img src="assets/work-2026/6-kdp-cover-test.jpg" alt="Amigurumi book cover next to the same cover at phone size, in black and white and blurred" loading="lazy" width="1600" height="900"></div>
 <div class="meta"><div class="tag"><span>Amazon KDP</span><span>Cover + interior</span></div>
 <h3>A book cover tested the way buyers see it</h3>
 <p><strong>Strongest of 7 even when blurred</strong>, next to 6 best sellers at phone size.</p>
