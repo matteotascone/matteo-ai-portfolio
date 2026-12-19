@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tre piani di italiano</title>
+<meta name="claude:search" content="Interactive Italian practice page with three weekly plans: building a sentence with colour-coded word tiles, present tense and passato prossimo with an avere-or-essere sorter, and technical vocabulary for international studies with flip cards, a matching game and connectors. Calm, low-motion layout meant to be screen-shared in a short online lesson, with a tips-and-tricks panel for the student.">
+<meta name="author" content="MT-lezioni">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#1b1d22);--ink:light-dark(#22252b,#e9e7e2);--soft:light-dark(#f0eee9,#262931);--line:light-dark(#dcd8cf,#3a3e48);
+--b:light-dark(#2f5d9e,#8db4ea);--r:light-dark(#b8453a,#ef9a90);--g:light-dark(#3d7d55,#8fd0a5);--y:light-dark(#a8761b,#e8c27a);
+--bs:light-dark(#e3ecf8,#22324a);--rs:light-dark(#f8e5e2,#45282a);--gs:light-dark(#e2f1e7,#213a2b);--ys:light-dark(#f7eedb,#40351f);--teach:light-dark(#fff6dc,#3a3220)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,6vw,52px)}h2{font-size:clamp(28px,4vw,40px);margin-bottom:6px}h3{font-size:24px;margin:28px 0 8px}
+.w{max-width:1080px;margin:0 auto;padding:0 16px}
+header{padding:28px 0 0;border-bottom:1px solid var(--line)}
+header p{max-width:62ch;margin:8px 0 0}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.legend span{padding:6px 12px;border-radius:999px;font-weight:600;font-size:15px}
+.b{background:var(--bs);color:var(--b)}.r{background:var(--rs);color:var(--r)}.g{background:var(--gs);color:var(--g)}.y{background:var(--ys);color:var(--y)}
+nav{display:flex;gap:4px;overflow-x:auto;margin-top:10px}
+button{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);padding:6px 14px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+nav button{flex:none;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;font-weight:600;opacity:.65}
+nav button.cur{opacity:1;border-color:var(--ink)}
+main{padding:28px 0 70px}
+.lead{max-width:64ch;margin:4px 0 14px}
+.card{background:var(--soft);border-radius:14px;padding:14px 16px;margin:10px 0}
+.ans{min-height:56px;border-bottom:2px dashed var(--line);display:flex;flex-wrap:wrap;gap:6px;padding:8px 0;margin:6px 0}
+.tiles{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.tile{font-weight:600;font-size:18px;border:0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.msg{font-weight:600;min-height:1.6em}
+.ok{color:var(--g)}.no{color:var(--r)}
+.fix{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px}
+.fix button{text-align:left;min-height:84px;background:var(--soft);border:0;font-size:17px}
+.fix button s{color:var(--r)}.fix button b{color:var(--g);font-weight:700}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cols>div{border-radius:14px;padding:12px;min-height:120px}
+.cols h4{margin:0 0 8px;font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.formula{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:19px;font-weight:600;margin:10px 0}
+.formula span{padding:8px 14px;border-radius:10px}
+.flip{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:10px}
+.flip button{min-height:96px;background:var(--soft);border:0;font-size:18px;font-weight:600}
+.flip button small{display:block;font-weight:400;font-size:14px;opacity:.8}
+.match{display:grid;grid-template-columns:1fr 1.4fr;gap:10px}
+.match div{display:grid;gap:8px;align-content:start}
+.match button{text-align:left}
+.sel{border-color:var(--b)!important;background:var(--bs)!important}
+.done{opacity:.45;pointer-events:none;border-color:var(--g)!important}
+.teach{display:none;background:var(--teach);border-radius:12px;padding:12px 16px;margin:12px 0;font-size:16px;line-height:1.7}
+body.t .teach{display:block}
+.days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:12px 0}
+.days div{background:var(--soft);border-radius:10px;padding:8px;font-size:14px;line-height:1.35}
+.days b{display:block;font-size:13px;opacity:.7}
+footer{border-top:1px solid var(--line);padding:16px 0 30px;font-size:14px;opacity:.75}
+a{color:var(--b)}
+@media(max-width:640px){.cols,.match{grid-template-columns:1fr}.days{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header><div class="w">
+ <div class="row" style="justify-content:space-between;align-items:end">
+  <div><h1>Tre piani di italiano</h1>
+  <p>Una settimana per piano, 10-15 minuti al giorno. Calma e colori: ogni parola ha il suo posto nella frase.</p></div>
+  <button id="tbtn" aria-pressed="false">Trucchi e consigli</button>
+ </div>
+ <div class="legend"><span class="b">CHI</span><span class="r">AZIONE</span><span class="g">COSA</span><span class="y">DOVE / QUANDO / COME</span></div>
+ <nav id="nav"><button data-p="p1">1 · Costruire una frase</button><button data-p="p2">2 · Presente e passato</button><button data-p="p3">3 · Italiano tecnico</button></nav>
+</div></header>
+
+<main class="w">
+<section id="p1">
+ <h2>Costruire una frase</h2>
+ <p class="lead">Tocca le parole nell'ordine giusto. Il colore ti aiuta: prima il blu, poi il rosso, poi verde e giallo.</p>
+ <div class="teach"><b>Trucchi e consigli</b><br>1. Cerca sempre il rosso: senza verbo non c'è frase.<br>2. Il blu (chi) di solito va prima del rosso. "Io" si può anche togliere: <i>guardo la partita</i>.<br>3. Il giallo (quando) può andare all'inizio o alla fine: <i>Oggi studio</i> = <i>Studio oggi</i>.<br>4. Leggi la frase ad alta voce: se suona strana, cambia un tassello.</div>
+ <div class="days"><div><b>Giorno 1</b>Ordine delle parole</div><div><b>Giorno 2</b>Verbo + verbo</div><div><b>Giorno 3</b>Correggi le tue frasi</div><div><b>Giorno 4</b>a + articolo</div><div><b>Giorno 5</b>3 frasi tue</div></div>
+ <div class="card" id="builder"></div>
+ <h3>Le tue frasi, corrette</h3>
+ <p class="lead">Errori tipici, dai messaggi degli studenti. Prima pensa, poi tocca per vedere la versione giusta.</p>
+ <div class="fix" id="fix"></div>
+ <div class="teach"><b>Trucchi e consigli</b><br>1. Due verbi insieme? Il secondo finisce in <b>-are, -ere, -ire</b>: <i>devo dormire</i>, <i>voglio guardare</i>.<br>2. Dopo <b>per</b> e <b>di</b> anche: <i>per guardare</i>, <i>credo di dover</i>.<br>3. a + lo = <b>allo</b>, a + il = <b>al</b>: <i>allo stadio</i>, <i>al mare</i>.<br>4. Sei una ragazza: <i>sono malata, sono stanca, sono andata</i>.</div>
+</section>
+
+<section id="p2" hidden>
+ <h2>Presente e passato prossimo</h2>
+ <p class="lead">Oggi faccio, ieri ho fatto. Il passato ha due pezzi: un aiutante e il participio.</p>
+ <div class="formula"><span class="r">AVERE / ESSERE</span>+<span class="r">-ato · -uto · -ito</span></div>
+ <div class="teach"><b>Trucchi e consigli</b><br>1. Ti muovi o cambi? (andare, arrivare, tornare, restare, nascere) → <b>ESSERE</b>.<br>2. Fai qualcosa a qualcosa? (guardare, mangiare, studiare) → <b>AVERE</b>.<br>3. Con ESSERE la fine segue te: <i>io sono andata</i>, <i>Marco è andato</i>.<br>4. Impara a memoria i 7 speciali: fatto, letto, scritto, preso, visto, stato, venuto.</div>
+ <div class="days"><div><b>Giorno 1</b>Presente io/tu/lei</div><div><b>Giorno 2</b>Avere o essere?</div><div><b>Giorno 3</b>Oggi → ieri</div><div><b>Giorno 4</b>Participi speciali</div><div><b>Giorno 5</b>Il mio weekend</div></div>
+ <h3>Avere o essere?</h3>
+ <p class="lead">Tocca un verbo, poi la colonna giusta.</p>
+ <div class="tiles" id="pool"></div>
+ <div class="cols"><div class="b" id="cA"><h4>AVERE</h4><div class="chips"></div></div><div class="g" id="cE"><h4>ESSERE</h4><div class="chips"></div></div></div>
+ <p class="msg" id="smsg"></p>
+ <h3>Oggi → ieri</h3>
+ <p class="lead">Leggi la frase di oggi, di' la frase di ieri, poi tocca per controllare.</p>
+ <div class="flip" id="oggi"></div>
+</section>
+
+<section id="p3" hidden>
+ <h2>Italiano tecnico</h2>
+ <p class="lead">Le parole delle relazioni internazionali che trovi a lezione e all'esame. Tocca una carta per vedere l'inglese e un esempio.</p>
+ <div class="teach"><b>Trucchi e consigli</b><br>1. Molte parole sono quasi inglesi: <i>cooperation → cooperazione</i>, <i>negotiation → negoziato</i>. -tion diventa spesso <b>-zione</b>.<br>2. Le parole in -zione sono femminili: <i>la</i> cooperazione.<br>3. Studia 3 parole al giorno, non 12. Scrivile in una frase tua.<br>4. All'esame suona meglio <i>Stato</i> che <i>Paese</i>, <i>stipulare</i> che <i>fare</i>.</div>
+ <div class="days"><div><b>Giorno 1</b>Abbina</div><div><b>Giorno 2</b>Connettivi</div><div><b>Giorno 3</b>Da informale a formale</div><div><b>Giorno 4</b>Leggi e rispondi</div><div><b>Giorno 5</b>Il mio paragrafo</div></div>
+ <div class="flip" id="vocab"></div>
+ <h3>Abbina</h3>
+ <p class="lead">Tocca una parola a sinistra, poi la sua definizione.</p>
+ <div class="match"><div id="mL"></div><div id="mR"></div></div>
+ <p class="msg" id="mmsg"></p>
+ <h3>Il connettivo giusto</h3>
+ <p class="lead">inoltre = moreover · tuttavia = however · quindi = therefore · infatti = in fact</p>
+ <div id="conn"></div>
+</section>
+</main>
+<footer><div class="w">Lezioni di Matteo T.</div> · <a href="../../">Portfolio</a></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const show=p=>{document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!==p);document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('cur',b.dataset.p===p))};
+const route=()=>show(['p1','p2','p3'].includes(location.hash.slice(1))?location.hash.slice(1):'p1');
+$('nav').onclick=e=>{const p=e.target.dataset.p;if(p){location.hash=p;route()}};
+addEventListener('hashchange',route);route();
+$('tbtn').onclick=()=>{const on=document.body.classList.toggle('t');$('tbtn').setAttribute('aria-pressed',on)};
+
+// P1 builder
+const S=[
+ {en:'I watch the match at the stadium.',w:[['Io','b'],['guardo','r'],['la partita','g'],['allo stadio','y']]},
+ {en:'Sara studies international sciences in Palermo.',w:[['Sara','b'],['studia','r'],['scienze internazionali','g'],['a Palermo','y']]},
+ {en:'Today I have to sleep.',w:[['Oggi','y'],['io','b'],['devo','r'],['dormire','r']],alt:['io oggi devo dormire']},
+ {en:'My mother speaks Spanish at home.',w:[['Mia madre','b'],['parla','r'],['spagnolo','g'],['a casa','y']]},
+ {en:'I want to study law at university.',w:[['Io','b'],['voglio','r'],['studiare','r'],['diritto','g'],["all'università",'y']]},
+ {en:'Wednesday I went to the stadium.',w:[['Mercoledì','y'],['io','b'],['sono andata','r'],['allo stadio','y']],alt:['io mercoledì sono andata allo stadio','io sono andata allo stadio mercoledì']}
+];
+let si=0,pick=[];
+const shuf=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(x=>x[1]);
+let order=[];
+const drawB=()=>{const s=S[si];const used=new Set(pick);
+ $('builder').innerHTML=`<div class="row" style="justify-content:space-between"><b>Frase ${si+1} di ${S.length}</b><span style="opacity:.75">${s.en}</span></div>
+ <div class="ans">${pick.map((k,i)=>`<button class="tile ${s.w[k][1]}" data-a="${i}">${s.w[k][0]}</button>`).join('')}</div>
+ <div class="tiles">${order.filter(k=>!used.has(k)).map(k=>`<button class="tile ${s.w[k][1]}" data-t="${k}">${s.w[k][0]}</button>`).join('')}</div>
+ <div class="row"><button id="chk">Controlla</button><button id="clr">Ricomincia</button><button id="nx">Frase dopo</button><span class="msg" id="bmsg"></span></div>`};
+const newS=()=>{pick=[];order=shuf(S[si].w.map((_,i)=>i));drawB()};
+$('builder').onclick=e=>{const t=e.target.closest('button');if(!t)return;const s=S[si];
+ if(t.dataset.t!=null){pick.push(+t.dataset.t);drawB()}
+ else if(t.dataset.a!=null){pick.splice(+t.dataset.a,1);drawB()}
+ else if(t.id==='clr'){pick=[];drawB()}
+ else if(t.id==='nx'){si=(si+1)%S.length;newS()}
+ else if(t.id==='chk'){const got=pick.map(k=>s.w[k][0]).join(' ').toLowerCase(),want=s.w.map(x=>x[0]).join(' ').toLowerCase();
+  const ok=pick.length===s.w.length&&(got===want||(s.alt||[]).includes(got));const m=$('bmsg');m.className='msg '+(ok?'ok':'no');
+  m.textContent=ok?'Perfetto! Leggila ad alta voce.':pick.length<s.w.length?'Mancano delle parole.':'Quasi. Dove va il rosso?'}};
+newS();
+
+const F=[['Io credo <s>dovere dormo</s>.','Credo di <b>dover dormire</b>.','Dopo devo: verbo all\'infinito.'],
+ ['Sono andata <s>il</s> stadio.','Sono andata <b>allo</b> stadio.','a + lo = allo (lo stadio).'],
+ ['…per <s>guardo</s> Palermo vs Cremonese.','…per <b>guardare</b> Palermo-Cremonese.','Dopo per: infinito.'],
+ ['Ora sono <s>malato</s>.','Ora sono <b>malata</b>.','Sei una ragazza: -a.'],
+ ['<s>Attualmente</s> è molto freddo.','<b>In questi giorni fa</b> molto freddo.','Il tempo: fa freddo, fa caldo.']];
+$('fix').innerHTML=F.map((f,i)=>`<button data-f="${i}">${f[0]}<small style="display:block;opacity:.6;font-size:14px;margin-top:4px">Tocca per la soluzione</small></button>`).join('');
+$('fix').onclick=e=>{const b=e.target.closest('button');if(!b)return;const f=F[b.dataset.f];b.innerHTML=b.dataset.o?f[0]+'<small style="display:block;opacity:.6;font-size:14px;margin-top:4px">Tocca per la soluzione</small>':`${f[1]}<small style="display:block;font-size:14px;margin-top:4px">${f[2]}</small>`;b.dataset.o=b.dataset.o?'':'1'};
+
+// P2 sorter
+const V=[['guardato','A'],['andata','E'],['mangiato','A'],['arrivata','E'],['studiato','A'],['stata','E'],['preso','A'],['tornata','E'],['letto','A'],['rimasta','E'],['scritto','A'],['partita','E']];
+let vSel=null;const placed={};
+const drawV=()=>{$('pool').innerHTML=V.map((v,i)=>placed[i]?'':`<button class="tile r ${vSel===i?'sel':''}" data-v="${i}">${v[0]}</button>`).join('');
+ for(const c of['A','E'])$('c'+c).querySelector('.chips').innerHTML=V.map((v,i)=>placed[i]===c?`<span class="tile r" style="padding:6px 12px;border-radius:10px">${v[0]}</span>`:'').join('')};
+$('pool').onclick=e=>{const b=e.target.closest('[data-v]');if(b){vSel=+b.dataset.v;drawV()}};
+for(const c of['A','E'])$('c'+c).onclick=()=>{if(vSel==null)return;const m=$('smsg');
+ if(V[vSel][1]===c){placed[vSel]=c;m.className='msg ok';m.textContent=(c==='A'?'ho ':'sono ')+V[vSel][0]+'. Giusto!';vSel=null}
+ else{m.className='msg no';m.textContent=V[vSel][0]+': ti muovi o cambi? Riprova.'}drawV()};
+drawV();
+const O=[['Oggi studio diritto.','Ieri ho studiato diritto.'],['Oggi vado all\'università.','Ieri sono andata all\'università.'],['Oggi ho mal di testa.','Ieri ho avuto mal di testa.'],['Oggi resto a casa.','Ieri sono rimasta a casa.'],['Oggi leggo un articolo.','Ieri ho letto un articolo.'],['Oggi faccio i compiti.','Ieri ho fatto i compiti.']];
+const flip=(id,arr,front,back)=>{$(id).innerHTML=arr.map((x,i)=>`<button data-i="${i}">${front(x)}</button>`).join('');
+ $(id).onclick=e=>{const b=e.target.closest('button');if(!b)return;const x=arr[b.dataset.i];b.innerHTML=b.dataset.o?front(x):back(x);b.dataset.o=b.dataset.o?'':'1'}};
+flip('oggi',O,x=>x[0],x=>`<span style="color:var(--g)">${x[1]}</span>`);
+
+// P3
+const W=[['lo Stato membro','member state',"L'Italia è uno Stato membro dell'UE."],['il trattato','treaty','Il trattato è stato firmato nel 1957.'],["l'accordo bilaterale",'bilateral agreement','Italia e Thailandia hanno un accordo.'],['la sovranità','sovereignty','Ogni Stato ha la sua sovranità.'],['il negoziato','negotiation','Il negoziato è durato due anni.'],['ratificare','to ratify','Il Parlamento ha ratificato il trattato.'],['le sanzioni','sanctions',"L'UE ha approvato nuove sanzioni."],['la cooperazione','cooperation','La cooperazione economica è cresciuta.'],["l'ambasciata",'embassy',"L'ambasciata thailandese è a Roma."],['il diritto internazionale','international law','Regola i rapporti tra Stati.'],["l'ONU",'the UN',"L'ONU è nata nel 1945."],['il vertice','summit','Il vertice si è svolto a Bruxelles.']];
+flip('vocab',W,x=>x[0],x=>`${x[1]}<small>${x[2]}</small>`);
+const M=[['ratificare','approvare ufficialmente un accordo'],['la sovranità','il potere di decidere da soli'],['il vertice','incontro tra capi di Stato'],['le sanzioni','punizioni economiche a un Paese'],["l'ambasciata",'ufficio di un Paese in un altro Paese']];
+const R=shuf(M.map((_,i)=>i));let mSel=null;
+$('mL').innerHTML=M.map((m,i)=>`<button data-l="${i}">${m[0]}</button>`).join('');
+$('mR').innerHTML=R.map(i=>`<button data-r="${i}">${M[i][1]}</button>`).join('');
+$('mL').onclick=e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#mL button').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');mSel=+b.dataset.l};
+$('mR').onclick=e=>{const b=e.target.closest('button');if(!b||mSel==null)return;const m=$('mmsg');
+ if(+b.dataset.r===mSel){b.classList.add('done');const l=document.querySelector(`#mL [data-l="${mSel}"]`);l.classList.remove('sel');l.classList.add('done');m.className='msg ok';m.textContent='Giusto!';mSel=null;
+  if(document.querySelectorAll('#mR .done').length===M.length)m.textContent='Tutte giuste. Brava!'}
+ else{m.className='msg no';m.textContent='Non ancora. Rileggi la definizione.'}};
+const C=[['Il trattato è importante; ___ non tutti gli Stati lo hanno ratificato.','tuttavia'],["La Thailandia esporta riso; ___ è un partner commerciale dell'Italia.",'inoltre'],["Le sanzioni sono forti; ___ l'economia del Paese è in crisi.",'quindi'],["L'ONU è molto grande: ___ ha 193 Stati membri.",'infatti']];
+const opts=['inoltre','tuttavia','quindi','infatti'];
+$('conn').innerHTML=C.map((c,i)=>`<div class="card"><p style="margin:0 0 8px">${c[0]}</p><div class="row" data-c="${i}">${opts.map(o=>`<button data-o="${o}">${o}</button>`).join('')}<span class="msg"></span></div></div>`).join('');
+$('conn').onclick=e=>{const b=e.target.closest('[data-o]');if(!b)return;const r=b.parentNode,c=C[r.dataset.c],m=r.querySelector('.msg'),ok=b.dataset.o===c[1];
+ m.className='msg '+(ok?'ok':'no');m.textContent=ok?'Sì!':'Prova un altro.';if(ok)r.closest('.card').querySelector('p').innerHTML=c[0].replace('___',`<b style="color:var(--g)">${c[1]}</b>`)};
+}
+</script>
+</body>
+</html>
