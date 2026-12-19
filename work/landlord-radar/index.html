@@ -24,11 +24,11 @@ nav:first-of-type .in{display:flex;justify-content:space-between;align-items:cen
 .tag span{font-size:13px;padding:5px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--mute)}
 h1{font-size:clamp(34px,5.2vw,62px);max-width:18ch}
 .lead{font-size:clamp(18px,2vw,22px);color:var(--mute);max-width:46ch;margin:18px 0 0}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:36px 0 0}
+.facts{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:36px 0 0}
 .facts div{background:var(--card);padding:16px 18px}
 .facts dt{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
 .facts dd{margin:4px 0 0;font-size:15px;font-weight:500;line-height:1.35}
-.hero{margin:0;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.hero{position:relative;margin:0;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:var(--card)}
 .nums{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0 0}
 .nums div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
 .nums b{display:block;font-size:clamp(24px,3vw,34px);font-weight:600;letter-spacing:-.03em;line-height:1.1}
@@ -59,8 +59,9 @@ ul.note li::before{background:#c98a00}
 .pn small{display:block;font-weight:400;color:var(--mute);font-size:13px;margin-bottom:4px}
 footer{border-top:1px solid var(--line);padding:26px 0;font-size:14px;color:var(--mute)}
 footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:760px){.facts,.nums{grid-template-columns:1fr 1fr}.cols,.hz{grid-template-columns:1fr}.hz{gap:0}}
+@media(max-width:760px){.facts,.nums{grid-template-columns:1fr 1fr}.facts div:last-child{grid-column:1/-1}.cols,.hz{grid-template-columns:1fr}.hz{gap:0}}
 @media(max-width:420px){.pn{grid-template-columns:1fr}.pn a:last-child{text-align:left}}
+.when{position:absolute;top:14px;right:14px;font-size:13px;font-weight:500;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.92);border:1px solid var(--line)}
 </style></head><body>
 <nav><div class="in"><a class="back" href="../../#work">← All work</a><b>Matteo Tascone</b></div></nav>
 <main>
@@ -68,9 +69,9 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="tag"><span>Web app</span><span>Prototype</span><span>UK</span></div>
 <h1>A deadline radar for small landlords</h1>
 <p class="lead">Three questions, one personal timeline with days left and the yearly register fee.</p>
-<dl class="facts"><div><dt>Type</dt><dd>Web app</dd></div><div><dt>Status</dt><dd>Clickable prototype</dd></div><div><dt>Made for</dt><dd>UK landlords with 1–5 homes</dd></div><div><dt>Data</dt><dd>Public rules and fees, checked by hand</dd></div></dl>
+<dl class="facts"><div><dt>Made</dt><dd>December 2026</dd></div><div><dt>Type</dt><dd>Web app</dd></div><div><dt>Status</dt><dd>Clickable prototype</dd></div><div><dt>Made for</dt><dd>UK landlords with 1–5 homes</dd></div><div><dt>Data</dt><dd>Public rules and fees, checked by hand</dd></div></dl>
 </div></header>
-<div class="in"><figure class="hero"><img src="../../assets/work-2026/1-landlord-radar.jpg" alt="A deadline radar for small landlords" width="1600" height="900"></figure>
+<div class="in"><figure class="hero"><time class="when" datetime="2026-12">Dec 2026</time><img src="../../assets/work-2026/1-landlord-radar.jpg" alt="A deadline radar for small landlords" width="1600" height="900"></figure>
 <section class="nums" aria-label="Key numbers"><div><b>3</b><span>questions to answer</span></div><div><b>5</b><span>deadlines on one page</span></div><div><b>£65</b><span>proposed register fee per home, per year</span></div><div><b>4</b><span>sources checked</span></div></section>
 <div class="cols">
 <section class="blk"><h2><i>1</i>The problem</h2><p>Small UK landlords face three changes at once: the new rental rules, a new property register and quarterly digital tax returns. Each one lives on a different website, in different words. Nobody puts them on one page, for one landlord.</p></section>
