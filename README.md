@@ -1,97 +1,39 @@
-# Matteo Tascone — AI Builder & Automation
+# Matteo Tascone · Tools made to measure
 
-**[Open the designed site →](https://mtascone92-boop.github.io/matteo-ai-portfolio/)** · **[Page for agencies →](https://mtascone92-boop.github.io/matteo-ai-portfolio/agencies/)**
+**[Open the site →](https://mtascone92-boop.github.io/matteo-ai-portfolio/)**
 
-> **I build tools for problems I have lived:** on the restaurant floor, in the auto-parts warehouse, in the workshop, and as a customer, traveler, and tutor.
+> **Tell me what slows you down. I'll build the tool that fixes it.**
 
-I am Matteo Tascone, an independent AI builder and automation creator. I build n8n automations that agencies can resell under their own brand.
+Independent builder in Milan. I make small web apps, calculators, automations and pages for small businesses. You see a free sample on your own case before you pay.
 
-## n8n automations for agencies
-
-White-label workflows: your client sees your agency's name, not mine and not n8n. The three below are **demo builds** with AI, a CRM, duplicate checks and error branches. They exist in my n8n Cloud instance and ran in test mode with sample data on 14 December 2026. **None has been delivered to a client yet**, so there are no client results to quote, and none are invented here. The screenshots are the real n8n canvas and the real output of the test runs.
-
-| Demo | The problem | What it does | Write-up |
+| 8 builds | 7.1 → 8.4 | $0.84 | 30 days |
 |---|---|---|---|
-| **Speed-to-lead** (17 nodes) | A form lead waits until morning and writes to other agencies | AI reads the message, rules score it, hot leads get HubSpot + Slack + a booking email | [Read](case-studies/12-n8n-speed-to-lead.md) |
-| **No-show recovery** (11 nodes) | A client misses the appointment and nobody calls | AI writes a kind rebook SMS, email if the SMS fails, booking marked for follow-up | [Read](case-studies/13-n8n-no-show-recovery.md) |
-| **Weekly client report** (10 nodes) | Friday afternoon spent copying numbers into slides | Week-on-week KPIs, AI summary, branded email, Slack flag when a client is off track | [Read](case-studies/14-n8n-weekly-client-report.md) |
-
-### Speed-to-lead
-
-![Speed-to-lead workflow on the n8n canvas: intake with 200 and 422 replies, skip repeat submissions, AI qualify lead, score, route by tier to HubSpot, Slack, Gmail and Google Sheets, with a Slack alert if the CRM fails](assets/case-studies/12-n8n-speed-to-lead-canvas.jpg)
-
-![Test run output: three leads read by the AI and scored hot 100, warm 40 and cold 0, the Slack alert and the booking email built for the hot lead](assets/case-studies/12-n8n-speed-to-lead-output.jpg)
-
-*Demo, not a client build. Estimated time saved: about 5 minutes per lead (estimate, not measured). [Case study](case-studies/12-n8n-speed-to-lead.md).*
-
-### No-show recovery
-
-![No-show recovery workflow on the n8n canvas: every 15 minutes, find no-shows, skip already contacted, AI write rebook message, SMS with email fallback, mark as contacted](assets/case-studies/13-n8n-no-show-recovery-canvas.jpg)
-
-![Test run output: the rebook SMS and email written by the AI for two clients who missed their appointment](assets/case-studies/13-n8n-no-show-recovery-output.jpg)
-
-*Demo, not a client build. Estimated time saved: about 10 minutes per no-show (estimate, not measured). [Case study](case-studies/13-n8n-no-show-recovery.md).*
-
-### Weekly client report
-
-![Weekly client report workflow on the n8n canvas: Monday 08:00, 14 days of KPIs, this week vs last week, AI summary, branded HTML email with an error alert, off-track flag to the account manager](assets/case-studies/14-n8n-weekly-client-report-canvas.jpg)
-
-![Test run output: the HTML weekly report for a client with leads down 38 percent and the Slack flag sent to the account manager](assets/case-studies/14-n8n-weekly-client-report-output.jpg)
-
-*Demo, not a client build. Estimated time saved: about 30 minutes per client per week (estimate, not measured). [Case study](case-studies/14-n8n-weekly-client-report.md).*
-
-### How we start
-
-1. **Free audit.** I look at how your leads, bookings, and reports move today and send you three concrete points.
-2. **Standard package: 3 workflows + 30 days of support, €990–1,490.** Built on your accounts, under your brand, handed over with notes. A single workflow: €290–490.
+| shown below, each with its own page | landing page score, out of 10 | cost of one AI review round | from start to finished tool, then 30 days of support |
 
 ## Selected work
 
-Screenshots of real pages and builds. Each says what it is: **Live**, **Demo**, **Design study** (not published), or **In progress**.
+Each card opens a full page: the problem, what I built, the result with numbers, how it was checked, and **what is real and what isn't**. Prototypes and demos use sample data. No client names, no client data.
 
 | | |
 |---|---|
-| [![Agency page with the real n8n canvas of the speed-to-lead demo](assets/work/agencies-demos.jpg)](https://mtascone92-boop.github.io/matteo-ai-portfolio/agencies/) **Demo** · Page for agencies | ![Dark offer page hero with hand-drawn coloured rays: Too many workflows. Not enough hands?](assets/work/offer-hook.jpg) **Design study** · Offer page, the question first |
-| ![Black and white block frame around the headline Your brand. My builds.](assets/work/offer-frame.jpg) **Design study** · Block frame | ![Dotted lawn that reveals an early-client gift when you drag across it](assets/work/offer-lawn.jpg) **Design study** · Mow the lawn, a canvas game |
-| [![3D lessons page with a Three.js whiteboard and a talking avatar](assets/work/lessons.jpg)](https://mtascone92-boop.github.io/matteo-ai-portfolio/lessons-3d/) **Live** · 3D lessons | [![Eight-step reasoning flowchart](assets/work/philosophy.jpg)](https://mtascone92-boop.github.io/matteo-ai-portfolio/philosophy/) **Live** · Reasoning flowchart |
+| [![A deadline radar for small landlords](assets/work-2026/1-landlord-radar.jpg)](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/landlord-radar/)<br>**[A deadline radar for small landlords](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/landlord-radar/)**<br><sub>Web app · Prototype</sub><br>Three questions, one personal timeline with days left and the yearly register fee. | [![What empty rooms really cost](assets/work-2026/2-energy-calculator.jpg)](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/energy-calculator/)<br>**[What empty rooms really cost](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/energy-calculator/)**<br><sub>Calculator · 16 countries</sub><br>Monthly saving, device cost and payback, with a built-in reality check (10–25%). |
+| [![Restaurant photos fixed in one tap](assets/work-2026/3-instagram-app.jpg)](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/instagram-app/)<br>**[Restaurant photos fixed in one tap](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/instagram-app/)**<br><sub>Mobile app · Prototype · EN/IT</sub><br>Photo score 69 → 95, sized to 1080×1350, about 10 minutes a week. | [![Nothing goes out without your approval](assets/work-2026/4-automation-approval-alerts.jpg)](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/approval-automation/)<br>**[Nothing goes out without your approval](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/approval-automation/)**<br><sub>Automation · n8n + Telegram</sub><br>The AI drafts, you approve on your phone. Every failure sends an alert. |
+| [![An assistant that answers from your own pages](assets/work-2026/8-ai-assistant-demo.jpg)](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/ai-assistant/)<br>**[An assistant that answers from your own pages](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/ai-assistant/)**<br><sub>AI assistant · Demo</sub><br>Every answer cites its source. When the answer isn't there, it doesn't guess. | [![Landing page raised from 7.1 to 8.4](assets/work-2026/5-landing-before-after.jpg)](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/landing-page/)<br>**[Landing page raised from 7.1 to 8.4](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/landing-page/)**<br><sub>Landing page · Demo company</sub><br>Local search 6 → 9, mobile PageSpeed 96/100, AI review round $0.84. |
+| [![Patients find the right care in one tap](assets/work-2026/7-clinic-redesign-concept.jpg)](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/clinic-concept/)<br>**[Patients find the right care in one tap](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/clinic-concept/)**<br><sub>Redesign · Concept</sub><br>8 common problems, 4 kinds of care, one "Book for this" button each. | [![A book cover tested the way buyers see it](assets/work-2026/6-kdp-cover-test.jpg)](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/kdp-cover/)<br>**[A book cover tested the way buyers see it](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/kdp-cover/)**<br><sub>Amazon KDP · Cover</sub><br>120 attempts; strongest of 7 even blurred, next to 6 best sellers. |
 
-## The code behind it
+## Also built
 
-Short excerpts. No keys, no client data.
+- **[3D Italian lessons](https://mtascone92-boop.github.io/matteo-ai-portfolio/lessons-3d/)** — a Three.js whiteboard for prepositions, with my avatar.
+- **[Three study plans](https://mtascone92-boop.github.io/matteo-ai-portfolio/lessons/three-plans/)** — colour-coded sentence building for an adult student (name changed).
+- **[Sentence course](https://mtascone92-boop.github.io/matteo-ai-portfolio/lessons/sentence-course/)** — tap the coloured words to build Italian sentences (name changed).
+- **[Automations for agencies](https://mtascone92-boop.github.io/matteo-ai-portfolio/agencies/)** — three n8n demo builds (speed-to-lead, no-show recovery, weekly client report), tested with sample data, not yet delivered to a client.
+- **[Reasoning flowchart](https://mtascone92-boop.github.io/matteo-ai-portfolio/philosophy/)** — the eight-step cycle behind every project.
 
-**n8n Code node: lead score** (from the speed-to-lead demo; the AI fields come from the node before it)
+## How it works
 
-```javascript
-const lead = $('Normalize lead').item.json;
-const ai = $json.output || {};          // intent, urgency, summary from the AI node
-let score = 0; const reasons = [];
-const budget = parseInt(String(lead.budget).replace(/[^0-9]/g, ''), 10) || 0;
-if (budget >= 3000) { score += 40; reasons.push('budget ' + lead.budget); }
-else if (budget >= 1000) { score += 20; reasons.push('budget ' + lead.budget); }
-if (ai.intent === 'buy_now') { score += 30; reasons.push('ready to buy'); }
-if (ai.urgency === 'high') { score += 20; reasons.push('urgent'); }
-if (lead.company) { score += 10; reasons.push('company given'); }
-if (ai.intent === 'spam') score = 0;
-const tier = score >= 70 ? 'hot' : score >= 40 ? 'warm' : 'cold';
-return { json: { ...lead, ...ai, score, tier, reasons: reasons.join(', ') } };
-```
-
-**Python: Google Places lead search** (from my own lead-research pipeline)
-
-```python
-def search(q):
-    req = urllib.request.Request(
-        "https://places.googleapis.com/v1/places:searchText",
-        data=json.dumps({"textQuery": q, "pageSize": 20}).encode(),
-        headers={"X-Goog-Api-Key": KEY,  # read from an environment variable
-                 "X-Goog-FieldMask": FIELDS})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r).get("places", [])
-
-for p in search("digital marketing agency"):
-    if p.get("businessStatus") not in (None, "OPERATIONAL"):
-        continue  # closed places never reach the sheet
-```
+1. **Free sample.** You tell me what slows you down; I show you a working sample on your case. €0.
+2. **One tool.** From €290.
+3. **30-day build.** €990–1,490, ready in 30 days, then 30 days of support.
 
 ## Other projects
 
@@ -206,23 +148,6 @@ A faceless storytelling format on Instagram and TikTok. The beat of a post is a 
 ## Tech
 
 n8n · Python · Three.js · HTML/CSS/JavaScript · Grok · Z.ai · DeepSeek · Kimi · Codex · DaVinci Resolve · CapCut · Wispr Flow · Gemini
-
-## Getting Started
-
-The projects are private, local-only builds, so their source code is not part of this repository. These are the real commands I use to run them on my own machine.
-
-### 3D Italian Lessons (Three.js)
-
-The lessons are plain HTML/JavaScript modules, so they only need a local static server (ES modules do not load from `file://`):
-
-```bash
-cd libreria-3d
-python3 -m http.server 8000
-# then open:
-#   http://localhost:8000/lezione-1/index.html
-#   http://localhost:8000/lezione-2/index.html
-#   http://localhost:8000/preposizioni/preposizioni-3d.html   (loads Three.js from a CDN, needs internet)
-```
 
 ## Why this profile
 
