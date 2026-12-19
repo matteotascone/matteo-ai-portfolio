@@ -1,198 +1,257 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Matteo Tascone · AI builder &amp; automation</title>
-<meta name="description" content="Portfolio of Matteo Tascone: n8n automations for agencies, offer pages, interactive lessons and prototypes, with the code behind them.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<title>Matteo Tascone · Tools made to measure</title>
+<meta name="description" content="Matteo Tascone builds small web apps, calculators, automations and pages for small businesses. You see a free sample on your case before you pay.">
+<meta property="og:title" content="Matteo Tascone · Tools made to measure">
+<meta property="og:description" content="Tell me what slows you down. I'll build the tool that fixes it.">
+<meta property="og:image" content="https://mtascone92-boop.github.io/matteo-ai-portfolio/assets/work-2026/2-energy-calculator.jpg">
+<meta name="theme-color" content="#f7f7f5">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff;--alt:#f5f5f7;--ink:#1d1d1f;--mute:#6e6e73;--line:#d2d2d7;--r:#ea4335;--y:#fbbc04;--g:#34a853;--b:#4285f4}
+:root{--bg:#f7f7f5;--card:#fff;--soft:#efefec;--ink:#111;--mute:#6b6b6b;--line:#e3e3df;--acc:#0a66ff;--ok:#1f9d55;--r:20px}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Inter,-apple-system,system-ui,sans-serif;letter-spacing:-.01em;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;letter-spacing:-.011em;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit}
 img{display:block;max-width:100%;height:auto}
-.band{padding:clamp(64px,10vw,128px) max(5vw,18px)}
-.alt{background:var(--alt)}
-.in{max-width:1180px;margin:0 auto}
-.c{text-align:center}
-h1,h2,h3{letter-spacing:-.035em;line-height:1.05;margin:0}
-h1{font-size:clamp(44px,7.4vw,92px);font-weight:800;max-width:13ch;margin:0 auto 24px;text-shadow:1px 1px 0 var(--r),2px 2px 0 var(--r),3px 3px 0 var(--y),4px 4px 0 var(--y),5px 5px 0 var(--g),6px 6px 0 var(--g),7px 7px 0 var(--b),8px 8px 0 var(--b)}
-h2{font-size:clamp(34px,5vw,58px);font-weight:800;margin-bottom:14px}
-.lead{font-size:clamp(19px,2.2vw,25px);color:var(--mute);line-height:1.4;max-width:38ch;margin:0 auto}
-.name{font-weight:700;font-size:18px;margin-bottom:22px}
-.btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:34px}
-.cta{display:inline-flex;align-items:center;padding:16px 28px;min-height:48px;background:var(--ink);color:#fff;border-radius:999px;font-weight:700;text-decoration:none;box-shadow:5px 5px 0 var(--b)}
-.cta.ghost{background:#fff;color:var(--ink);border:2px solid var(--ink);box-shadow:5px 5px 0 var(--y)}
-.cta:focus-visible{outline:3px solid var(--b);outline-offset:3px}
-.hero{position:relative;isolation:isolate;overflow:hidden}
-.hero svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.in{max-width:1200px;margin:0 auto;padding:0 max(5vw,20px)}
+h1,h2,h3{margin:0;letter-spacing:-.035em;line-height:1.06;font-weight:600}
 
-/* work */
-.work{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:30px;margin-top:52px}
-.w{grid-column:span 6;display:flex;flex-direction:column;text-decoration:none}
-.w.big{grid-column:span 12}
-.w.third{grid-column:span 4}
-.shot{border-radius:20px;overflow:hidden;background:#fff;box-shadow:10px 10px 0 var(--ink);border:2px solid var(--ink);aspect-ratio:16/10}
-.w.big .shot{aspect-ratio:16/8}
-.shot img{width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
-a.w:hover .shot img{transform:scale(1.025)}
-.meta{padding:20px 4px 0}
-.lab{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.05em;border-radius:7px;padding:4px 9px;margin-bottom:10px;color:#fff;background:var(--k)}
-.meta h3{font-size:clamp(24px,2.6vw,30px);font-weight:800;margin-bottom:6px}
-.meta p{margin:0;color:var(--mute);max-width:52ch}
-.meta .go{font-weight:700;color:var(--ink);margin-top:8px;display:inline-block}
-@media(max-width:820px){.w,.w.third{grid-column:span 12}.w.big .shot{aspect-ratio:16/10}.shot{box-shadow:6px 6px 0 var(--ink)}}
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:rgba(247,247,245,.82);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
+nav.s{border-bottom-color:var(--line)}
+nav .in{display:flex;align-items:center;justify-content:space-between;height:60px;font-size:15px}
+nav b{font-weight:600}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;color:var(--mute)}
+nav ul a:hover{color:var(--ink)}
+@media(max-width:560px){nav ul li:not(:last-child){display:none}}
 
-/* code */
-.dark{background:#000;color:#f5f5f7}.dark .lead{color:#a1a1a6}
-.code{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:26px;margin-top:46px;text-align:left}
-.pane{background:#111113;border:1px solid #2c2c2e;border-radius:20px;overflow:hidden}
-.bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid #2c2c2e;font-size:13px;color:#a1a1a6}
-.bar i{width:11px;height:11px;border-radius:50%;background:var(--c)}
-.bar b{margin-left:8px;color:#f5f5f7;font-weight:600}
-pre{margin:0;padding:18px 18px 22px;overflow-x:auto;font:13.5px/1.6 "JetBrains Mono",ui-monospace,monospace;color:#d1d1d6}
-.k{color:#ff7a90}.s{color:#9fe0a8}.n{color:#ffd479}.m{color:#7a7a80}.f{color:#8ab4ff}
-.pane p{margin:0;padding:0 18px 20px;color:#a1a1a6;font-size:15px}
+/* hero */
+.hero{padding:clamp(72px,12vw,150px) 0 clamp(48px,7vw,88px)}
+.avail{display:inline-flex;align-items:center;gap:9px;font-size:14px;color:var(--mute);margin-bottom:28px}
+.avail i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(31,157,85,.14)}
+h1{font-size:clamp(40px,6.4vw,80px);max-width:15ch}
+h1 span{color:var(--mute)}
+.lead{font-size:clamp(19px,2vw,22px);color:var(--mute);max-width:40ch;margin:26px 0 0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.cta{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;background:var(--ink);color:#fff;font-weight:500;font-size:16px;text-decoration:none;transition:transform .2s,opacity .2s}
+.cta:hover{transform:translateY(-1px);opacity:.9}
+.cta.ghost{background:transparent;color:var(--ink);border:1px solid #cfcfca}
+.cta:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 
-/* cycle */
-.cyc{list-style:none;padding:0;margin:48px auto 0;display:flex;flex-wrap:wrap;gap:12px;justify-content:center;max-width:980px;counter-reset:s}
-.cyc li{counter-increment:s;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:10px 18px 10px 12px;font-weight:600;box-shadow:4px 4px 0 var(--k);display:flex;align-items:center;gap:10px}
-.cyc li::before{content:counter(s);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;font-size:14px}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:clamp(56px,8vw,96px)}
+.stats div{background:var(--card);padding:26px 24px}
+.stats b{display:block;font-size:clamp(30px,3.4vw,42px);font-weight:600;letter-spacing:-.04em;line-height:1}
+.stats span{display:block;margin-top:10px;font-size:14px;color:var(--mute);line-height:1.4}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}}
 
-/* label key */
-.key{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;margin-top:26px;font-size:15px;color:var(--mute)}
-.key span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--k);margin-right:7px}
+/* sections */
+section.band{padding:clamp(64px,9vw,120px) 0}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:14px}
+h2{font-size:clamp(32px,4.4vw,54px);max-width:18ch}
+.sub{color:var(--mute);max-width:52ch;margin:16px 0 0}
 
-.final .pr{font-size:clamp(36px,5vw,56px);font-weight:800;letter-spacing:-.04em;margin:26px 0 6px}
-footer{padding:40px max(5vw,18px);color:var(--mute);font-size:14px;text-align:center}
-footer a{font-weight:600}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.shot img{transition:none}}
-@media(max-width:600px){h1{text-shadow:1px 1px 0 var(--r),2px 2px 0 var(--y),3px 3px 0 var(--g),4px 4px 0 var(--b)}}
+/* filter */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:36px 0 28px}
+.chips button{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 16px;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.chips button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chips button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 
-/* ===== dark minimal (v3) ===== */
-:root{--bg:#000;--alt:#0a0a0b;--ink:#f5f5f7;--mute:#8e8e93;--line:#2c2c2e;--card:#111113;color-scheme:dark}
-body{background:var(--bg);color:var(--ink)}
-h1{text-shadow:none;font-weight:700;letter-spacing:-.045em}
-h1 em{font-style:normal;color:var(--mute)}
-h2{font-weight:700;letter-spacing:-.04em}
-.alt{background:var(--alt)}
-.cta{background:#f5f5f7;color:#000;box-shadow:none;font-weight:600;transition:transform .2s}
-.cta:hover{transform:translateY(-1px)}
-.cta.ghost,.cta.light{background:transparent;color:var(--ink);border:1px solid #3a3a3c;box-shadow:none}
-.cta:focus-visible{outline:2px solid #f5f5f7}
-.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#30d158;margin-right:8px;vertical-align:1px;box-shadow:0 0 0 4px rgba(48,209,88,.15)}
-footer{border-top:1px solid var(--line)}
-@media(max-width:600px){h1{text-shadow:none}}
-.shot{background:var(--card);border:1px solid var(--line);box-shadow:none;border-radius:18px}
-@media(max-width:820px){.shot{box-shadow:none}}
-.lab{background:transparent!important;color:var(--mute);border:1px solid var(--line);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:11px;padding:4px 9px 4px 8px}
-.lab::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--k);margin-right:7px;vertical-align:1px;filter:saturate(1.4) brightness(1.6)}
-.meta h3{font-weight:700}
-.meta .go{color:var(--ink)}
-.dark{background:var(--alt)}
-.pane{background:#0e0e10;border-color:var(--line)}
-.cyc li{background:transparent;border:1px solid var(--line);box-shadow:none;font-weight:500}
-.cyc li::before{background:#1c1c1e;color:var(--ink)}
-.final{background:#000;border-top:1px solid var(--line)}
-.hero svg path{stroke:#fff;opacity:.16}.hero svg circle{opacity:.6}
-.final .pr{font-weight:700}
+/* work grid */
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.w{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.w:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(0,0,0,.25)}
+.w[hidden]{display:none}
+.shot{background:var(--soft);aspect-ratio:16/9;overflow:hidden;border-bottom:1px solid var(--line)}
+.shot img{width:100%;height:100%;object-fit:cover}
+.meta{padding:24px 26px 28px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tag{display:flex;gap:8px;flex-wrap:wrap;font-size:12.5px;color:var(--mute)}
+.tag span{border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.meta h3{font-size:clamp(21px,2vw,25px);line-height:1.2;letter-spacing:-.025em}
+.meta p{margin:0;font-size:16px;color:var(--mute)}
+.meta p strong{color:var(--ink);font-weight:600}
+@media(max-width:820px){.work{grid-template-columns:1fr}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px;counter-reset:s}
+.steps li{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--soft);font-weight:600;font-size:15px;margin-bottom:22px}
+.steps h3{font-size:22px;letter-spacing:-.02em;margin-bottom:8px}
+.steps p{margin:0;color:var(--mute);font-size:16px}
+.steps{padding:0}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+
+/* offer */
+.offer{background:var(--ink);color:#f5f5f3;border-radius:28px;padding:clamp(36px,6vw,72px);display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end}
+.offer .eyebrow{color:#9a9a96}
+.offer h2{color:#fff}
+.offer .sub{color:#a9a9a5}
+.offer ul{list-style:none;margin:0;padding:0;border-top:1px solid #2c2c2a}
+.offer li{padding:14px 0;border-bottom:1px solid #2c2c2a;display:flex;justify-content:space-between;gap:16px;font-size:16px;color:#d6d6d2}
+.offer li b{color:#fff;font-weight:600;white-space:nowrap}
+.offer .cta{background:#fff;color:var(--ink);margin-top:28px}
+@media(max-width:820px){.offer{grid-template-columns:1fr}}
+
+/* more */
+.more{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.more a{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:transform .3s}
+.more a:hover{transform:translateY(-2px)}
+.more img{aspect-ratio:16/10;object-fit:cover;object-position:top;width:100%;border-bottom:1px solid var(--line)}
+.more div{padding:18px 20px 22px}
+.more b{display:block;font-weight:600;font-size:17px}
+.more span{color:var(--mute);font-size:15px}
+@media(max-width:820px){.more{grid-template-columns:1fr}}
+
+/* contact */
+.contact{text-align:center;padding:clamp(80px,11vw,140px) 0}
+.contact h2{margin:0 auto;max-width:16ch}
+.contact .sub{margin:18px auto 0}
+.contact .btns{justify-content:center}
+footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:14px;color:var(--mute)}
+footer .in{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.w,.more a,.cta{transition:none}}
 </style></head><body>
 
-<section class="band c hero"><div class="in">
-<svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-width="2.2">
-<path d="M600 360 C 470 280, 330 300, 40 150" stroke="#ea4335" opacity=".22"/><path d="M600 360 C 520 210, 470 120, 380 -20" stroke="#fbbc04" opacity=".3"/><path d="M600 360 C 650 230, 760 140, 860 -20" stroke="#34a853" opacity=".22"/><path d="M600 360 C 760 290, 930 310, 1180 170" stroke="#4285f4" opacity=".22"/><path d="M600 360 C 800 430, 980 410, 1210 550" stroke="#ea4335" opacity=".14"/><path d="M600 360 C 400 450, 250 410, -10 590" stroke="#34a853" opacity=".14"/></g>
-<g fill="#f5f5f7" opacity=".35"><circle cx="330" cy="298" r="4"/><circle cx="470" cy="128" r="4"/><circle cx="760" cy="142" r="4"/><circle cx="930" cy="310" r="4"/><circle cx="250" cy="414" r="4"/><circle cx="980" cy="410" r="4"/></g></svg>
-<div class="name">Matteo Tascone · AI builder &amp; automation</div>
-<h1>I build the boring parts so they run themselves.</h1>
-<p class="lead">n8n workflows, offer pages and small web tools. Each one solves a problem I have seen up close.</p>
-<div class="btns"><a class="cta" href="agencies/">For agencies →</a><a class="cta ghost" href="#work">See the work</a></div>
-</div></section>
+<nav id="nav"><div class="in"><b>Matteo Tascone</b>
+<ul><li><a href="#work">Work</a></li><li><a href="#how">How it works</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
 
-<section class="band alt" id="work"><div class="in">
-<div class="c"><h2>Selected work.</h2>
-<p class="lead">Screenshots of real pages and builds. Each one says what it is.</p>
-<div class="key"><span style="--k:#166534">Live</span><span style="--k:#b45309">Demo</span><span style="--k:#6b21a8">Design study</span><span style="--k:#1d4ed8">In progress</span></div></div>
+<header class="hero"><div class="in">
+<div class="avail rv"><i></i>Independent · Milan · Taking new projects</div>
+<h1 class="rv">Tell me what slows you down. <span>I'll build the tool that fixes it.</span></h1>
+<p class="lead rv">Small web apps, calculators, automations, pages and books for small businesses. You see a free sample on your own case before you pay anything.</p>
+<div class="btns rv"><a class="cta" href="#work">See the work</a><a class="cta ghost" href="#contact">Ask for a free sample</a></div>
+
+<div class="stats rv">
+<div><b>8</b><span>recent builds, all shown below</span></div>
+<div><b>7.1 → 8.4</b><span>landing page score after one improvement round</span></div>
+<div><b>$0.84</b><span>AI cost of that whole round</span></div>
+<div><b>30 days</b><span>from yes to running, then 30 days of support</span></div>
+</div>
+</div></header>
+
+<section class="band" id="work"><div class="in">
+<div class="eyebrow rv">Selected work</div>
+<h2 class="rv">Real builds. Each one says what it is.</h2>
+<p class="sub rv">Prototypes and demos made with sample data, plus one book on sale. No client names, no client data.</p>
+
+<div class="chips rv" role="group" aria-label="Filter the work">
+<button type="button" aria-pressed="true" data-f="all">All</button>
+<button type="button" aria-pressed="false" data-f="app">Apps &amp; calculators</button>
+<button type="button" aria-pressed="false" data-f="auto">Automations &amp; AI</button>
+<button type="button" aria-pressed="false" data-f="site">Websites</button>
+<button type="button" aria-pressed="false" data-f="book">Books</button>
+</div>
+
 <div class="work">
 
-<a class="w big" href="agencies/"><div class="shot"><img src="assets/work/agencies-demos.jpg" alt="Agency page: the speed-to-lead demo with the real n8n canvas and the stages of the workflow" loading="lazy"></div>
-<div class="meta"><span class="lab" style="--k:#b45309">Demo</span><h3>n8n automations for agencies</h3><p>Three white-label workflows built in my n8n Cloud and run in test mode with sample data. Not yet delivered to a client.</p><span class="go">Open the page →</span></div></a>
+<article class="w rv" data-c="app"><div class="shot"><img src="assets/work-2026/1-landlord-radar.jpg" alt="Landlord Radar prototype: three questions on the left, a timeline of deadlines with days left on the right" loading="lazy" width="1600" height="900"></div>
+<div class="meta"><div class="tag"><span>Web app</span><span>Prototype</span></div>
+<h3>A deadline radar for small landlords</h3>
+<p><strong>Three questions, one personal timeline</strong> with days left and the yearly register fee.</p>
+<p>UK landlords with 1–5 homes face rental reform, a new register and quarterly digital tax at once. Every date is checked against official sources.</p></div></article>
 
-<a class="w" href="https://github.com/mtascone92-boop/matteo-ai-portfolio/blob/main/case-studies/12-n8n-speed-to-lead.md"><div class="shot" style="background:#f5f6f8"><img src="assets/case-studies/12-n8n-speed-to-lead-canvas.jpg" alt="Speed-to-lead workflow on the real n8n canvas: AI qualification, score, routing to HubSpot, Slack, Gmail and Sheets" style="object-fit:cover;object-position:60% 50%" loading="lazy"></div>
-<div class="meta"><span class="lab" style="--k:#b45309">Demo</span><h3>Speed-to-lead, the real n8n canvas</h3><p>17 nodes: AI reads the form, rules score it, hot leads reach the CRM, Slack and the lead's inbox in seconds.</p></div></a>
+<article class="w rv" data-c="app"><div class="shot"><img src="assets/work-2026/2-energy-calculator.jpg" alt="Energy calculator result: 660 baht saved per month, paid back in 6.8 months, 22 percent of the bill" loading="lazy" width="1600" height="900"></div>
+<div class="meta"><div class="tag"><span>Calculator</span><span>16 countries</span></div>
+<h3>What empty rooms really cost</h3>
+<p><strong>Monthly saving, device cost and payback</strong> for guesthouses and small rentals.</p>
+<p>A built-in reality check rejects any estimate above the bill or outside the usual 10–25% range, so the owner never gets an inflated promise.</p></div></article>
 
-<div class="w"><div class="shot"><img src="assets/work/offer-hook.jpg" alt="Dark offer page hero with bent coloured rays and the headline Too many workflows. Not enough hands?" loading="lazy"></div>
-<div class="meta"><span class="lab" style="--k:#6b21a8">Design study</span><h3>Offer page: the question first</h3><p>A dark opening that asks the agency's own question, with rays drawn by hand instead of a stock burst. Not published.</p></div></div>
+<article class="w rv" data-c="app"><div class="shot"><img src="assets/work-2026/3-instagram-app.jpg" alt="Vetrina mobile app: before and after slider on a restaurant photo and the upload screen" loading="lazy" width="1600" height="900"></div>
+<div class="meta"><div class="tag"><span>Mobile app</span><span>Prototype · EN/IT</span></div>
+<h3>Restaurant photos fixed in one tap</h3>
+<p><strong>About 10 minutes a week</strong> for a restaurant's whole Instagram.</p>
+<p>Sharpens and resizes photos to 1080×1350, plans 5 stories a week and writes the bio and captions.</p></div></article>
 
-<div class="w third"><div class="shot"><img src="assets/work/offer-frame.jpg" alt="Offer page section in black and white blocks with dotted panels around the headline Your brand. My builds." loading="lazy"></div>
-<div class="meta"><span class="lab" style="--k:#6b21a8">Design study</span><h3>Block frame</h3><p>The answer in black, white and dots.</p></div></div>
+<article class="w rv" data-c="auto"><div class="shot"><img src="assets/work-2026/4-automation-approval-alerts.jpg" alt="Automation diagram: new request, AI draft, approve or edit on Telegram, and an alert path when a step fails" loading="lazy" width="1600" height="900"></div>
+<div class="meta"><div class="tag"><span>n8n automation</span><span>Telegram</span></div>
+<h3>Nothing goes out without your approval</h3>
+<p><strong>The AI drafts, you approve on your phone.</strong> Nothing fails silently.</p>
+<p>Every failed step sends an email and a Telegram alert with the step and the reason.</p></div></article>
 
-<div class="w third"><div class="shot"><img src="assets/work/offer-lawn.jpg" alt="Interactive dotted lawn: dragging across it uncovers an early-client gift reading +15 days of support" loading="lazy"></div>
-<div class="meta"><span class="lab" style="--k:#6b21a8">Design study</span><h3>Mow the lawn</h3><p>Drag across the dots to uncover a gift. Built in canvas, with sound.</p></div></div>
+<article class="w rv" data-c="auto"><div class="shot"><img src="assets/work-2026/8-ai-assistant-demo.jpg" alt="AI assistant demo: the firm's source pages with on/off switches and an answer that cites its source" loading="lazy" width="1600" height="900"></div>
+<div class="meta"><div class="tag"><span>AI assistant</span><span>Demo</span></div>
+<h3>An assistant that answers from your own pages</h3>
+<p><strong>Every answer cites its source.</strong> When the answer isn't there, it doesn't guess.</p>
+<p>Instead it asks 4 short questions and drafts a clear email to the firm. Each source can be switched off.</p></div></article>
 
-<div class="w third"><div class="shot"><img src="assets/case-studies/10-dealership-website-vespa-catalog.png" alt="Dealership homepage prototype with a mint Vespa and brand tabs" loading="lazy"></div>
-<div class="meta"><span class="lab" style="--k:#1d4ed8">In progress</span><h3>Scooter dealership homepage</h3><p>One product panel, one next step. Prices are placeholders.</p></div></div>
+<article class="w rv" data-c="site"><div class="shot"><img src="assets/work-2026/5-landing-before-after.jpg" alt="Landing page before and after: score 7.1 out of 10 before, 8.4 after" loading="lazy" width="1600" height="900"></div>
+<div class="meta"><div class="tag"><span>Landing page</span><span>Demo company</span></div>
+<h3>Landing page raised from 7.1 to 8.4</h3>
+<p><strong>Local search 6 → 9 out of 10</strong>, mobile PageSpeed 96/100.</p>
+<p>One improvement round with 4 AI models, each change checked by hand. The whole round cost $0.84.</p></div></article>
 
-<a class="w" href="lessons-3d/"><div class="shot"><img src="assets/work/lessons.jpg" alt="3D lessons page: a Three.js whiteboard with preposition buttons beside an illustrated talking avatar" loading="lazy"></div>
-<div class="meta"><span class="lab" style="--k:#166534">Live</span><h3>3D lessons with a talking avatar</h3><p>Three.js whiteboard, browser voice, lip-sync and live subtitles. No server.</p><span class="go">Open it →</span></div></a>
+<article class="w rv" data-c="site"><div class="shot"><img src="assets/work-2026/7-clinic-redesign-concept.jpg" alt="Clinic page concept: a 'Where does it hurt?' body map and care grouped into four needs" loading="lazy" width="1600" height="900"></div>
+<div class="meta"><div class="tag"><span>Redesign</span><span>Concept</span></div>
+<h3>Patients find the right care in one tap</h3>
+<p><strong>8 common problems, 4 kinds of care</strong>, one "Book for this" button each.</p>
+<p>Instead of a list of dozens of treatments, the page starts from "Where does it hurt?". No real clinic data shown.</p></div></article>
 
-<a class="w" href="philosophy/"><div class="shot"><img src="assets/work/philosophy.jpg" alt="Flowchart of the eight-step reasoning cycle with a loop back to analysis" loading="lazy"></div>
-<div class="meta"><span class="lab" style="--k:#166534">Live</span><h3>How I reason, as a flowchart</h3><p>Find the problem, analyse, strengths and weaknesses, recap, act, look, iterate.</p><span class="go">Open it →</span></div></a>
-
-<a class="w big" href="https://github.com/mtascone92-boop/matteo-ai-portfolio/blob/main/case-studies/03-hakkhao-camping.md"><div class="shot"><img src="assets/case-studies/04-hakkhao-camping-lake-house.jpg" alt="Lakeside house at HakKhao Camping in Buriram, with a garden and the lake under a blue sky" style="object-position:center" loading="lazy"></div>
-<div class="meta"><span class="lab" style="--k:#1d4ed8">In progress</span><h3>HakKhao Camping, Buriram</h3><p>Telling the lake, the garden and the house with checked facts.</p><span class="go">Read the case →</span></div></a>
+<article class="w rv" data-c="book"><div class="shot"><img src="assets/work-2026/6-kdp-cover-test.jpg" alt="Amigurumi book cover next to the same cover at phone size, in black and white and blurred" loading="lazy" width="1600" height="900"></div>
+<div class="meta"><div class="tag"><span>Amazon KDP</span><span>Cover + interior</span></div>
+<h3>A book cover tested the way buyers see it</h3>
+<p><strong>Strongest of 7 even when blurred</strong>, next to 6 best sellers at phone size.</p>
+<p>The test showed the title was the weakest part, so it was reworked before upload.</p></div></article>
 
 </div></div></section>
 
-<section class="band dark c"><div class="in">
-<h2>The code behind it.</h2>
-<p class="lead">Short excerpts. No keys, no client data.</p>
-<div class="code">
-<div class="pane"><div class="bar"><i style="--c:#ea4335"></i><i style="--c:#fbbc04"></i><i style="--c:#34a853"></i><b>n8n Code node · lead score</b></div>
-<pre><span class="k">return</span> $input.<span class="f">all</span>().<span class="f">map</span>(i =&gt; {
-  <span class="k">const</span> l = i.json; <span class="k">let</span> s = <span class="n">0</span>; <span class="k">const</span> why = [];
-  <span class="k">if</span> (l.budget &gt;= <span class="n">2000</span>) { s += <span class="n">40</span>; why.<span class="f">push</span>(<span class="s">'budget'</span>); }
-  <span class="k">if</span> (<span class="s">/urgent|asap|this week/i</span>.<span class="f">test</span>(l.message)) {
-    s += <span class="n">25</span>; why.<span class="f">push</span>(<span class="s">'urgency'</span>); }
-  <span class="k">if</span> (l.service) { s += <span class="n">15</span>; why.<span class="f">push</span>(<span class="s">'service'</span>); }
-  <span class="k">if</span> (!<span class="s">/@(gmail|yahoo|outlook)\./i</span>.<span class="f">test</span>(l.email)) {
-    s += <span class="n">20</span>; why.<span class="f">push</span>(<span class="s">'company email'</span>); }
-  <span class="k">return</span> { json: { ...l, score: s, reasons: why.<span class="f">join</span>(<span class="s">', '</span>),
-    tier: s &gt;= <span class="n">60</span> ? <span class="s">'hot'</span> : <span class="s">'nurture'</span> } };
-});</pre>
-<p>Plain rules, so the agency can read and change them. The reasons travel with the Slack alert.</p></div>
-
-<div class="pane"><div class="bar"><i style="--c:#ea4335"></i><i style="--c:#fbbc04"></i><i style="--c:#34a853"></i><b>Python · Google Places lead search</b></div>
-<pre><span class="k">def</span> <span class="f">search</span>(q):
-    req = urllib.request.<span class="f">Request</span>(
-        <span class="s">"https://places.googleapis.com/v1/places:searchText"</span>,
-        data=json.<span class="f">dumps</span>({<span class="s">"textQuery"</span>: q, <span class="s">"pageSize"</span>: <span class="n">20</span>}).<span class="f">encode</span>(),
-        headers={<span class="s">"X-Goog-Api-Key"</span>: KEY,  <span class="m"># from an env variable</span>
-                 <span class="s">"X-Goog-FieldMask"</span>: FIELDS})
-    <span class="k">with</span> urllib.request.<span class="f">urlopen</span>(req, timeout=<span class="n">30</span>) <span class="k">as</span> r:
-        <span class="k">return</span> json.<span class="f">load</span>(r).<span class="f">get</span>(<span class="s">"places"</span>, [])
-
-<span class="k">for</span> p <span class="k">in</span> <span class="f">search</span>(<span class="s">"digital marketing agency"</span>):
-    <span class="k">if</span> p.<span class="f">get</span>(<span class="s">"businessStatus"</span>) <span class="k">not in</span> (<span class="k">None</span>, <span class="s">"OPERATIONAL"</span>):
-        <span class="k">continue</span>  <span class="m"># closed places never reach the sheet</span></pre>
-<p>Part of my own lead-research pipeline: search, de-duplicate, label every contact as verified or missing.</p></div>
-</div>
-</div></section>
-
-<section class="band c"><div class="in">
-<h2>How I work.</h2>
-<p class="lead">Every project here goes round the same loop.</p>
-<ol class="cyc">
-<li style="--k:#ea4335">Find the problem</li><li style="--k:#fbbc04">Analyse</li><li style="--k:#34a853">Strengths</li><li style="--k:#4285f4">Weaknesses</li><li style="--k:#ea4335">Recap</li><li style="--k:#fbbc04">One action</li><li style="--k:#34a853">Look at the result</li><li style="--k:#4285f4">Iterate</li>
+<section class="band" id="how" style="padding-top:0"><div class="in">
+<div class="eyebrow rv">How it works</div>
+<h2 class="rv">Three steps. You only pay once you've seen it.</h2>
+<ol class="steps">
+<li class="rv"><h3>Tell me where you lose time</h3><p>A short call or a message. Customers, paperwork, reports, a page that doesn't bring work.</p></li>
+<li class="rv"><h3>Get a free sample</h3><p>I build a small working version on your case, so you can judge it with your own eyes.</p></li>
+<li class="rv"><h3>It runs in 30 days</h3><p>If you like it, I finish it and put it in your business. Then 30 days of support.</p></li>
 </ol>
 </div></section>
 
-<section class="band dark c final"><div class="in">
-<h2>Agency with too many workflows?</h2>
-<p class="lead">Start with a free audit. Then 3 workflows with 30 days of support, under your brand.</p>
-<div class="pr">€990–1,490</div>
-<p style="color:#a1a1a6;margin:0">A single workflow: €290–490. Prices in euro, before any VAT.</p>
-<div class="btns"><a class="cta" href="agencies/">See the agency page →</a></div>
+<section class="band" style="padding-top:0"><div class="in">
+<div class="offer rv">
+<div><div class="eyebrow">One offer</div>
+<h2>A tool made to measure, in 30 days.</h2>
+<p class="sub">Fixed quote after the free sample. Half at the start, half on delivery.</p>
+<a class="cta" href="#contact">Ask for a free sample</a></div>
+<ul>
+<li>Free sample on your case <b>€0</b></li>
+<li>Small tool or automation <b>from €290</b></li>
+<li>Complete 30-day build <b>€990–1,490</b></li>
+<li>Support after delivery <b>30 days</b></li>
+</ul>
+</div>
 </div></section>
 
-<footer>Matteo Tascone · <a href="https://github.com/mtascone92-boop/matteo-ai-portfolio">Source and case studies on GitHub</a></footer>
+<section class="band" style="padding-top:0"><div class="in">
+<div class="eyebrow rv">Also built</div>
+<h2 class="rv">Live pages you can open.</h2>
+<div class="more">
+<a class="rv" href="lessons-3d/"><img src="assets/work/lessons.jpg" alt="3D lessons page with a talking avatar beside a whiteboard" loading="lazy"><div><b>3D lessons with a talking avatar</b><span>Three.js whiteboard, voice and live subtitles.</span></div></a>
+<a class="rv" href="agencies/"><img src="assets/work/agencies-demos.jpg" alt="Agency page showing the speed-to-lead demo on the n8n canvas" loading="lazy"><div><b>Automations for agencies</b><span>Three white-label workflows, run on sample data.</span></div></a>
+<a class="rv" href="philosophy/"><img src="assets/work/philosophy.jpg" alt="Flowchart of an eight-step reasoning loop" loading="lazy"><div><b>How I reason, as a flowchart</b><span>Problem, analysis, one action, look, iterate.</span></div></a>
+</div>
+</div></section>
+
+<section class="contact" id="contact"><div class="in">
+<div class="eyebrow rv">Contact</div>
+<h2 class="rv">Got something that eats your time?</h2>
+<p class="sub rv">Reply to the message that brought you here. In 20 minutes I'll show you what I'd build for you.</p>
+<div class="btns rv"><a class="cta" href="https://github.com/mtascone92-boop/matteo-ai-portfolio/tree/main/case-studies">Read the case studies</a></div>
+</div></section>
+
+<footer><div class="in"><span>© 2026 Matteo Tascone · Independent builder, Milan</span><a href="https://github.com/mtascone92-boop/matteo-ai-portfolio">Source on GitHub</a></div></footer>
+
+<script>
+(()=>{const n=document.getElementById('nav');addEventListener('scroll',()=>n.classList.toggle('s',scrollY>8),{passive:true});
+const els=document.querySelectorAll('.rv');
+if(!('IntersectionObserver'in window)){els.forEach(e=>e.classList.add('on'));}else{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});els.forEach(e=>io.observe(e));}
+const bs=document.querySelectorAll('.chips button'),ws=document.querySelectorAll('.w');
+bs.forEach(b=>b.addEventListener('click',()=>{bs.forEach(x=>x.setAttribute('aria-pressed',x===b));const f=b.dataset.f;ws.forEach(w=>{w.hidden=!(f==='all'||w.dataset.c===f);if(!w.hidden)w.classList.add('on')})}));})();
+</script>
 </body></html>
