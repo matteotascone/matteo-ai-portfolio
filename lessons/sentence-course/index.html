@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Costruire la frase italiana</title>
+<meta name="claude:search" content="Intensive step-by-step Italian course on sentence building for an adult learner, meant to be screen-shared in online lessons. Ten steps from subject and verb to long connected sentences, each with a short rule, examples, a word-tile sentence builder and fix-the-mistake cards. A hidden teacher script tells the teacher what to say and what the student does.">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1a2b);--ink:light-dark(#14213d,#eef2f8);--blue:light-dark(#123c69,#8fb8ea);--on:light-dark(#fff,#0e1a2b);--red:#d62828;--ok:#1b7f4b;--soft:light-dark(#eef3f9,#16263d);--line:light-dark(#d6dfeb,#2a3d58);--teach:light-dark(#fff4d6,#3a2f12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,6vw,56px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:26px;margin:22px 0 8px}
+.w{max-width:1100px;margin:0 auto}
+header{background:var(--blue);color:var(--on);padding:24px 16px 0}
+header p{max-width:62ch;margin:8px 0 0}
+.top{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:end}
+button{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:6px 14px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+header button{background:transparent;color:inherit;border-color:currentColor}
+header button.on{background:var(--red);border-color:var(--red);color:#fff}
+nav{display:flex;overflow-x:auto;margin-top:18px;scroll-snap-type:x mandatory}
+nav button{flex:none;border:0;border-radius:0;background:transparent;color:inherit;opacity:.7;padding:10px 14px;scroll-snap-align:start;font-size:15px}
+nav button.cur{opacity:1;background:var(--red);color:#fff;font-weight:700}
+nav button.done::after{content:" ✓"}
+main{padding:30px 16px 60px}
+.step{color:var(--red);font-weight:700;font-size:15px}
+.lead{font-size:19px;max-width:66ch;margin:8px 0 16px}
+.formula{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.formula span{background:var(--blue);color:var(--on);border-radius:10px;padding:8px 14px;font-weight:700;font-size:18px}
+.formula i{align-self:center;font-style:normal;font-size:22px;color:var(--red)}
+.ex{display:grid;gap:8px;margin:10px 0}
+.ex div{background:var(--soft);border-radius:10px;padding:10px 14px;font-size:19px}
+.ex small{display:block;font-size:14px;opacity:.75}
+.build{border:2px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.build .en{font-size:15px;opacity:.8}
+.ans{min-height:54px;border-bottom:3px dashed var(--line);display:flex;flex-wrap:wrap;gap:6px;padding:8px 0;margin:6px 0}
+.tiles{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.tiles button,.ans button{font-size:18px;font-weight:600;background:var(--soft)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.good{border-color:var(--ok)!important;background:light-dark(#e6f5ec,#123524)!important}
+.bad{border-color:var(--red)!important;background:light-dark(#fdeaea,#3a1616)!important}
+.fix{border:2px solid var(--line);border-radius:14px;padding:12px 16px;margin:10px 0}
+.fix .wrong{font-size:19px;text-decoration:line-through;text-decoration-color:var(--red)}
+.fix .right{display:none;font-size:19px;font-weight:700;color:var(--ok);margin-top:6px}
+.fix.open .right{display:block}
+.t{display:none;background:var(--teach);border-left:5px solid #e0a800;border-radius:8px;padding:12px 16px;margin:18px 0;font-size:16px}
+body.teach .t{display:block}.t p{margin:4px 0}.t strong{color:light-dark(#7a5300,#ffd36b)}
+.pager{display:flex;justify-content:space-between;gap:10px;margin-top:30px;flex-wrap:wrap}
+.pager button.main{background:var(--red);border-color:var(--red);color:#fff;font-weight:700}
+.msg{font-weight:700}
+.adj{border-collapse:collapse;margin:12px 0;font-size:19px}.adj th,.adj td{border:2px solid var(--line);padding:8px 16px;text-align:left}.adj tr:first-child th{background:var(--blue);color:var(--on)}
+</style>
+</head>
+<body>
+<header><div class="w">
+ <div class="top">
+  <div>
+   <div>Corso intensivo · Italiano per il lavoro</div>
+   <h1>Costruire la frase italiana</h1>
+   <p>Dieci passi. Ogni passo aggiunge un pezzo alla frase: alla fine sai scrivere frasi lunghe e corrette sul tuo lavoro.</p>
+  </div>
+  <a href="../../" style="color:inherit;font-size:14px">← Portfolio</a><button id="tb" hidden aria-pressed="false"></button>
+ </div>
+ <nav id="nav" aria-label="Passi del corso"></nav>
+</div></header>
+<main><div class="w" id="out"></div></main>
+
+<script>
+{
+const S=[
+{t:"Chi fa cosa",f:["chi","+","verbo","+","cosa"],r:"La frase base italiana è come in inglese: soggetto, verbo, il resto. Ma il soggetto (io, tu, lui…) spesso non si dice: la fine del verbo dice già chi è.",
+ ex:[["(Io) lavoro in ufficio.","-o = io"],["(Tu) lavori molto.","-i = tu"],["Marco lavora la sera.","-a = lui / lei"],["(Noi) lavoriamo insieme.","-iamo = noi"]],
+ b:[["I work in an office","lavoro in un ufficio"],["My colleague speaks English","il mio collega parla inglese"],["We start at nine","cominciamo alle nove"]],
+ x:[["Io lavora in ufficio.","Io lavoro in ufficio."],["Lui parlo italiano.","Lui parla italiano."]],
+ c:["Spiega la regola con 3 verbi del suo lavoro: lavorare, parlare, chiamare. Fai coniugare io/tu/lui ad alta voce.","Lui costruisce le frasi con le tessere, poi dice una frase nuova sul suo lavoro."]},
+{t:"È, c’è, ci sono",f:["è","=","com’è / dov’è"," ","c’è","=","esiste qui"],r:"<b>è</b> (con l’accento) è il verbo essere: descrive. <b>c’è / ci sono</b> dice che qualcosa esiste o si trova in un posto. <b>ce</b> senza apostrofo e senza accento non è un verbo.",
+ ex:[["Il mio capo è vicino.","è = descrive dove si trova"],["C’è una riunione alle tre.","esiste una riunione"],["Ci sono due clienti.","plurale"],["Il lavoro è difficile.","descrive"]],
+ b:[["My boss is nearby","il mio capo è vicino"],["There is a problem","c’è un problema"],["There are many emails","ci sono molte email"]],
+ x:[["Mio capo ce vicino.","Il mio capo è vicino."],["Ce un problema.","C’è un problema."]],
+ c:["Parti dal suo errore vero: “mio capo ce vicino”. Chiedi: “Vuoi dire che il capo esiste o dove si trova?”","Lui scrive in chat 3 frasi su cosa c’è nel suo ufficio (C’è…, Ci sono…, Il mio… è…)."]},
+{t:"Articolo + nome",f:["il / la / un / una","+","nome"],r:"In italiano il nome ha quasi sempre l’articolo davanti. L’articolo cambia con il genere (maschile / femminile) e il numero (uno / tanti).",
+ ex:[["il lavoro → i lavori","maschile"],["la riunione → le riunioni","femminile"],["lo stipendio → gli stipendi","s + consonante"],["l’azienda → le aziende","vocale"]],
+ b:[["The meeting is long","la riunione è lunga"],["The clients are happy","i clienti sono contenti"],["The company is big","l’azienda è grande"]],
+ x:[["Riunione è alle tre.","La riunione è alle tre."],["Un risposta veloce.","Una risposta veloce."]],
+ c:["Ricorda la regola della fine della parola (-zione = femminile). Fai dire il plurale di 5 parole del suo lavoro.","Lui costruisce le frasi e spiega perché ha scelto l’articolo."]},
+{t:"Aggettivi che si accordano",f:["nome","+","aggettivo"],r:"L’aggettivo va <b>dopo</b> il nome: un lavoro <b>nuovo</b>. Ci sono solo <b>due tipi</b> di aggettivo.<br><b>Tipo 1: finisce in -o</b> (nuovo). Ha 4 forme: cambia per maschile/femminile e per uno/tanti.<br><b>Tipo 2: finisce in -e</b> (grande). Ha solo 2 forme: -e per uno, -i per tanti. Maschile o femminile non importa.<br><em>In English: -o adjectives change for gender and number. -e adjectives don’t care about gender, only one or many.</em><table class=adj><tr><th></th><th>uno</th><th>tanti</th></tr><tr><th>maschile</th><td>nuov<b>o</b> · grand<b>e</b></td><td>nuov<b>i</b> · grand<b>i</b></td></tr><tr><th>femminile</th><td>nuov<b>a</b> · grand<b>e</b></td><td>nuov<b>e</b> · grand<b>i</b></td></tr></table>",
+ ex:[["un cliente importante","-e: uguale per M e F"],["una collega brava","-a: femminile"],["i colleghi bravi","-i: maschile plurale"],["le giornate lunghe","-e: femminile plurale"]],
+ b:[["I have a new job","ho un lavoro nuovo"],["She is a very precise colleague","è una collega molto precisa"],["The days are long","le giornate sono lunghe"]],
+ x:[["Una persona preciso.","Una persona precisa."],["I clienti contento.","I clienti contenti."]],
+ c:["Chiedi: “Descrivi il tuo capo con 3 aggettivi.” Correggi solo la fine della parola.","Lui fa l’esercizio con le tessere, poi descrive un collega."]},
+{t:"Il mio, la mia",f:["articolo","+","mio / mia","+","nome"],r:"Il possessivo ha l’articolo davanti: <b>il mio capo</b>, <b>la mia azienda</b>. Eccezione: con la famiglia al singolare non si mette: mia madre, mio fratello.",
+ ex:[["il mio capo","maschile"],["la mia collega","femminile"],["i miei clienti","maschile plurale"],["mia moglie","famiglia: senza articolo"]],
+ b:[["My boss is very kind","il mio capo è molto gentile"],["My colleagues are Italian","i miei colleghi sono italiani"],["My company works in Milan","la mia azienda lavora a Milano"]],
+ x:[["Mio capo è gentile.","Il mio capo è gentile."],["La mia madre lavora.","Mia madre lavora."]],
+ c:["Fai la tabella a voce: il mio / la mia / i miei / le mie con oggetti del suo ufficio.","Lui presenta 3 persone del suo lavoro: “Il mio capo si chiama…”"]},
+{t:"Dove, quando, con chi",f:["verbo","+","a / in / di / da / con / per","+","…"],r:"Le preposizioni piccole collegano il verbo al resto. Le più utili per il lavoro: <b>a</b> + città, <b>in</b> + paese o ufficio, <b>da</b> + tempo (da tre anni), <b>con</b> + persone, <b>per</b> + scopo.",
+ ex:[["Lavoro a Milano.","a + città"],["Vivo in Italia.","in + paese"],["Lavoro qui da tre anni.","da + tempo che continua"],["Parlo con i clienti.","con + persone"]],
+ b:[["I have worked here for two years","lavoro qui da due anni"],["I live in Italy","vivo in Italia"],["I study Italian for work","studio italiano per lavoro"]],
+ x:[["Lavoro in Milano.","Lavoro a Milano."],["Lavoro qui per tre anni.","Lavoro qui da tre anni."]],
+ c:["Il punto chiave è “da”: l’inglese dice “for”, ma in italiano un’azione che continua vuole il presente + da.","Lui risponde: Dove lavori? Da quanto tempo? Con chi? Per cosa studi italiano?"]},
+{t:"Non e le domande",f:["non","+","verbo"],r:"<b>Non</b> va sempre subito prima del verbo. Le domande hanno le stesse parole della frase normale: cambia solo il tono della voce (e il punto di domanda).",
+ ex:[["Non lavoro il sabato.","non + verbo"],["Non ho tempo oggi.","non + verbo"],["Lavori domani?","stessa frase, voce che sale"],["A che ora finisci?","parola domanda all’inizio"]],
+ b:[["I don’t work on Sunday","non lavoro la domenica"],["Do you have time today?","hai tempo oggi"],["When does the meeting start?","quando comincia la riunione"]],
+ x:[["Io lavoro non domani.","Io non lavoro domani."],["Quando la riunione comincia?","Quando comincia la riunione?"]],
+ c:["Fai fare a lui 3 domande a te sul tuo lavoro. Rispondi con un “no” e fai notare dove va il non.","Lui legge le frasi con il tono giusto della domanda."]},
+{t:"Due verbi insieme",f:["voglio / posso / devo","+","verbo in -are / -ere / -ire"],r:"Con <b>volere, potere, dovere</b> il secondo verbo resta all’infinito (la forma del dizionario). Si coniuga solo il primo.",
+ ex:[["Voglio cambiare lavoro.","voglio + infinito"],["Posso parlare con Lei?","posso + infinito"],["Devo finire il report.","devo + infinito"],["Vorrei migliorare il mio italiano.","vorrei = più gentile"]],
+ b:[["I want to improve my Italian","voglio migliorare il mio italiano"],["Can I ask a question?","posso fare una domanda"],["I must finish at six","devo finire alle sei"]],
+ x:[["Voglio lavoro in Italia.","Voglio lavorare in Italia."],["Devo finisco oggi.","Devo finire oggi."]],
+ c:["Collega al colloquio: “Vorrei…” è la parola più utile e gentile. Fagli dire 3 obiettivi di lavoro con vorrei.","Lui costruisce le frasi, poi dice: Che cosa vuoi, puoi e devi fare questa settimana?"]},
+{t:"Ieri: il passato",f:["ho / sono","+","-ato / -uto / -ito"],r:"Per il passato si usano due pezzi: <b>ho</b> + participio (ho lavorato) per quasi tutti i verbi; <b>sono</b> + participio per i verbi di movimento e cambiamento (sono andato, sono arrivato). Con sono, la fine si accorda: sono andato / andata.",
+ ex:[["Ieri ho lavorato fino alle dieci.","ho + -ato"],["Ho avuto una riunione.","ho + -uto"],["Sono arrivato in ritardo.","sono: movimento"],["Ho finito il progetto.","ho + -ito"]],
+ b:[["Yesterday I worked a lot","ieri ho lavorato molto"],["I arrived in Italy in 2023","sono arrivato in Italia nel 2023"],["I finished the report","ho finito il report"]],
+ x:[["Ieri io lavoro molto.","Ieri ho lavorato molto."],["Ho arrivato tardi.","Sono arrivato tardi."]],
+ c:["Chiedi: “Che cosa hai fatto oggi al lavoro?” e fai rispondere con 4 verbi al passato.","Lui scrive in chat 3 frasi su ieri. Correggete insieme."]},
+{t:"Frasi lunghe",f:["frase","+","e / ma / perché / quindi / quando","+","frase"],r:"Per fare una frase lunga, unisci due frasi corte con una parola ponte. <b>e</b> aggiunge, <b>ma</b> contrasta, <b>perché</b> spiega, <b>quindi</b> dà la conseguenza, <b>quando</b> dice il momento.",
+ ex:[["Lavoro molto, ma studio italiano ogni giorno.","ma = contrasto"],["Studio italiano perché voglio lavorare in Italia.","perché = motivo"],["Ho poco tempo, quindi studio la sera.","quindi = conseguenza"],["Quando finisco il lavoro, chiamo la mia famiglia.","quando = momento"]],
+ b:[["I work a lot but I study every day","lavoro molto ma studio ogni giorno"],["I study Italian because I want to work in Italy","studio italiano perché voglio lavorare in Italia"],["I have little time so I study at night","ho poco tempo quindi studio la sera"]],
+ x:[["Studio italiano perché io voglio lavoro in Italia.","Studio italiano perché voglio lavorare in Italia."],["Ho poco tempo, ma quindi studio.","Ho poco tempo, quindi studio la sera."]],
+ c:["Esercizio finale: lui scrive 5 frasi lunghe sulla sua vita e sul suo lavoro, una per ogni parola ponte. Diventano il profilo del CV.","Lui legge il suo paragrafo ad alta voce. Tu correggi solo 3 cose, le più importanti."]}
+];
+const $=id=>document.getElementById(id);
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let done={};try{done=JSON.parse(localStorage.getItem("corsoFrasi")||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem("corsoFrasi",JSON.stringify(done))}catch(e){}};
+let cur=0;
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.join("")===a.slice().sort().join("")?a:a};
+const nav=()=>{$("nav").innerHTML=S.map((s,i)=>`<button data-i="${i}" class="${i===cur?"cur":""} ${done[i]?"done":""}">${i+1}. ${s.t}</button>`).join("");const c=$("nav").querySelector(".cur");c&&c.scrollIntoView({block:"nearest",inline:"nearest"})};
+const show=i=>{
+ cur=i;const s=S[i];
+ $("out").innerHTML=`<div class="step">Passo ${i+1} di ${S.length}</div><h2>${s.t}</h2>
+ <div class="formula">${s.f.map(x=>x==="+"||x==="="?`<i>${x}</i>`:x===" "?"<i>·</i>":`<span>${x}</span>`).join("")}</div>
+ <div class="lead">${s.r}</div>
+ <div class="ex">${s.ex.map(([a,b])=>`<div>${a}<small>${b}</small></div>`).join("")}</div>
+ <h3>Costruisci la frase</h3>
+ ${s.b.map(([en,it],k)=>`<div class="build" data-k="${k}"><div class="en">${esc(en)}</div><div class="ans"></div><div class="tiles">${shuffle(it.split(" ")).map(w=>`<button>${esc(w)}</button>`).join("")}</div><div class="row"><button class="chk">Controlla</button><button class="clr">Ricomincia</button><span class="msg"></span></div></div>`).join("")}
+ <h3>Trova l’errore</h3>
+ ${s.x.map(([w,r])=>`<div class="fix"><div class="wrong">${esc(w)}</div><div class="right">${esc(r)}</div><button>Mostra la frase giusta</button></div>`).join("")}
+ <div class="t"><p><strong>Tu:</strong> ${s.c[0]}</p><p><strong>Lui:</strong> ${s.c[1]}</p><p><strong>Tempo:</strong> 10–15 minuti per passo. Un passo per lezione breve, due passi in una lezione da 50 minuti.</p></div>
+ <div class="pager"><button id="prev" ${i?"":"disabled"}>← Passo precedente</button><button id="next" class="main">${i<S.length-1?"Passo fatto, avanti →":"Corso finito ✓"}</button></div>`;
+ nav();try{history.replaceState(null,"","#passo-"+(i+1))}catch(e){}
+};
+$("out").addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;
+ const box=b.closest(".build");
+ if(box){
+  const ans=box.querySelector(".ans"),tiles=box.querySelector(".tiles"),msg=box.querySelector(".msg");
+  if(b.parentElement===tiles){ans.appendChild(b);msg.textContent="";box.classList.remove("good","bad");return}
+  if(b.parentElement===ans){tiles.appendChild(b);msg.textContent="";box.classList.remove("good","bad");return}
+  const it=S[cur].b[box.dataset.k][1];
+  if(b.classList.contains("chk")){const got=[...ans.children].map(x=>x.textContent).join(" ");const ok=got===it;box.classList.remove("good","bad");box.classList.add(ok?"good":"bad");msg.textContent=ok?"Perfetto!":(tiles.children.length?"Mancano delle parole.":"Quasi. Guarda l’ordine.");return}
+  if(b.classList.contains("clr")){[...ans.children].forEach(x=>tiles.appendChild(x));msg.textContent="";box.classList.remove("good","bad");return}
+ }
+ const fx=b.closest(".fix");if(fx){fx.classList.toggle("open");b.textContent=fx.classList.contains("open")?"Nascondi":"Mostra la frase giusta";return}
+ if(b.id==="prev"&&cur>0){show(cur-1);scrollTo(0,0)}
+ if(b.id==="next"){done[cur]=1;save();if(cur<S.length-1){show(cur+1);scrollTo(0,0)}else nav()}
+});
+$("nav").addEventListener("click",e=>{const b=e.target.closest("button");if(b)show(+b.dataset.i)});
+addEventListener("keydown",e=>{if(e.target.tagName==="INPUT")return;if(e.key==="ArrowRight"&&cur<S.length-1)show(cur+1);if(e.key==="ArrowLeft"&&cur>0)show(cur-1)});
+$("tb").addEventListener("click",()=>{const on=document.body.classList.toggle("teach");$("tb").classList.toggle("on",on);$("tb").setAttribute("aria-pressed",on)});
+const m=/^#passo-(\d+)$/.exec(location.hash);show(m?Math.min(S.length,Math.max(1,+m[1]))-1:0);
+addEventListener("hashchange",()=>{const m=/^#passo-(\d+)$/.exec(location.hash);if(m&&+m[1]-1!==cur)show(Math.min(S.length,+m[1])-1)});
+}
+</script>
+</body>
+</html>
