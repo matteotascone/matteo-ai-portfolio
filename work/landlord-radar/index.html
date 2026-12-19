@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>A deadline radar for small landlords · Matteo Tascone</title>
+<meta name="description" content="Three questions, one personal timeline with days left and the yearly register fee.">
+<meta property="og:title" content="A deadline radar for small landlords">
+<meta property="og:description" content="Three questions, one personal timeline with days left and the yearly register fee.">
+<meta property="og:image" content="https://mtascone92-boop.github.io/matteo-ai-portfolio/assets/work-2026/1-landlord-radar.jpg">
+<meta name="theme-color" content="#f7f7f5">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{color-scheme:light;--bg:#f7f7f5;--card:#fff;--soft:#efefec;--ink:#111;--mute:#6b6b6b;--line:#e3e3df;--acc:#0a66ff;--ok:#1f9d55;--r:20px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;letter-spacing:-.011em;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}img{display:block;max-width:100%;height:auto}
+.in{max-width:1100px;margin:0 auto;padding:0 max(5vw,20px)}
+h1,h2,h3{margin:0;letter-spacing:-.03em;line-height:1.1;font-weight:600}
+nav:first-of-type{position:sticky;top:0;z-index:10;background:rgba(247,247,245,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav:first-of-type .in{display:flex;justify-content:space-between;align-items:center;height:58px;font-size:15px}
+.back{text-decoration:none;color:var(--mute)}.back:hover{color:var(--ink)}
+.top{padding:clamp(48px,8vw,96px) 0 clamp(28px,4vw,44px)}
+.tag{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.tag span{font-size:13px;padding:5px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--mute)}
+h1{font-size:clamp(34px,5.2vw,62px);max-width:18ch}
+.lead{font-size:clamp(18px,2vw,22px);color:var(--mute);max-width:46ch;margin:18px 0 0}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:36px 0 0}
+.facts div{background:var(--card);padding:16px 18px}
+.facts dt{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+.facts dd{margin:4px 0 0;font-size:15px;font-weight:500;line-height:1.35}
+.hero{margin:0;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0 0}
+.nums div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.nums b{display:block;font-size:clamp(24px,3vw,34px);font-weight:600;letter-spacing:-.03em;line-height:1.1}
+.nums span{display:block;font-size:14px;color:var(--mute);margin-top:6px;line-height:1.4}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:clamp(40px,6vw,72px)}
+.blk{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,3vw,32px)}
+.blk h2,.honest h2,.gal h2,.ask h2{font-size:clamp(21px,2.2vw,26px);display:flex;align-items:center;gap:12px}
+.blk h2 i{font-style:normal;font-size:13px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;display:inline-grid;place-items:center;flex:none}
+.blk p{margin:14px 0 0;color:#333}
+ul{margin:14px 0 0;padding:0;list-style:none}
+li{position:relative;padding-left:22px;margin:9px 0;color:#333;font-size:17px;line-height:1.5}
+li::before{content:"";position:absolute;left:4px;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--mute)}
+ul.ok li::before{content:"✓";background:none;color:var(--ok);font-weight:700;width:auto;height:auto;top:0;left:0;font-size:15px}
+ul.note li::before{background:#c98a00}
+.honest{margin-top:14px;background:var(--soft);border-radius:var(--r);padding:clamp(22px,3vw,32px)}
+.hz{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:6px}
+.honest h3{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin-top:12px}
+.gal{margin-top:clamp(40px,6vw,72px)}
+.g{margin:18px 0 0;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.g img{margin:0 auto}
+.g figcaption{padding:14px 18px;font-size:15px;color:var(--mute);border-top:1px solid var(--line)}
+.ask{margin-top:clamp(40px,6vw,72px);background:var(--ink);color:#fff;border-radius:var(--r);padding:clamp(28px,4vw,48px)}
+.ask p{color:#bdbdbd;max-width:46ch;margin:12px 0 24px}
+.cta{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-weight:500;font-size:16px}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0 clamp(48px,7vw,88px)}
+.pn a{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;text-decoration:none;font-weight:500;font-size:16px;line-height:1.35}
+.pn a:last-child{text-align:right}.pn a:hover{border-color:#bbb}
+.pn small{display:block;font-weight:400;color:var(--mute);font-size:13px;margin-bottom:4px}
+footer{border-top:1px solid var(--line);padding:26px 0;font-size:14px;color:var(--mute)}
+footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:760px){.facts,.nums{grid-template-columns:1fr 1fr}.cols,.hz{grid-template-columns:1fr}.hz{gap:0}}
+@media(max-width:420px){.pn{grid-template-columns:1fr}.pn a:last-child{text-align:left}}
+</style></head><body>
+<nav><div class="in"><a class="back" href="../../#work">← All work</a><b>Matteo Tascone</b></div></nav>
+<main>
+<header class="top"><div class="in">
+<div class="tag"><span>Web app</span><span>Prototype</span><span>UK</span></div>
+<h1>A deadline radar for small landlords</h1>
+<p class="lead">Three questions, one personal timeline with days left and the yearly register fee.</p>
+<dl class="facts"><div><dt>Type</dt><dd>Web app</dd></div><div><dt>Status</dt><dd>Clickable prototype</dd></div><div><dt>Made for</dt><dd>UK landlords with 1–5 homes</dd></div><div><dt>Data</dt><dd>Public rules and fees, checked by hand</dd></div></dl>
+</div></header>
+<div class="in"><figure class="hero"><img src="../../assets/work-2026/1-landlord-radar.jpg" alt="A deadline radar for small landlords" width="1600" height="900"></figure>
+<section class="nums" aria-label="Key numbers"><div><b>3</b><span>questions to answer</span></div><div><b>5</b><span>deadlines on one page</span></div><div><b>£65</b><span>proposed register fee per home, per year</span></div><div><b>4</b><span>sources checked</span></div></section>
+<div class="cols">
+<section class="blk"><h2><i>1</i>The problem</h2><p>Small UK landlords face three changes at once: the new rental rules, a new property register and quarterly digital tax returns. Each one lives on a different website, in different words. Nobody puts them on one page, for one landlord.</p></section>
+<section class="blk"><h2><i>2</i>What I built</h2><ul><li>Three questions: how many homes, where, and yearly income.</li><li>A personal timeline: what is already live, what comes next, and how many days are left.</li><li>The yearly register fee for the number of homes entered, clearly marked &quot;proposed, not final&quot;.</li><li>Plain English, one line per deadline. No legal jargon.</li></ul></section>
+<section class="blk"><h2><i>3</i>The result</h2><p>A working, clickable prototype. Every date and figure was checked against official and industry sources before it went on the page. Next step: a test with real landlords.</p></section>
+<section class="blk"><h2><i>4</i>How it was checked</h2><ul class="ok"><li>Dates and thresholds from HMRC and official government pages.</li><li>Register fee from industry sources (Savills), marked as a proposal.</li><li>Software and timing details cross-checked with Xero and IPSE guides.</li><li>The page says clearly that it is a guide, not legal or tax advice.</li></ul></section>
+</div>
+<section class="honest"><h2>What's real, and what isn't</h2><div class="hz">
+<div><h3>Real</h3><ul class="ok"><li>The rules, dates and fees shown (as of December 2026).</li><li>The app works: change an answer and the timeline changes.</li></ul></div>
+<div><h3>Good to know</h3><ul class="note"><li>Not yet tested with landlords.</li><li>Fees still proposed by the government are labelled as such.</li></ul></div></div></section>
+<section class="gal"><h2>More screens</h2><figure class="g"><img src="../../assets/work-detail/radar-app.jpg" alt="The prototype: three answers on the left, the personal timeline on the right." loading="lazy"><figcaption>The prototype: three answers on the left, the personal timeline on the right.</figcaption></figure></section>
+<section class="ask"><h2>Could this help your work?</h2><p>Tell me what slows you down. You see a free sample on your own case before you pay anything.</p><a class="cta" href="../../#contact">Ask for a free sample</a></section>
+<nav class="pn" aria-label="More work"><a href="../kdp-cover/"><small>← Previous</small>A book cover tested the way buyers see it</a><a href="../energy-calculator/"><small>Next →</small>What empty rooms really cost</a></nav>
+</div></main>
+<footer><div class="in"><span>© 2026 Matteo Tascone · Independent builder, Milan</span><a href="../../">Home</a></div></footer>
+</body></html>
