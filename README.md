@@ -1,6 +1,6 @@
 # Matteo Tascone · AI Operations, Process Analysis & Automation Builder
 
-**[Open the site →](https://mtascone92-boop.github.io/matteo-ai-portfolio/)** · **[GitHub](https://github.com/mtascone92-boop)**
+**[Open the site →](https://mtascone92-boop.github.io/matteo-ai-portfolio/)** · **[GitHub](https://github.com/mtascone92-boop)** · **[LinkedIn](https://www.linkedin.com/in/matteo-tascone)** · **[Email](mailto:mtascone92@gmail.com)**
 
 AI Operations, Process Analysis, Problem Solving and Automation Builder in Milan. I map operational bottlenecks, score the 80/20 of a process, and build n8n and web tools with human-in-the-loop controls, error alerts, and figures that can be checked.
 
@@ -76,5 +76,7 @@ n8n · Python · HTML/CSS/JavaScript · Three.js · Grok · Z.ai · DeepSeek · 
 
 ## Get in touch
 
+- LinkedIn: [https://www.linkedin.com/in/matteo-tascone](https://www.linkedin.com/in/matteo-tascone)
+- Email: [mtascone92@gmail.com](mailto:mtascone92@gmail.com)
 - GitHub: [https://github.com/mtascone92-boop](https://github.com/mtascone92-boop)
 - Portfolio: [https://mtascone92-boop.github.io/matteo-ai-portfolio/](https://mtascone92-boop.github.io/matteo-ai-portfolio/)
