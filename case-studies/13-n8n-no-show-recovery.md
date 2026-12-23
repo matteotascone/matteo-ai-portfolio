@@ -6,7 +6,7 @@
 
 ![Demo](https://img.shields.io/badge/Demo-b45309)
 
-[← All projects](../README.md#n8n-automations-for-agencies)
+[← All projects](../README.md)
 
 ## The problem
 
@@ -37,6 +37,6 @@ Checking the diary, writing a message and updating the booking takes about 10 mi
 
 ## For a client
 
-The booking source (Google Sheets, Calendly, Cal.com or the clinic's own system), the SMS provider, the tone of the message and the follow-up rule are set during setup, under the agency's brand.
+The booking source (Google Sheets, Calendly, Cal.com or the clinic's own system), the SMS provider, the tone of the message and the follow-up rule are set during setup. A person can still call; the workflow finds the no-show, writes the message, and logs the contact.
 
-[← Portfolio](../README.md#n8n-automations-for-agencies)
+[← Portfolio](../README.md)

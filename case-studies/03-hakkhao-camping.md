@@ -6,7 +6,7 @@
 
 ![In Progress](https://img.shields.io/badge/In_Progress-1d4ed8)
 
-[← All projects](../README.md#projects)
+[← Archive](../ARCHIVE.md)
 
 ## Lived-experience context
 
@@ -56,4 +56,4 @@ Unmeasured claims such as "5 minutes" stay out.
 
 *ฮักเขา (HakKhao) Camping, Buriram. The house, the garden, and the lake. No people in the frame.*
 
-[← All projects](../README.md#projects) · [Nai Baan Coffee](04-nai-baan-coffee.md) · [MotoGP 2027 and the 80/20 pipeline](09-motogp-buriram-and-local-pipeline.md)
+[← Archive](../ARCHIVE.md) · [Nai Baan Coffee](04-nai-baan-coffee.md) · [MotoGP 2027 and the 80/20 pipeline](09-motogp-buriram-and-local-pipeline.md)

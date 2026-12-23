@@ -8,7 +8,7 @@
 
 **The logo was created by the client.**
 
-[← All projects](../README.md#projects)
+[← All projects](../README.md)
 
 ## Lived-experience context
 
@@ -35,7 +35,7 @@ The page should lead the visitor to one of four actions: book a service, ask for
 
 ### Decisions in the prototype
 
-- A hero with a scooter and the model name. A click opens a side panel about half the screen wide, the same pattern I use as a tutor on Preply.
+- A hero with a scooter and the model name. A click opens a side panel about half the screen wide.
 - A top band of about one third of the page, which can expand.
 - Rotating 3D helmets, as a later layer. The 3D video is still missing.
 - Prices shown as `da € –` placeholders. No price was invented to fill a card.
@@ -59,4 +59,4 @@ Still open: final prices (the cards still say `da € –`), HD Kymco photos, th
 
 *Homepage prototype, 11 December 2026. Scooter lightbox and brand-tab catalog. Prices read `da € –`. Two Vespa cards are labelled `MODELLO MANCANTE` and `MODELLO PROPOSTO`. The logo was created by the client. This crop leaves the header out, so the logo is not shown.*
 
-[← All projects](../README.md#projects)
+[← All projects](../README.md)

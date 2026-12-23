@@ -6,11 +6,11 @@
 
 ![Demo](https://img.shields.io/badge/Demo-b45309)
 
-[← All projects](../README.md#n8n-automations-for-agencies)
+[← All projects](../README.md)
 
 ## The problem
 
-An agency spends Friday afternoon copying numbers from ad platforms into slides, one client at a time. The report is a table nobody reads, and when a campaign goes wrong the client often spots it before the agency does.
+An operations team spends Friday afternoon copying numbers from ad platforms into slides, one client at a time. The report is a table nobody reads, and when a campaign goes wrong the client often spots it before the team does.
 
 ## The workflow
 
@@ -36,6 +36,6 @@ A hand-made weekly report takes about 30 minutes per client. With 10 clients tha
 
 ## For a client
 
-The data sources (GA4, Google Ads, Meta Ads or a sheet), the KPIs, the alert thresholds, the logo and colours of the email are set during setup, under the agency's brand.
+The data sources (GA4, Google Ads, Meta Ads or a sheet), the KPIs, the alert thresholds, the logo and colours of the email are set during setup. A person still owns the next step when a client is off track; the workflow writes the report and raises the flag.
 
-[← Portfolio](../README.md#n8n-automations-for-agencies)
+[← Portfolio](../README.md)

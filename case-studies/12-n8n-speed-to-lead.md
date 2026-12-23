@@ -6,11 +6,11 @@
 
 ![Demo](https://img.shields.io/badge/Demo-b45309)
 
-[← All projects](../README.md#n8n-automations-for-agencies)
+[← All projects](../README.md)
 
 ## The problem
 
-A request lands on the contact form at 9 pm. Someone reads it the next morning, and by then the lead has written to two other agencies. Every lead also waits in the same queue, so a £4,500 job with a deadline sits behind a spam message selling backlinks.
+A request lands on the contact form at 9 pm. Someone reads it the next morning, and by then the lead has written to two other teams. Every lead also waits in the same queue, so a £4,500 job with a deadline sits behind a spam message selling backlinks.
 
 ## The workflow
 
@@ -27,7 +27,7 @@ A request lands on the contact form at 9 pm. Someone reads it the next morning, 
 
 ### How the score works
 
-The AI only reads the message. The points are plain rules the agency can change:
+The AI only reads the message. The points are plain rules the operations team can change:
 
 | Signal | Points |
 |---|---|
@@ -51,6 +51,6 @@ Reading, sorting and answering one form by hand takes about 5 minutes. At 100 fo
 
 ## For a client
 
-The form fields, the CRM (HubSpot, Pipedrive or a sheet), the Slack channel, the booking link and the score thresholds are set during setup, under the agency's brand. The AI model can be swapped for the one the agency already pays for.
+The form fields, the CRM (HubSpot, Pipedrive or a sheet), the Slack channel, the booking link and the score thresholds are set during setup. The AI model can be swapped for the one the team already uses. A person still owns the hot-lead follow-up; the workflow scores, routes and alerts.
 
-[← Portfolio](../README.md#n8n-automations-for-agencies)
+[← Portfolio](../README.md)

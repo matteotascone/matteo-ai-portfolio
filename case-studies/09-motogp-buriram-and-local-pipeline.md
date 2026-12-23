@@ -10,7 +10,7 @@
 
 **[Open the 16-page pipeline (PDF)](../docs/Pipeline_servizi_80-20_ristoranti_caffe.pdf)**
 
-[← All projects](../README.md#projects)
+[← Archive](../ARCHIVE.md)
 
 ## Lived-experience context
 
@@ -55,7 +55,7 @@ Six phases. Phases 0–2 prepare the data. Phase 3 is three blocks that can run 
 | 0 · Intake | Questionnaire, and read-only access to profiles | The client answers |
 | 1 · Audit | Look at the business as a new customer: map, social, platforms, contact, photos, menu | No decision yet. A dated baseline |
 | 2 · Analysis | Where the customer is lost, what makes the place different, an 80/20 filter | The client approves, at most 3 priorities and 1 experiment |
-| 3A · Attention | Photo, video, and social (TikTok, YouTube, Instagram, Facebook) | The client approves before anything is published |
+| 3A · Attention | Photo, video, and public channels | The client approves before anything is published |
 | 3B · Trust | Booking platforms (Airbnb, Agoda, Booking.com) only if there are rooms, plus the map listing | The client approves each listing |
 | 3C · Closing | Direct bookings and contacts (the document calls this D&D): one contact point, ready replies, an invitation to come back | The client approves the texts |
 | 4 · Measure | A few numbers, on fixed dates, channel by channel | No decision in the reading itself |
@@ -87,4 +87,4 @@ The reusable artifact is the PDF above. The MotoGP page is a draft title band pl
 
 **[Open or download the full PDF](../docs/Pipeline_servizi_80-20_ristoranti_caffe.pdf)** — 16 pages, Italian and Thai.
 
-[← All projects](../README.md#projects) · [HakKhao Camping](03-hakkhao-camping.md) · [Nai Baan Coffee](04-nai-baan-coffee.md) · [Korat hotel](02-korat-hotel-expo-2029.md)
+[← Archive](../ARCHIVE.md) · [HakKhao Camping](03-hakkhao-camping.md) · [Nai Baan Coffee](04-nai-baan-coffee.md) · [Korat hotel](02-korat-hotel-expo-2029.md)
