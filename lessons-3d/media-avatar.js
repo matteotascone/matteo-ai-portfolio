@@ -1,15 +1,11 @@
 // 3D Italian Lessons — Phase 2: lesson video / 3D toggle + Matteo avatar speech & lip-sync state machine.
 
-// Lesson video slot. Set ONE of these to a real, public video from @SpeakItalianWithMatteo.
-// (No public video was found on the channel when this page was built, so the placeholder shows.)
-export const LESSON_VIDEO = { youtubeId: "", mp4: "" };
+// Lesson video slot. Set mp4 to a local file when a lesson video is ready.
+export const LESSON_VIDEO = { mp4: "" };
 
 export function initVideoPanel({ onShow3D } = {}) {
   const frame = document.getElementById("videoFrame");
-  if (frame && LESSON_VIDEO.youtubeId && /^[\w-]{11}$/.test(LESSON_VIDEO.youtubeId)) {
-    frame.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + LESSON_VIDEO.youtubeId + '?rel=0" title="Lezione di italiano con Matteo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>';
-    frame.classList.add("has-video");
-  } else if (frame && LESSON_VIDEO.mp4) {
+  if (frame && LESSON_VIDEO.mp4) {
     frame.innerHTML = '<video controls preload="metadata" src="' + LESSON_VIDEO.mp4 + '"></video>';
     frame.classList.add("has-video");
   }

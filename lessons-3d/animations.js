@@ -87,7 +87,7 @@ export function initLessonSync(scene, speaker) {
     document.querySelectorAll("#pills .pill").forEach((x) => x.classList.toggle("active", x === p));
     speaker.speak(p.dataset.say, p.dataset.en);
   }));
-  const greet = [["Ciao! Sono Matteo. Benvenuti a Speak Italian with Matteo!", "Hi! I'm Matteo. Welcome to Speak Italian with Matteo!"],
+  const greet = [["Ciao! Sono Matteo. Benvenuti alla lezione interattiva!", "Hi! I'm Matteo. Welcome to the interactive lesson!"],
                  ["Parliamo italiano insieme, passo dopo passo.", "Let's speak Italian together, step by step."],
                  ["Scegli una preposizione e guarda la lavagna 3D!", "Pick a preposition and watch the 3D whiteboard!"]];
   let g = 0;

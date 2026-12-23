@@ -6,7 +6,7 @@
 
 ![In Progress](https://img.shields.io/badge/In_Progress-1d4ed8)
 
-[← All projects](../README.md#projects)
+[← Archive](../ARCHIVE.md)
 
 ## Lived-experience context
 
@@ -58,4 +58,4 @@ Fact-checking runs across models. Only what is verified, or what the owner has c
 
 *The garden at Nai Baan Coffee, Buriram, from the upscaled photo set. Rock waterfall, planting, and places to sit. No people in the frame.*
 
-[← All projects](../README.md#projects) · [The 80/20 pipeline (PDF)](../docs/Pipeline_servizi_80-20_ristoranti_caffe.pdf)
+[← Archive](../ARCHIVE.md) · [The 80/20 pipeline (PDF)](../docs/Pipeline_servizi_80-20_ristoranti_caffe.pdf)

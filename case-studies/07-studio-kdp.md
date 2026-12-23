@@ -6,7 +6,7 @@
 
 ![Live](https://img.shields.io/badge/Live-166534)
 
-[← All projects](../README.md#projects)
+[← All projects](../README.md)
 
 ## Lived-experience context
 
@@ -42,4 +42,4 @@ The source is private and not in this repository.
 
 *Studio KDP, demo fixture. The red banner says the data is invented for offline testing (`DATI DEMO — Fixture interamente inventata per collaudo offline`). A missing figure is labelled `dato assente`, which the dashboard treats as missing rather than as zero.*
 
-[← All projects](../README.md#projects)
+[← All projects](../README.md)

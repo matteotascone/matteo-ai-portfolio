@@ -6,7 +6,7 @@
 
 ![Concept & Research](https://img.shields.io/badge/Concept_%26_Research-6b21a8)
 
-[← All projects](../README.md#projects)
+[← All projects](../README.md)
 
 ## Lived-experience context
 
@@ -42,4 +42,4 @@ flowchart TD
   gate --> hold["Until a dealer confirms that, the work stays research"]
 ```
 
-[← All projects](../README.md#projects) · [Hospitality rota](01-hospitality-rota.md) · [Moto & scooter dealership website](05-moto-scooter-dealership.md)
+[← All projects](../README.md) · [Hospitality rota](01-hospitality-rota.md) · [Moto & scooter dealership website](05-moto-scooter-dealership.md)

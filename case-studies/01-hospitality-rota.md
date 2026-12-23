@@ -8,7 +8,7 @@
 
 A strategy report was finished on 4 December 2026. There is no prototype and no code yet, so this page has a workflow diagram rather than a screen.
 
-[← All projects](../README.md#projects)
+[← All projects](../README.md)
 
 ## Lived-experience context
 
@@ -119,4 +119,4 @@ flowchart TD
 
 The cycle I use to test an idea like this is the live page [Filosofia di ragionamento](https://mtascone92-boop.github.io/matteo-ai-portfolio/philosophy/): find the problem, analyze, strengths and weaknesses, recap, one action, look at the result, iterate.
 
-[← All projects](../README.md#projects) · [Auto-parts concept](06-gmf-auto-parts.md) · [3D lessons](08-italian-lessons-3d.md)
+[← All projects](../README.md) · [Auto-parts concept](06-gmf-auto-parts.md)

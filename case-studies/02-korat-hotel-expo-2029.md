@@ -6,7 +6,7 @@
 
 ![In Progress](https://img.shields.io/badge/In_Progress-1d4ed8)
 
-[← All projects](../README.md#projects)
+[← Archive](../ARCHIVE.md)
 
 ## Lived-experience context
 
@@ -98,4 +98,4 @@ Done:
 
 The same "few moves, then one experiment" rule is written up as a reusable method in the [MotoGP and local-business case study](09-motogp-buriram-and-local-pipeline.md), with the [16-page PDF](../docs/Pipeline_servizi_80-20_ristoranti_caffe.pdf).
 
-[← All projects](../README.md#projects)
+[← Archive](../ARCHIVE.md)
