@@ -33,8 +33,8 @@ The cycle behind the lesson design is the same eight-step loop I use on client w
 
 **Status: Live** on this site.
 
-- [Open the 3D Italian Lessons page](https://mtascone92-boop.github.io/matteo-ai-portfolio/lessons-3d/)
-- [Open Filosofia di ragionamento](https://mtascone92-boop.github.io/matteo-ai-portfolio/philosophy/)
+- [Open the 3D Italian Lessons page](https://matteotascone.github.io/matteo-ai-portfolio/lessons-3d/)
+- [Open Filosofia di ragionamento](https://matteotascone.github.io/matteo-ai-portfolio/philosophy/)
 
 ## Verified facts and visuals
 

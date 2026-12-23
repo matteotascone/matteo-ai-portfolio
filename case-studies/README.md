@@ -23,7 +23,7 @@ Labels: **Verified** (read from a named source), **Proposed** (a decision or a p
 
 The dealership write-up keeps this note: **The logo was created by the client.**
 
-Live work pages for the December 2026 builds are on the [portfolio site](https://mtascone92-boop.github.io/matteo-ai-portfolio/#work).
+Live work pages for the December 2026 builds are on the [portfolio site](https://matteotascone.github.io/matteo-ai-portfolio/#work).
 
 Teaching pages, storytelling notes, and unsent Thailand drafts are listed in [ARCHIVE.md](../ARCHIVE.md).
 

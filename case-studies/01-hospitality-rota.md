@@ -117,6 +117,6 @@ flowchart TD
   training["Food course and allergen notes sit on the staff view"] --> phone
 ```
 
-The cycle I use to test an idea like this is the live page [Filosofia di ragionamento](https://mtascone92-boop.github.io/matteo-ai-portfolio/philosophy/): find the problem, analyze, strengths and weaknesses, recap, one action, look at the result, iterate.
+The cycle I use to test an idea like this is the live page [Filosofia di ragionamento](https://matteotascone.github.io/matteo-ai-portfolio/philosophy/): find the problem, analyze, strengths and weaknesses, recap, one action, look at the result, iterate.
 
 [← All projects](../README.md) · [Auto-parts concept](06-gmf-auto-parts.md)

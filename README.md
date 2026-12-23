@@ -1,6 +1,6 @@
 # Matteo Tascone · AI Operations, Process Analysis & Automation Builder
 
-**[Open the site →](https://mtascone92-boop.github.io/matteo-ai-portfolio/)** · **[GitHub](https://github.com/mtascone92-boop)** · **[LinkedIn](https://www.linkedin.com/in/matteo-tascone)** · **[Email](mailto:mtascone92@gmail.com)**
+**[Open the site →](https://matteotascone.github.io/matteo-ai-portfolio/)** · **[GitHub](https://github.com/matteotascone)** · **[LinkedIn](https://www.linkedin.com/in/matteo-tascone)** · **[Email](mailto:mtascone92@gmail.com)**
 
 AI Operations, Process Analysis, Problem Solving and Automation Builder in Milan. I map operational bottlenecks, score the 80/20 of a process, and build n8n and web tools with human-in-the-loop controls, error alerts, and figures that can be checked.
 
@@ -24,7 +24,7 @@ flowchart LR
 4. **Human-in-the-Loop QA** — a person approves, edits, or stops anything that would go out. Nothing is sent on an unreviewed draft.
 5. **Production & Error Alerts** — the live path is watched. A failed step raises an alert with the step name and the reason.
 
-The same cycle is drawn in Italian on **[Filosofia di ragionamento](https://mtascone92-boop.github.io/matteo-ai-portfolio/philosophy/)**.
+The same cycle is drawn in Italian on **[Filosofia di ragionamento](https://matteotascone.github.io/matteo-ai-portfolio/philosophy/)**.
 
 ## Selected case studies
 
@@ -32,11 +32,11 @@ Six write-ups that show the profile: three n8n operations demos, one approval-ga
 
 | Case study | Status | Operational bottleneck | What the build does |
 |---|---|---|---|
-| [Speed-to-lead](case-studies/12-n8n-speed-to-lead.md) | Demo, sample data | A form lead waits until morning and goes cold | Intake, AI read, 0–100 score, route, CRM error alert. [Live demo page](https://mtascone92-boop.github.io/matteo-ai-portfolio/agencies/) |
+| [Speed-to-lead](case-studies/12-n8n-speed-to-lead.md) | Demo, sample data | A form lead waits until morning and goes cold | Intake, AI read, 0–100 score, route, CRM error alert. [Live demo page](https://matteotascone.github.io/matteo-ai-portfolio/agencies/) |
 | [No-show recovery](case-studies/13-n8n-no-show-recovery.md) | Demo, sample data | A missed appointment is noticed late, or not at all | Finds open bookings, writes a rebook message, SMS with email fallback, logs the contact |
 | [Weekly client report](case-studies/14-n8n-weekly-client-report.md) | Demo, sample data | Friday goes on copying KPIs into slides | Week-on-week numbers, a short written report, failed-send alerts, Slack flag when a client is off track |
-| [Approval automation](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/approval-automation/) | Built and tested | AI drafts that might send something wrong, or fail in silence | The AI drafts; a person approves on the phone; every failure sends an email and a Telegram alert |
-| [AI assistant](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/ai-assistant/) | Demo | Answers that invent facts the source pages do not contain | Every answer cites its source. When the answer is not there, it does not guess |
+| [Approval automation](https://matteotascone.github.io/matteo-ai-portfolio/work/approval-automation/) | Built and tested | AI drafts that might send something wrong, or fail in silence | The AI drafts; a person approves on the phone; every failure sends an email and a Telegram alert |
+| [AI assistant](https://matteotascone.github.io/matteo-ai-portfolio/work/ai-assistant/) | Demo | Answers that invent facts the source pages do not contain | Every answer cites its source. When the answer is not there, it does not guess |
 | [Hospitality Rota](case-studies/01-hospitality-rota.md) | Concept & Research | Weekly shifts that staff cannot read on a phone | Process analysis from 12 years on both sides of a rota. Workflow diagram; no product screenshot yet |
 
 The three n8n demos were built in n8n Cloud and run with sample data on 14 December 2026. None has been delivered to a client. Slack, HubSpot, Gmail, Twilio and similar connectors were not live on those test runs, so the cards show the messages the workflow built.
@@ -47,12 +47,12 @@ Estimated time saved on those demos, labelled as estimates in the write-ups: abo
 
 Live work pages, each with a problem, the build, the numbers, how it was checked, and what is real:
 
-- [Landlord Radar](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/landlord-radar/) — prototype web app; dates checked against official sources
-- [Energy calculator](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/energy-calculator/) — saving, device cost and payback, with a 10–25% reality check
-- [Landing page](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/landing-page/) — demo company; score 7.1 → 8.4 after one checked round
-- [Clinic redesign](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/clinic-concept/) — concept; no real clinic data
-- [Restaurant photo tool](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/instagram-app/) — prototype; invented restaurant, sample photos
-- [Book cover test](https://mtascone92-boop.github.io/matteo-ai-portfolio/work/kdp-cover/) — cover checked at phone size, blurred, next to best sellers
+- [Landlord Radar](https://matteotascone.github.io/matteo-ai-portfolio/work/landlord-radar/) — prototype web app; dates checked against official sources
+- [Energy calculator](https://matteotascone.github.io/matteo-ai-portfolio/work/energy-calculator/) — saving, device cost and payback, with a 10–25% reality check
+- [Landing page](https://matteotascone.github.io/matteo-ai-portfolio/work/landing-page/) — demo company; score 7.1 → 8.4 after one checked round
+- [Clinic redesign](https://matteotascone.github.io/matteo-ai-portfolio/work/clinic-concept/) — concept; no real clinic data
+- [Restaurant photo tool](https://matteotascone.github.io/matteo-ai-portfolio/work/instagram-app/) — prototype; invented restaurant, sample photos
+- [Book cover test](https://matteotascone.github.io/matteo-ai-portfolio/work/kdp-cover/) — cover checked at phone size, blurred, next to best sellers
 
 Operations and web write-ups that stay in the case-study index:
 
@@ -78,5 +78,5 @@ n8n · Python · HTML/CSS/JavaScript · Three.js · Grok · Z.ai · DeepSeek · 
 
 - LinkedIn: [https://www.linkedin.com/in/matteo-tascone](https://www.linkedin.com/in/matteo-tascone)
 - Email: [mtascone92@gmail.com](mailto:mtascone92@gmail.com)
-- GitHub: [https://github.com/mtascone92-boop](https://github.com/mtascone92-boop)
-- Portfolio: [https://mtascone92-boop.github.io/matteo-ai-portfolio/](https://mtascone92-boop.github.io/matteo-ai-portfolio/)
+- GitHub: [https://github.com/matteotascone](https://github.com/matteotascone)
+- Portfolio: [https://matteotascone.github.io/matteo-ai-portfolio/](https://matteotascone.github.io/matteo-ai-portfolio/)
