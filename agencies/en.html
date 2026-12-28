@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leads, missed bookings and reports | Matteo Tascone</title>
+  <meta name="description" content="I ran these workflows in n8n Cloud on 14 December 2026 with sample data. The screenshots show test outputs. The CRM and delivery services were disconnected.">
+  <meta property="og:title" content="Leads, missed bookings and reports | Matteo Tascone">
+  <meta property="og:description" content="I ran these workflows in n8n Cloud on 14 December 2026 with sample data. The screenshots show test outputs. The CRM and delivery services were disconnected.">
+  <meta property="og:image" content="https://matteotascone.github.io/matteo-ai-portfolio/assets/milano.jpg">
+  <link rel="icon" href="../assets/mt.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap bar">
+  <a class="brand" href="../en.html"><img width="40" height="40" src="../assets/mt.svg" alt="">Matteo Tascone</a>
+  <nav aria-label="Main">
+    <a href="../en.html#work">Projects</a>
+    <a href="../en.html#experience">Experience</a>
+  </nav>
+  <div class="langs"><a href="index.html" lang="it" aria-label="Italiano">IT</a><a href="en.html" lang="en" aria-label="English" aria-current="page">EN</a></div>
+  <a class="button small" href="#contact" aria-label="Contact"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Contact</a>
+</header>
+<main class="story wrap section" id="main">
+  <a class="back" href="../en.html#cases"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>All projects</a>
+  <div class="label">n8n · Three operations demos</div>
+  <h1>Leads, missed bookings and reports</h1>
+  <p class="intro">I ran these workflows in n8n Cloud on 14 December 2026 with sample data. The screenshots show test outputs. The CRM and delivery services were disconnected.</p>
+  <p>These demos have not been delivered to clients. Time savings in the write-ups are estimates.</p>
+  <nav id="demos"><a href="#leads">Leads</a><a href="#bookings">Bookings</a><a href="#report">Report</a></nav>
+  <article id="leads">
+    <h2>Which lead should get the first call?</h2>
+    <p>The flow checks email format and skips repeat submissions. AI reads intent and urgency. Explicit rules combine those signals with budget and company details to prioritise follow-up.</p>
+    <p><strong>Four sample forms produced priority scores of 100, 40 and 0, plus an invalid email. The cards show prepared messages.</strong></p>
+
+  <figure>
+    <a href="../assets/case-studies/12-n8n-speed-to-lead-output.jpg" aria-label="Enlarge · Test output with sample data">
+      <picture><source media="(max-width:680px)" srcset="../assets/case-studies/12-n8n-speed-to-lead-output-mobile.jpg"><img src="../assets/case-studies/12-n8n-speed-to-lead-output.jpg" alt="Test output with sample data" loading="lazy"></picture>
+    </a>
+    <figcaption>Test output with sample data</figcaption>
+  </figure>
+    <p>I’d review a borderline lead with sales and agree who should call.</p>
+    <details>
+      <summary>Inspect the n8n workflow</summary>
+
+  <figure>
+    <a href="../assets/case-studies/12-n8n-speed-to-lead-canvas.jpg" aria-label="Enlarge · Open the full-size workflow">
+      <picture><img src="../assets/case-studies/12-n8n-speed-to-lead-canvas.jpg" alt="Open the full-size workflow" loading="lazy"></picture>
+    </a>
+    <figcaption>Open the full-size workflow</figcaption>
+  </figure>
+      <a href="https://github.com/matteotascone/matteo-ai-portfolio/blob/main/case-studies/12-n8n-speed-to-lead.md">Full write-up</a>
+    </details>
+  </article>
+  <article id="bookings">
+    <h2>Who actually missed the appointment?</h2>
+    <p>The flow considers bookings still open 15 to 180 minutes after the start. It skips anyone already contacted. It prepares a text with email as a fallback for a missing number or a failed send.</p>
+    <p><strong>Only two of four sample bookings produced messages. One person had already checked in and one was just five minutes late.</strong></p>
+
+  <figure>
+    <a href="../assets/case-studies/13-n8n-no-show-recovery-output.jpg" aria-label="Enlarge · Test output with sample data">
+      <picture><source media="(max-width:680px)" srcset="../assets/case-studies/13-n8n-no-show-recovery-output-mobile.jpg"><img src="../assets/case-studies/13-n8n-no-show-recovery-output.jpg" alt="Test output with sample data" loading="lazy"></picture>
+    </a>
+    <figcaption>Test output with sample data</figcaption>
+  </figure>
+    <p>I’d ask reception to simulate a late check-in and check that the flow skips the reminder.</p>
+    <details>
+      <summary>Inspect the n8n workflow</summary>
+
+  <figure>
+    <a href="../assets/case-studies/13-n8n-no-show-recovery-canvas.jpg" aria-label="Enlarge · Open the full-size workflow">
+      <picture><img src="../assets/case-studies/13-n8n-no-show-recovery-canvas.jpg" alt="Open the full-size workflow" loading="lazy"></picture>
+    </a>
+    <figcaption>Open the full-size workflow</figcaption>
+  </figure>
+      <a href="https://github.com/matteotascone/matteo-ai-portfolio/blob/main/case-studies/13-n8n-no-show-recovery.md">Full write-up</a>
+    </details>
+  </article>
+  <article id="report">
+    <h2>Which account needs attention?</h2>
+    <p>The weekly comparison flags a drop in leads of at least 20% or a rise in cost per lead of at least 25%. AI drafts a summary and suggests a next step.</p>
+    <p><strong>Two fictional accounts, one flagged. The 38% drop in leads and 69% increase in cost per lead are simulated figures.</strong></p>
+
+  <figure>
+    <a href="../assets/case-studies/14-n8n-weekly-client-report-output.jpg" aria-label="Enlarge · Test output with sample data">
+      <picture><source media="(max-width:680px)" srcset="../assets/case-studies/14-n8n-weekly-client-report-output-mobile.jpg"><img src="../assets/case-studies/14-n8n-weekly-client-report-output.jpg" alt="Test output with sample data" loading="lazy"></picture>
+    </a>
+    <figcaption>Test output with sample data</figcaption>
+  </figure>
+    <p>I’d ask the account owner to check the underlying values before deciding what to tell the customer.</p>
+    <details>
+      <summary>Inspect the n8n workflow</summary>
+
+  <figure>
+    <a href="../assets/case-studies/14-n8n-weekly-client-report-canvas.jpg" aria-label="Enlarge · Open the full-size workflow">
+      <picture><img src="../assets/case-studies/14-n8n-weekly-client-report-canvas.jpg" alt="Open the full-size workflow" loading="lazy"></picture>
+    </a>
+    <figcaption>Open the full-size workflow</figcaption>
+  </figure>
+      <a href="https://github.com/matteotascone/matteo-ai-portfolio/blob/main/case-studies/14-n8n-weekly-client-report.md">Full write-up</a>
+    </details>
+  </article>
+  <a class="more" href="../work/energy-calculator/en.html">Energy calculator example <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <div class="end">
+      <a href="mailto:mtascone92@gmail.com">mtascone92@gmail.com</a>
+      <a href="https://www.linkedin.com/in/matteo-tascone">LinkedIn <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <a href="https://github.com/matteotascone">GitHub <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

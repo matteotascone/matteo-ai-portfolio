@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matteo Tascone | Customer Success and CRM onboarding in Milan</title>
+  <meta name="description" content="Looking for a customer-facing role in Milan or nearby in Customer Success, software implementation and training. Try a CRM simulation and explore my AI and analysis projects.">
+  <meta property="og:title" content="Matteo Tascone | Customer Success and CRM onboarding in Milan">
+  <meta property="og:description" content="Looking for a customer-facing role in Milan or nearby in Customer Success, software implementation and training. Try a CRM simulation and explore my AI and analysis projects.">
+  <meta property="og:image" content="https://matteotascone.github.io/matteo-ai-portfolio/assets/milano.jpg">
+  <link rel="icon" href="assets/mt.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap bar">
+  <a class="brand" href="#top"><img width="40" height="40" src="assets/mt.svg" alt="">Matteo Tascone</a>
+  <nav aria-label="Main">
+    <a href="#work">Projects</a>
+    <a href="#experience">Experience</a>
+  </nav>
+  <div class="langs"><a href="index.html" lang="it" aria-label="Italiano">IT</a><a href="en.html" lang="en" aria-label="English" aria-current="page">EN</a></div>
+  <a class="button small" href="#contact" aria-label="Contact"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Contact</a>
+</header>
+<main id="main">
+<section class="wrap hero">
+  <div>
+    <div class="location"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg> Milan and nearby</div>
+    <h1>Customer Success<br>&amp; CRM onboarding</h1>
+    <p>I’m looking for a role where I can meet customers on site, configure a CRM with a team and train the people who will use it. My projects use process analysis and AI to solve everyday problems.</p>
+    <div class="actions">
+      <a class="button yellow" href="#crm">Try the CRM demo <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+      <a class="textLink" href="#cases">More projects</a>
+    </div>
+  </div>
+  <img class="poster" fetchpriority="high" src="assets/milano.jpg" width="1536" height="1024" alt="A yellow tram by Milan Cathedral and a helicopter above the city">
+</section>
+<section class="band" id="work">
+  <div class="wrap lab" id="crm">
+    <div>
+      <div class="label"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v15q0 2 2 2h10M6 12h12"/><rect x="3" y="2" width="6" height="5" rx="1" fill="white"/><circle cx="18" cy="12" r="3" fill="white"/><circle cx="18" cy="20" r="3" fill="white"/></svg>Interactive demo</div>
+      <h2>Who calls the customer back?</h2>
+      <p>A quote request lands in a shared inbox at the end of a shift. How does the next shift know if someone has already replied?</p>
+      <p>I’d ask the team who owns the enquiry, when to follow up and what to do if it arrives twice. Try turning those answers into a CRM rule.</p>
+      <p class="note">Simulation with sample data. No connected CRM or outgoing messages.</p>
+    </div>
+    <div class="panel">
+      <div class="panelTop"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6V3h8v3M2 11q10 6 20 0M12 12v4"/><rect x="2" y="6" width="20" height="15" rx="3"/></svg> CRM setup
+        <button id="reset" type="button"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></svg>Reset</button>
+      </div>
+      <div class="fields">
+        <label>Assign to
+          <select id="owner">
+            <option>Sales team</option>
+            <option>Shift lead</option>
+          </select>
+        </label>
+        <label>First contact
+          <select id="delay">
+            <option value="1">Within 1 hour</option>
+            <option value="3">Within 3 hours</option>
+          </select>
+        </label>
+      </div>
+      <div class="record">
+        <b>Enquiry #104 · 15:00</b>
+        <p>“Could I get a quote for a meeting room for 20 people?”</p>
+      </div>
+      <p id="result" role="status">New · Sales team · Contact by 16:00</p>
+      <div class="actions">
+        <button type="button" class="button" id="accept">Take ownership</button>
+        <button type="button" class="button alt" id="duplicate">Simulate duplicate</button>
+      </div>
+      <div id="feedback" role="status"></div>
+      <noscript>Enable JavaScript for the controls or read the exercise below.</noscript>
+    </div>
+    <div class="guide" id="how">
+      <details>
+        <summary>How I’d train the team</summary>
+        <p>I’d demonstrate assignment, then hand the keyboard to a colleague. Set the shift lead as owner and allow one hour. Who needs to respond by 16:00? What if the customer writes again?</p>
+        <p>Shift handover exercise. Take ownership, simulate a duplicate and log a reply. The next person should find a single record with the owner, deadline and current status.</p>
+      </details>
+      <details>
+        <summary>What I’d check after a week</summary>
+        <p>With the team lead I’d compare enquiries that have both an owner and a deadline with all unique enquiries. I’d review overdue replies separately to distinguish setup gaps from workload issues.</p>
+        <p>If a record has no owner, I’d ask the team to replay that handover and adjust the rule before rolling it out. These are proposed checks.</p>
+      </details>
+    </div>
+  </div>
+</section>
+<script src="assets/crm.js" defer></script>
+<section class="wrap section" id="cases">
+  <h2>AI and process analysis</h2>
+  <div class="projects">
+    <a href="work/approval-automation/en.html" class="project">
+      <div class="pict"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="m7 12 3 3 7-7"/></svg></div>
+      <div><small>n8n and Telegram · Tested workflow</small><h3>Who approves the AI draft?</h3><p>A reviewer can approve or request edits. A forced error tests both alert channels.</p></div>
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+    </a>
+    <a href="work/ai-assistant/en.html" class="project">
+      <div class="pict"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5q0-2 2-2h14q2 0 2 2v11q0 2-2 2H9l-6 4ZM8 9h8m-8 4h5"/></svg></div>
+      <div><small>Customer support · Demo</small><h3>When to hand over to a person</h3><p>The assistant cites a page or collects the missing details for a human follow-up.</p></div>
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+    </a>
+    <a href="agencies/en.html" class="project">
+      <div class="pict"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v15q0 2 2 2h10M6 12h12"/><rect x="3" y="2" width="6" height="5" rx="1" fill="white"/><circle cx="18" cy="12" r="3" fill="white"/><circle cx="18" cy="20" r="3" fill="white"/></svg></div>
+      <div><small>n8n · Three demos with sample data</small><h3>Leads, missed bookings and reports</h3><p>Inspect the workflows and test outputs, from duplicate enquiries to a drop in leads.</p></div>
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+    </a>
+    <a href="work/energy-calculator/en.html" class="project">
+      <div class="pict"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18M8 16v-4m5 4V6m5 10V9"/></svg></div>
+      <div><small>Hospitality · Estimates</small><h3>What does an empty room cost?</h3><p>An example of how to discuss energy use and estimated payback with a property owner.</p></div>
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+    </a>
+  </div>
+</section>
+<section class="wrap section bio" id="experience">
+  <div>
+    <h2>Experience</h2>
+    <p>I’m looking for Customer Success or CRM and SaaS implementation roles. I’m also interested in bid and process teams in the helicopter and aerospace sectors.</p>
+  </div>
+  <div class="history">
+    <h3>Leonardo Helicopters</h3>
+    <p>Three years as a Bid &amp; Proposal Specialist. I worked on international proposals, analysing requirements and coordinating input across teams.</p>
+    <h3>Hospitality and customer service</h3>
+    <p>Twelve years in hospitality, including supervisor and manager roles. Native Italian speaker with excellent English, gained over 7 years working in London.</p>
+    <h3>Teaching</h3>
+    <p>I teach Italian on Preply. In software training I’d demonstrate a task, then ask the learner to repeat it independently.</p>
+  </div>
+</section>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <div class="end">
+      <a href="mailto:mtascone92@gmail.com">mtascone92@gmail.com</a>
+      <a href="https://www.linkedin.com/in/matteo-tascone">LinkedIn <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <a href="https://github.com/matteotascone">GitHub <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

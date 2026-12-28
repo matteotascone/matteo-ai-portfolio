@@ -1,29 +1,24 @@
-# Case studies
+# Progetti e prove
 
-Each public write-up follows the same path: the operational problem, the thinking, what exists today, and the figures that have a source.
+## Onboarding e assistenza
 
-Labels: **Verified** (read from a named source), **Proposed** (a decision or a plan), **Missing** (the work says the data is not available), **Estimate** (only when the source itself calls a figure an estimate). Demos and prototypes use sample data.
+- [Simulazione CRM](https://matteotascone.github.io/matteo-ai-portfolio/#crm) con dati fittizi, esercizio per il cambio turno e verifica dell’adozione proposta.
+- [Approvazione delle bozze AI](https://matteotascone.github.io/matteo-ai-portfolio/work/approval-automation/) con test di approvazione, modifica ed errore.
+- [Assistente con fonti](https://matteotascone.github.io/matteo-ai-portfolio/work/ai-assistant/) in versione demo.
 
-## n8n operations demos
+## Tre demo n8n
 
-| # | Demo | Status | Write-up |
-|---|---|---|---|
-| 12 | Speed-to-lead | Demo, not a client build | [Score and answer form leads in under a minute](12-n8n-speed-to-lead.md) |
-| 13 | No-show recovery | Demo, not a client build | [3-step rebooking sequence](13-n8n-no-show-recovery.md) |
-| 14 | Weekly client report | Demo, not a client build | [Monday KPI email with error alerts](14-n8n-weekly-client-report.md) |
+[Flussi e schermate di prova](https://matteotascone.github.io/matteo-ai-portfolio/agencies/). I dati sono di esempio, gli invii erano scollegati e i risparmi di tempo sono stime. Le schede tecniche sono in inglese.
 
-## Operations, web, and analysis
+- [Priorità alle richieste di contatto](12-n8n-speed-to-lead.md)
+- [Recupero degli appuntamenti mancati](13-n8n-no-show-recovery.md)
+- [Report settimanale e segnalazioni](14-n8n-weekly-client-report.md)
 
-| # | Project | Status | Write-up |
-|---|---|---|---|
-| 1 | Hospitality Rota | Concept & Research | [Weekly shift and handover system](01-hospitality-rota.md) |
-| 5 | Moto & Scooter Dealership Website | In Progress | [Homepage prototype](05-moto-scooter-dealership.md) |
-| 6 | GMF Auto-Parts & Warehouse | Concept & Research | [Operations concept](06-gmf-auto-parts.md) |
+## Altri esempi di analisi
 
-The dealership write-up keeps this note: **The logo was created by the client.**
+- [Calcolatore energetico](https://matteotascone.github.io/matteo-ai-portfolio/work/energy-calculator/) con stime.
+- [Turni e passaggi di consegne](01-hospitality-rota.md), ricerca e concept.
+- [Ricambi e magazzino](06-gmf-auto-parts.md), ricerca e concept.
+- [Sito di una concessionaria](05-moto-scooter-dealership.md), prototipo della home. Il logo è stato creato dal cliente.
 
-Live work pages for the December 2026 builds are on the [portfolio site](https://matteotascone.github.io/matteo-ai-portfolio/#work).
-
-Teaching pages, storytelling notes, publishing work set aside, and unsent Thailand drafts are listed in [ARCHIVE.md](../ARCHIVE.md).
-
-[← Portfolio](../README.md)
+[Torna al portfolio](../README.md)

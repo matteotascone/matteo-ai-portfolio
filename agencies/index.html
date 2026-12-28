@@ -1,188 +1,117 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>n8n operations demos · Matteo Tascone</title>
-<meta name="claude:search" content="A one-page showcase of three n8n operations demos: speed-to-lead, no-show recovery and a weekly client report. Real n8n canvas screenshots with the output of their test runs. Human-in-the-loop controls, error alerts, and honest demo labels. Also a portfolio or case study page.">
-<meta name="description" content="n8n operations demos for tech teams and SMEs: speed-to-lead, no-show recovery and weekly client reports. Sample data, human-in-the-loop controls, error alerts.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#fff;--alt:#f5f5f7;--ink:#1d1d1f;--mute:#6e6e73;--line:#d2d2d7;--r:#ea4335;--y:#fbbc04;--g:#34a853;--b:#4285f4}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Inter,-apple-system,system-ui,sans-serif;letter-spacing:-.01em;overflow-x:clip;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.band{padding:clamp(64px,10vw,128px) max(5vw,18px)}
-.alt{background:var(--alt)}
-.in{max-width:1100px;margin:0 auto}
-.c{text-align:center}
-h1,h2,h3{letter-spacing:-.035em;line-height:1.05;margin:0}
-h1{font-size:clamp(42px,7vw,84px);font-weight:800;max-width:14ch;margin:0 auto 22px;text-shadow:1px 1px 0 var(--r),2px 2px 0 var(--r),3px 3px 0 var(--y),4px 4px 0 var(--y),5px 5px 0 var(--g),6px 6px 0 var(--g),7px 7px 0 var(--b),8px 8px 0 var(--b)}
-h2{font-size:clamp(34px,5vw,56px);font-weight:800;margin-bottom:16px}
-.lead{font-size:clamp(19px,2.2vw,25px);color:var(--mute);line-height:1.4;max-width:36ch;margin:0 auto}
-.kick{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:18px}
-.cta{display:inline-flex;align-items:center;gap:10px;margin-top:34px;padding:16px 30px;min-height:48px;background:var(--ink);color:#fff;border-radius:999px;font-weight:700;text-decoration:none;box-shadow:5px 5px 0 var(--b)}
-.cta:focus-visible{outline:3px solid var(--b);outline-offset:3px}
-.cta.light{background:#fff;color:var(--ink);box-shadow:5px 5px 0 var(--y)}
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contatti, appuntamenti e report | Matteo Tascone</title>
+  <meta name="description" content="Ho eseguito questi flussi in n8n Cloud il 14 dicembre 2026 con dati di esempio. Le schermate mostrano gli output di prova. I servizi esterni di invio e il CRM erano scollegati.">
+  <meta property="og:title" content="Contatti, appuntamenti e report | Matteo Tascone">
+  <meta property="og:description" content="Ho eseguito questi flussi in n8n Cloud il 14 dicembre 2026 con dati di esempio. Le schermate mostrano gli output di prova. I servizi esterni di invio e il CRM erano scollegati.">
+  <meta property="og:image" content="https://matteotascone.github.io/matteo-ai-portfolio/assets/milano.jpg">
+  <link rel="icon" href="../assets/mt.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Vai al contenuto</a>
+<header class="wrap bar">
+  <a class="brand" href="../index.html"><img width="40" height="40" src="../assets/mt.svg" alt="">Matteo Tascone</a>
+  <nav aria-label="Principale">
+    <a href="../index.html#work">Progetti</a>
+    <a href="../index.html#experience">Esperienza</a>
+  </nav>
+  <div class="langs"><a href="index.html" lang="it" aria-label="Italiano" aria-current="page">IT</a><a href="en.html" lang="en" aria-label="English">EN</a></div>
+  <a class="button small" href="#contact" aria-label="Contatti"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></svg>Contatti</a>
+</header>
+<main class="story wrap section" id="main">
+  <a class="back" href="../index.html#cases"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>Tutti i progetti</a>
+  <div class="label">n8n · Tre demo operative</div>
+  <h1>Contatti, appuntamenti e report</h1>
+  <p class="intro">Ho eseguito questi flussi in n8n Cloud il 14 dicembre 2026 con dati di esempio. Le schermate mostrano gli output di prova. I servizi esterni di invio e il CRM erano scollegati.</p>
+  <p>Nessuna consegna a clienti. I tempi risparmiati nelle schede tecniche sono stime.</p>
+  <nav id="demos"><a href="#leads">Contatti</a><a href="#bookings">Appuntamenti</a><a href="#report">Report</a></nav>
+  <article id="leads">
+    <h2>Quale contatto richiamare per primo?</h2>
+    <p>Il flusso verifica l’email ed esclude gli invii ripetuti. L’AI interpreta intenzione e urgenza. Regole esplicite combinano questi segnali con budget e nome dell’azienda per assegnare la priorità.</p>
+    <p><strong>Quattro moduli di esempio. Tre punteggi di priorità (100, 40 e 0) e un indirizzo non valido. Le schede mostrano i messaggi preparati.</strong></p>
 
-/* hero: bent light, not straight rays */
-.hero{position:relative;isolation:isolate;overflow:hidden}
-.hero svg.bg{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+  <figure>
+    <a href="../assets/case-studies/12-n8n-speed-to-lead-output.jpg" aria-label="Ingrandisci · Output della demo con dati fittizi">
+      <picture><source media="(max-width:680px)" srcset="../assets/case-studies/12-n8n-speed-to-lead-output-mobile.jpg"><img src="../assets/case-studies/12-n8n-speed-to-lead-output.jpg" alt="Output della demo con dati fittizi" loading="lazy"></picture>
+    </a>
+    <figcaption>Output della demo con dati fittizi</figcaption>
+  </figure>
+    <p>Con il team vendite rivedrei un contatto al limite della soglia e concorderei chi deve richiamarlo.</p>
+    <details>
+      <summary>Esamina il flusso n8n</summary>
 
-/* demos */
-.sw{display:none}@media(max-width:760px){.sw{display:inline}}
-.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.06em;color:#fff;background:#b45309;border-radius:7px;padding:4px 9px}
-.demo{background:#fff;border-radius:26px;padding:30px 28px 26px;box-shadow:10px 10px 0 var(--ink);margin-top:44px;text-align:left}
-.demo .dh h3{font-size:30px;font-weight:800;margin:6px 0 6px}
-.demo .pb{color:var(--mute);margin:0 0 18px}
-.canvas{margin:0 -8px 22px}
-.canvas .sc{overflow-x:auto;border-radius:16px;border:1px solid var(--line);-webkit-overflow-scrolling:touch}
-.canvas img{display:block;width:100%;min-width:760px;height:auto}
-@media(max-width:760px){.canvas img{min-width:980px}}
-figcaption{font-size:13px;color:var(--mute);margin-top:8px}
-.dg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:start}
-.steps{list-style:none;margin:0;padding:0 0 0 22px;border-left:3px solid var(--c)}
-.steps li{padding:0 0 14px}.steps b{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase}.steps span{color:var(--mute);font-size:15.5px;line-height:1.45}
-.out{margin:0}.out img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
-.kpi{list-style:none;margin:24px 0 6px;padding:18px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.kpi b{display:block;font-size:18px}.kpi span{font-size:13px;color:var(--mute)}
-@media(max-width:760px){.dg{grid-template-columns:1fr}.kpi{grid-template-columns:1fr}.demo{padding:24px 18px 20px;box-shadow:6px 6px 0 var(--ink)}}
-.res{margin-top:auto;border-top:1px solid #e5e5ea;padding-top:16px;font-size:15px;color:var(--mute)}
-.res a{font-weight:700;color:var(--ink)}
+  <figure>
+    <a href="../assets/case-studies/12-n8n-speed-to-lead-canvas.jpg" aria-label="Ingrandisci · Apri il diagramma a dimensione intera">
+      <picture><img src="../assets/case-studies/12-n8n-speed-to-lead-canvas.jpg" alt="Apri il diagramma a dimensione intera" loading="lazy"></picture>
+    </a>
+    <figcaption>Apri il diagramma a dimensione intera</figcaption>
+  </figure>
+      <a href="https://github.com/matteotascone/matteo-ai-portfolio/blob/main/case-studies/12-n8n-speed-to-lead.md">Scheda tecnica in inglese</a>
+    </details>
+  </article>
+  <article id="bookings">
+    <h2>Chi ha davvero saltato l’appuntamento?</h2>
+    <p>Il flusso considera le prenotazioni ancora aperte da 15 a 180 minuti dopo l’inizio. Esclude chi è già stato contattato. Prepara un SMS e prevede un’email in assenza del numero o se l’invio fallisce.</p>
+    <p><strong>Solo due prenotazioni su quattro hanno generato messaggi. Una persona aveva già fatto il check-in, un’altra era in ritardo di soli cinque minuti.</strong></p>
 
-/* steps */
-.mt{list-style:none;padding:0;margin:56px auto 0;max-width:980px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative}
-.mt::before{content:"";position:absolute;left:12.5%;right:12.5%;top:13px;height:2px;background:var(--line)}
-.mt li{position:relative;text-align:center;padding:0 10px}
-.mt i{display:block;width:28px;height:28px;margin:0 auto 18px;border-radius:50%;background:var(--c);box-shadow:0 0 0 8px var(--bg),4px 4px 0 var(--ink)}
-.mt b{display:block;font-size:20px;letter-spacing:-.02em}.mt span{color:var(--mute);font-size:15px}
-@media(max-width:700px){.mt{grid-template-columns:1fr;gap:30px;max-width:420px}.mt::before{left:13px;right:auto;top:14px;bottom:14px;width:2px;height:auto}.mt li{text-align:left;padding-left:58px}.mt i{position:absolute;left:0;top:0;margin:0}}
+  <figure>
+    <a href="../assets/case-studies/13-n8n-no-show-recovery-output.jpg" aria-label="Ingrandisci · Output della demo con dati fittizi">
+      <picture><source media="(max-width:680px)" srcset="../assets/case-studies/13-n8n-no-show-recovery-output-mobile.jpg"><img src="../assets/case-studies/13-n8n-no-show-recovery-output.jpg" alt="Output della demo con dati fittizi" loading="lazy"></picture>
+    </a>
+    <figcaption>Output della demo con dati fittizi</figcaption>
+  </figure>
+    <p>Chiederei alla reception di simulare un check-in in ritardo e verificare che il flusso escluda quel contatto dal sollecito.</p>
+    <details>
+      <summary>Esamina il flusso n8n</summary>
 
-/* price band */
-.black{background:#000;color:#f5f5f7}
-.black .lead{color:#a1a1a6}
-.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-top:46px;text-align:left}
-.pk{border:1px solid #2c2c2e;border-radius:26px;padding:32px 28px}
-.pk.main{background:#f5f5f7;color:var(--ink);box-shadow:10px 10px 0 var(--b);border-color:transparent}
-.pk h3{font-size:16px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;opacity:.7;margin-bottom:10px}
-.pk .pr{font-size:clamp(34px,4vw,46px);font-weight:800;letter-spacing:-.04em;line-height:1;margin-bottom:16px;white-space:nowrap}
-.pk ul{list-style:none;margin:0;padding:0}.pk li{padding:10px 0;border-top:1px solid #2c2c2e}.pk.main li{border-color:#d2d2d7}
-.other{margin-top:26px;color:#a1a1a6;font-size:15px}
+  <figure>
+    <a href="../assets/case-studies/13-n8n-no-show-recovery-canvas.jpg" aria-label="Ingrandisci · Apri il diagramma a dimensione intera">
+      <picture><img src="../assets/case-studies/13-n8n-no-show-recovery-canvas.jpg" alt="Apri il diagramma a dimensione intera" loading="lazy"></picture>
+    </a>
+    <figcaption>Apri il diagramma a dimensione intera</figcaption>
+  </figure>
+      <a href="https://github.com/matteotascone/matteo-ai-portfolio/blob/main/case-studies/13-n8n-no-show-recovery.md">Scheda tecnica in inglese</a>
+    </details>
+  </article>
+  <article id="report">
+    <h2>Quale cliente richiede attenzione?</h2>
+    <p>Il confronto tra due settimane segnala un calo dei contatti di almeno il 20% o un aumento del costo per contatto di almeno il 25%. L’AI prepara una sintesi e suggerisce un passo successivo.</p>
+    <p><strong>Due profili fittizi, uno segnalato. Il calo del 38% nei contatti e l’aumento del 69% nel costo per contatto sono dati simulati.</strong></p>
 
-/* honesty */
-.note{max-width:720px;margin:0 auto;font-size:clamp(19px,2vw,22px);line-height:1.5}
-.note b{background:linear-gradient(transparent 62%,color-mix(in srgb,var(--y) 55%,transparent) 0)}
-@media(max-width:600px){h1{text-shadow:1px 1px 0 var(--r),2px 2px 0 var(--y),3px 3px 0 var(--g),4px 4px 0 var(--b)}.card,.pk.main{box-shadow:6px 6px 0 var(--ink)}.pk.main{box-shadow:6px 6px 0 var(--b)}.demos{padding-right:6px}}
-footer{padding:40px max(5vw,18px);color:var(--mute);font-size:14px;text-align:center}
-footer a{font-weight:600}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  <figure>
+    <a href="../assets/case-studies/14-n8n-weekly-client-report-output.jpg" aria-label="Ingrandisci · Output della demo con dati fittizi">
+      <picture><source media="(max-width:680px)" srcset="../assets/case-studies/14-n8n-weekly-client-report-output-mobile.jpg"><img src="../assets/case-studies/14-n8n-weekly-client-report-output.jpg" alt="Output della demo con dati fittizi" loading="lazy"></picture>
+    </a>
+    <figcaption>Output della demo con dati fittizi</figcaption>
+  </figure>
+    <p>Farei controllare al referente i valori di partenza prima di decidere cosa comunicare al cliente.</p>
+    <details>
+      <summary>Esamina il flusso n8n</summary>
 
-/* ===== dark minimal (v3) ===== */
-:root{--bg:#000;--alt:#0a0a0b;--ink:#f5f5f7;--mute:#8e8e93;--line:#2c2c2e;--card:#111113;color-scheme:dark}
-body{background:var(--bg);color:var(--ink)}
-h1{text-shadow:none;font-weight:700;letter-spacing:-.045em}
-h1 em{font-style:normal;color:var(--mute)}
-h2{font-weight:700;letter-spacing:-.04em}
-.alt{background:var(--alt)}
-.cta{background:#f5f5f7;color:#000;box-shadow:none;font-weight:600;transition:transform .2s}
-.cta:hover{transform:translateY(-1px)}
-.cta.ghost,.cta.light{background:transparent;color:var(--ink);border:1px solid #3a3a3c;box-shadow:none}
-.cta:focus-visible{outline:2px solid #f5f5f7}
-.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#30d158;margin-right:8px;vertical-align:1px;box-shadow:0 0 0 4px rgba(48,209,88,.15)}
-footer{border-top:1px solid var(--line)}
-@media(max-width:600px){h1{text-shadow:none}}
-.tag{background:transparent;color:#ff9f0a;border:1px solid rgba(255,159,10,.4);font-weight:600}
-.demo{background:var(--card);border:1px solid var(--line);box-shadow:none}
-@media(max-width:760px){.demo{box-shadow:none}}
-.demo .dh h3{font-weight:700}
-.canvas .sc,.out img{border-color:var(--line)}
-.hero svg.bg path{stroke:#fff;opacity:.16}.hero svg.bg circle{opacity:.6}
-.kpi,.res{border-color:var(--line)}
-.res a{color:var(--ink)}
-.mt i{box-shadow:0 0 0 8px var(--bg)}
-.black{background:var(--alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.pk{background:#000;border-color:var(--line)}
-.pk.main{background:#f5f5f7;color:#000;box-shadow:none}
-@media(max-width:600px){.pk.main{box-shadow:none}}
-.note b{background:none;color:var(--ink);border-bottom:1px solid #ff9f0a}
-.note{color:var(--mute)}
-</style></head><body>
-
-<section class="band c hero"><div class="in">
-<svg class="bg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
- <g fill="none" stroke-linecap="round" stroke-width="2.2">
-  <path d="M600 330 C 470 250, 330 270, 40 120" stroke="#ea4335" opacity=".22"/>
-  <path d="M600 330 C 520 180, 470 90, 380 -20" stroke="#fbbc04" opacity=".30"/>
-  <path d="M600 330 C 650 200, 760 110, 860 -20" stroke="#34a853" opacity=".22"/>
-  <path d="M600 330 C 760 260, 930 280, 1180 140" stroke="#4285f4" opacity=".22"/>
-  <path d="M600 330 C 800 400, 980 380, 1210 520" stroke="#ea4335" opacity=".14"/>
-  <path d="M600 330 C 400 420, 250 380, -10 560" stroke="#34a853" opacity=".14"/>
-  <path d="M600 330 C 560 470, 640 600, 560 820" stroke="#4285f4" opacity=".12"/>
- </g>
- <g fill="#f5f5f7" opacity=".35"><circle cx="330" cy="268" r="4"/><circle cx="470" cy="98" r="4"/><circle cx="760" cy="112" r="4"/><circle cx="930" cy="280" r="4"/><circle cx="250" cy="384" r="4"/><circle cx="980" cy="380" r="4"/></g>
-</svg>
-<span class="kick">AI Operations · n8n demos</span>
-<h1>Workflows that catch the work before it slips.</h1>
-<p class="lead">Three operations demos for tech teams and SMEs: speed-to-lead, no-show recovery, and a weekly report. Sample data, a person in the loop, and an alert when a step fails.</p>
-<a class="cta" href="#demos">See the three demos →</a>
-</div></section>
-
-<section class="band alt c" id="demos"><div class="in">
-<h2>Three operational bottlenecks.</h2>
-<p class="lead">Real n8n canvas, real output from the test runs. Built in my n8n Cloud and run with sample data on 14 December 2026. None has been delivered to a client yet.</p>
-
-<article class="demo" style="--c:#ea4335">
- <div class="dh"><span class="tag">DEMO · NOT A CLIENT BUILD</span><h3>Speed-to-lead</h3><p class="pb">A form lead arrives at 9 pm. By morning it has already written to two other teams.</p></div>
- <figure class="canvas"><div class="sc"><img src="../assets/case-studies/12-n8n-speed-to-lead-canvas.jpg" alt="Speed-to-lead workflow on the real n8n canvas" loading="lazy"></div><figcaption>The workflow in n8n.<span class="sw"> Swipe to see every node.</span></figcaption></figure>
- <div class="dg"><ol class="steps"><li><b>Intake</b> <span>bad email gets a 422, a good one gets 200 at once</span></li><li><b>Qualify</b> <span>skips repeat submissions; AI reads intent and urgency; rules give a 0–100 score</span></li><li><b>Route</b> <span>hot: HubSpot, Slack alert and a booking email · warm: nurture sheet · cold: logged</span></li><li><b>Errors</b> <span>if the CRM fails, #ops-alerts hears about it</span></li></ol>
- <figure class="out"><picture><source media="(max-width:760px)" srcset="../assets/case-studies/12-n8n-speed-to-lead-output-mobile.jpg"><img src="../assets/case-studies/12-n8n-speed-to-lead-output.jpg" alt="Output of the Speed-to-lead test run" loading="lazy"></picture><figcaption>What the test run produced.</figcaption></figure></div>
- <ul class="kpi"><li><b>17 nodes</b><span>in n8n</span></li><li><b>3.0 s for 4 test forms</b><span>test run</span></li><li><b>~5 min per lead</b><span>time saved, estimate</span></li></ul>
- <p class="res"><a href="https://github.com/matteotascone/matteo-ai-portfolio/blob/main/case-studies/12-n8n-speed-to-lead.md">Full write-up →</a></p>
-</article>
-
-<article class="demo" style="--c:#fbbc04">
- <div class="dh"><span class="tag">DEMO · NOT A CLIENT BUILD</span><h3>No-show recovery</h3><p class="pb">A client misses the appointment. Everyone means to call. Nobody does.</p></div>
- <figure class="canvas"><div class="sc"><img src="../assets/case-studies/13-n8n-no-show-recovery-canvas.jpg" alt="No-show recovery workflow on the real n8n canvas" loading="lazy"></div><figcaption>The workflow in n8n.<span class="sw"> Swipe to see every node.</span></figcaption></figure>
- <div class="dg"><ol class="steps"><li><b>Find</b> <span>bookings still open 15–180 min after start; never the same one twice</span></li><li><b>Write</b> <span>AI writes a kind SMS and email with the next free slots</span></li><li><b>Send</b> <span>SMS first; if it fails, or there is no number, email</span></li><li><b>Log</b> <span>marked as contacted, follow-up in 2 days</span></li></ol>
- <figure class="out"><picture><source media="(max-width:760px)" srcset="../assets/case-studies/13-n8n-no-show-recovery-output-mobile.jpg"><img src="../assets/case-studies/13-n8n-no-show-recovery-output.jpg" alt="Output of the No-show recovery test run" loading="lazy"></picture><figcaption>What the test run produced.</figcaption></figure></div>
- <ul class="kpi"><li><b>11 nodes</b><span>in n8n</span></li><li><b>3.6 s for 4 test bookings</b><span>test run</span></li><li><b>~10 min per no-show</b><span>time saved, estimate</span></li></ul>
- <p class="res"><a href="https://github.com/matteotascone/matteo-ai-portfolio/blob/main/case-studies/13-n8n-no-show-recovery.md">Full write-up →</a></p>
-</article>
-
-<article class="demo" style="--c:#4285f4">
- <div class="dh"><span class="tag">DEMO · NOT A CLIENT BUILD</span><h3>Weekly client report</h3><p class="pb">Friday afternoon goes on copying numbers into slides, one client at a time.</p></div>
- <figure class="canvas"><div class="sc"><img src="../assets/case-studies/14-n8n-weekly-client-report-canvas.jpg" alt="Weekly client report workflow on the real n8n canvas" loading="lazy"></div><figcaption>The workflow in n8n.<span class="sw"> Swipe to see every node.</span></figcaption></figure>
- <div class="dg"><ol class="steps"><li><b>Numbers</b> <span>14 days of KPIs, this week against last week, drops flagged</span></li><li><b>Write</b> <span>AI writes headline, win, watch and next step; branded HTML email</span></li><li><b>Deliver</b> <span>each client gets the email; failed sends alert #ops-alerts</span></li><li><b>Warn</b> <span>an off-track client pings the account manager on Slack</span></li></ol>
- <figure class="out"><picture><source media="(max-width:760px)" srcset="../assets/case-studies/14-n8n-weekly-client-report-output-mobile.jpg"><img src="../assets/case-studies/14-n8n-weekly-client-report-output.jpg" alt="Output of the Weekly client report test run" loading="lazy"></picture><figcaption>What the test run produced.</figcaption></figure></div>
- <ul class="kpi"><li><b>10 nodes</b><span>in n8n</span></li><li><b>2.4 s for 2 test clients</b><span>test run</span></li><li><b>~30 min per client a week</b><span>time saved, estimate</span></li></ul>
- <p class="res"><a href="https://github.com/matteotascone/matteo-ai-portfolio/blob/main/case-studies/14-n8n-weekly-client-report.md">Full write-up →</a></p>
-</article>
-
-</div></section>
-
-<section class="band c"><div class="in">
-<h2>How it works.</h2>
-<ol class="mt">
- <li style="--c:#ea4335"><i></i><b>Intake &amp; audit</b><span>Map leads, bookings and reports, then score the 80/20</span></li>
- <li style="--c:#fbbc04"><i></i><b>Prototype</b><span>A working n8n flow on sample data</span></li>
- <li style="--c:#34a853"><i></i><b>Human QA</b><span>A person signs off before anything goes live</span></li>
- <li style="--c:#4285f4"><i></i><b>Alerts</b><span>A failed step names itself and the reason</span></li>
-</ol>
-</div></section>
-
-<section class="band black c" id="start"><div class="in">
-<h2>Controls, reliability, and ROI you can transfer.</h2>
-<p class="lead">The same three patterns apply to a tech ops team or an SME: catch the lead, recover the missed slot, and put the weekly numbers in front of the person who can act.</p>
-<div class="price">
- <div class="pk"><h3>Human in the loop</h3><div class="pr">Approve</div><ul><li>A person signs off before a live send</li><li>Hot leads, no-shows and off-track reports are routed, not guessed</li><li>Sample data on every demo shown here</li></ul></div>
- <div class="pk main"><h3>Estimated time back</h3><div class="pr">Estimates</div><ul><li>~5 min per lead, speed-to-lead</li><li>~10 min per no-show</li><li>~30 min per weekly report</li></ul></div>
-</div>
-<p class="other">These time figures are estimates from the write-ups, not measured client results. No client uses these workflows yet.</p>
-<a class="cta light" href="https://github.com/matteotascone/matteo-ai-portfolio">Open the portfolio on GitHub</a>
-</div></section>
-
-<section class="band alt"><div class="in">
-<p class="note">A straight answer: <b>these are demo builds, not client results.</b> I will not quote numbers I have not measured. When the first live deployment has real figures, they go here, with permission.</p>
-</div></section>
-
-<footer>Matteo Tascone · AI Operations &amp; Automation · <a href="../">Portfolio</a> · <a href="mailto:mtascone92@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/matteo-tascone">LinkedIn</a> · <a href="https://github.com/matteotascone">GitHub</a> · <a href="https://github.com/matteotascone/matteo-ai-portfolio">Full portfolio on GitHub</a></footer>
-</body></html>
+  <figure>
+    <a href="../assets/case-studies/14-n8n-weekly-client-report-canvas.jpg" aria-label="Ingrandisci · Apri il diagramma a dimensione intera">
+      <picture><img src="../assets/case-studies/14-n8n-weekly-client-report-canvas.jpg" alt="Apri il diagramma a dimensione intera" loading="lazy"></picture>
+    </a>
+    <figcaption>Apri il diagramma a dimensione intera</figcaption>
+  </figure>
+      <a href="https://github.com/matteotascone/matteo-ai-portfolio/blob/main/case-studies/14-n8n-weekly-client-report.md">Scheda tecnica in inglese</a>
+    </details>
+  </article>
+  <a class="more" href="../work/energy-calculator/index.html">L’esempio del calcolatore energetico <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <h2>Parliamone</h2>
+    <div class="end">
+      <a href="mailto:mtascone92@gmail.com">mtascone92@gmail.com</a>
+      <a href="https://www.linkedin.com/in/matteo-tascone">LinkedIn <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <a href="https://github.com/matteotascone">GitHub <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
