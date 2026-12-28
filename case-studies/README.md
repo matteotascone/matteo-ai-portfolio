@@ -19,12 +19,11 @@ Labels: **Verified** (read from a named source), **Proposed** (a decision or a p
 | 1 | Hospitality Rota | Concept & Research | [Weekly shift and handover system](01-hospitality-rota.md) |
 | 5 | Moto & Scooter Dealership Website | In Progress | [Homepage prototype](05-moto-scooter-dealership.md) |
 | 6 | GMF Auto-Parts & Warehouse | Concept & Research | [Operations concept](06-gmf-auto-parts.md) |
-| 7 | Studio KDP | Live | [Publishing analytics dashboard](07-studio-kdp.md) |
 
 The dealership write-up keeps this note: **The logo was created by the client.**
 
 Live work pages for the December 2026 builds are on the [portfolio site](https://matteotascone.github.io/matteo-ai-portfolio/#work).
 
-Teaching pages, storytelling notes, and unsent Thailand drafts are listed in [ARCHIVE.md](../ARCHIVE.md).
+Teaching pages, storytelling notes, publishing work set aside, and unsent Thailand drafts are listed in [ARCHIVE.md](../ARCHIVE.md).
 
 [← Portfolio](../README.md)

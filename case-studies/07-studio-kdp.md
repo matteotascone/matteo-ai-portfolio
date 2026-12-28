@@ -1,12 +1,14 @@
 # Studio KDP
 
-**Amazon KDP analytics dashboard and kit, for my own publishing**
+**Archived publishing analytics notes**
 
-**Status:** Live
+**Status:** Archived from the public portfolio
 
-![Live](https://img.shields.io/badge/Live-166534)
+[← Archive](../ARCHIVE.md)
 
-[← All projects](../README.md)
+## Note
+
+This write-up is kept for reference. It is not part of the public AI Operations portfolio, and it is not linked from the home page, the public README, or the case-study index.
 
 ## Lived-experience context
 
@@ -42,4 +44,4 @@ The source is private and not in this repository.
 
 *Studio KDP, demo fixture. The red banner says the data is invented for offline testing (`DATI DEMO — Fixture interamente inventata per collaudo offline`). A missing figure is labelled `dato assente`, which the dashboard treats as missing rather than as zero.*
 
-[← All projects](../README.md)
+[← Archive](../ARCHIVE.md)

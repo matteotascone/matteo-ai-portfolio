@@ -4,7 +4,9 @@
 
 AI Operations, Process Analysis, Problem Solving and Automation Builder in Milan. I map operational bottlenecks, score the 80/20 of a process, and build n8n and web tools with human-in-the-loop controls, error alerts, and figures that can be checked.
 
-The work is aimed at tech teams, SMEs (PMI), and hiring managers who need someone who can read a messy workflow and leave a reliable system behind.
+The work is aimed at tech teams, SMEs (PMI), and hiring managers who need someone who can read a messy workflow and leave a reliable system behind. The same profile is aimed at AI, analysis, problem solving, Customer Success, onboarding, and training roles.
+
+I teach Italian on Preply. Twelve years in hospitality, including supervisor and manager work, sit behind the process analysis.
 
 Prototypes and demos use sample data. No client names, no client data. Time-saved figures on the n8n demos are **estimates**, not measured client results.
 
@@ -52,13 +54,11 @@ Live work pages, each with a problem, the build, the numbers, how it was checked
 - [Landing page](https://matteotascone.github.io/matteo-ai-portfolio/work/landing-page/) — demo company; score 7.1 → 8.4 after one checked round
 - [Clinic redesign](https://matteotascone.github.io/matteo-ai-portfolio/work/clinic-concept/) — concept; no real clinic data
 - [Restaurant photo tool](https://matteotascone.github.io/matteo-ai-portfolio/work/instagram-app/) — prototype; invented restaurant, sample photos
-- [Book cover test](https://matteotascone.github.io/matteo-ai-portfolio/work/kdp-cover/) — cover checked at phone size, blurred, next to best sellers
 
 Operations and web write-ups that stay in the case-study index:
 
 - [GMF Auto-Parts & Warehouse](case-studies/06-gmf-auto-parts.md) — concept; still research until a dealer confirms the pain
 - [Moto & Scooter Dealership Website](case-studies/05-moto-scooter-dealership.md) — homepage prototype. **The logo was created by the client.**
-- [Studio KDP](case-studies/07-studio-kdp.md) — analytics dashboard for reconciling publishing reports by hand
 
 [All public write-ups](case-studies/README.md) · [Archived notes](ARCHIVE.md)
 
