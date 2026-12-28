@@ -29,66 +29,17 @@
     <h1>Customer Success<br>&amp; CRM onboarding</h1>
     <p>I’m looking for a role where I can meet customers on site, configure a CRM with a team and train the people who will use it. My projects use process analysis and AI to solve everyday problems.</p>
     <div class="actions">
-      <a class="button yellow" href="#crm">Try the CRM demo <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+      <a class="button yellow" href="crm/index.html">Try the CRM demo <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
       <a class="textLink" href="#cases">More projects</a>
     </div>
   </div>
   <img class="poster" fetchpriority="high" src="assets/milano.jpg" width="1536" height="1024" alt="A yellow tram by Milan Cathedral and a helicopter above the city">
 </section>
 <section class="band" id="work">
-  <div class="wrap lab" id="crm">
-    <div>
-      <div class="label"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v15q0 2 2 2h10M6 12h12"/><rect x="3" y="2" width="6" height="5" rx="1" fill="white"/><circle cx="18" cy="12" r="3" fill="white"/><circle cx="18" cy="20" r="3" fill="white"/></svg>Interactive demo</div>
-      <h2>Who calls the customer back?</h2>
-      <p>A quote request lands in a shared inbox at the end of a shift. How does the next shift know if someone has already replied?</p>
-      <p>I’d ask the team who owns the enquiry, when to follow up and what to do if it arrives twice. Try turning those answers into a CRM rule.</p>
-      <p class="note">Simulation with sample data. No connected CRM or outgoing messages.</p>
-    </div>
-    <div class="panel">
-      <div class="panelTop"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6V3h8v3M2 11q10 6 20 0M12 12v4"/><rect x="2" y="6" width="20" height="15" rx="3"/></svg> CRM setup
-        <button id="reset" type="button"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></svg>Reset</button>
-      </div>
-      <div class="fields">
-        <label>Assign to
-          <select id="owner">
-            <option>Sales team</option>
-            <option>Shift lead</option>
-          </select>
-        </label>
-        <label>First contact
-          <select id="delay">
-            <option value="1">Within 1 hour</option>
-            <option value="3">Within 3 hours</option>
-          </select>
-        </label>
-      </div>
-      <div class="record">
-        <b>Enquiry #104 · 15:00</b>
-        <p>“Could I get a quote for a meeting room for 20 people?”</p>
-      </div>
-      <p id="result" role="status">New · Sales team · Contact by 16:00</p>
-      <div class="actions">
-        <button type="button" class="button" id="accept">Take ownership</button>
-        <button type="button" class="button alt" id="duplicate" style="display:none">Simulate duplicate</button>
-      </div>
-      <div id="feedback" role="status"></div>
-      <noscript>Enable JavaScript for the controls or read the exercise below.</noscript>
-    </div>
-    <div class="guide" id="how">
-      <details>
-        <summary>How I’d train the team</summary>
-        <p>I’d demonstrate assignment, then hand the keyboard to a colleague. Set the shift lead as owner and allow one hour. Who needs to respond by 16:00? What if the customer writes again?</p>
-        <p>Shift handover exercise. Take ownership, simulate a duplicate and log a reply. The next person should find a single record with the owner, deadline and current status.</p>
-      </details>
-      <details>
-        <summary>What I’d check after a week</summary>
-        <p>With the team lead I’d compare enquiries that have both an owner and a deadline with all unique enquiries. I’d review overdue replies separately to distinguish setup gaps from workload issues.</p>
-        <p>If a record has no owner, I’d ask the team to replay that handover and adjust the rule before rolling it out. These are proposed checks.</p>
-      </details>
-    </div>
-  </div>
-</section>
-<script src="assets/crm.js" defer></script>
+<div class="wrap lab" id="crm">
+<div><h2>From quote to event</h2><p>Explore a fictional events company in Milan. Track deals, record conversations and assign tasks. The demo is in Italian and saves changes in your browser.</p></div>
+<div class="panel" id="how"><h3>Spazio CRM</h3><p>Open Arco Studio’s workshop, log a call and confirm the deal. Check the handover task, then review overdue work with the team.</p><a class="button" href="crm/index.html">Open Spazio CRM</a></div>
+</div></section>
 <section class="wrap section" id="cases">
   <h2>AI and process analysis</h2>
   <div class="projects">

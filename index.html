@@ -29,66 +29,17 @@
     <h1>Customer Success<br>e onboarding CRM</h1>
     <p>Cerco un ruolo sul campo, a contatto con le aziende clienti, per configurare il CRM con il team e formare chi lo userà. Nei miei progetti uso l’analisi dei processi e l’AI per risolvere problemi operativi.</p>
     <div class="actions">
-      <a class="button yellow" href="#crm">Prova la demo CRM <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+      <a class="button yellow" href="crm/index.html">Prova la demo CRM <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
       <a class="textLink" href="#cases">Altri progetti</a>
     </div>
   </div>
   <img class="poster" fetchpriority="high" src="assets/milano.jpg" width="1536" height="1024" alt="Un tram giallo davanti al Duomo di Milano e un elicottero sopra la città">
 </section>
 <section class="band" id="work">
-  <div class="wrap lab" id="crm">
-    <div>
-      <div class="label"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v15q0 2 2 2h10M6 12h12"/><rect x="3" y="2" width="6" height="5" rx="1" fill="white"/><circle cx="18" cy="12" r="3" fill="white"/><circle cx="18" cy="20" r="3" fill="white"/></svg>Demo interattiva</div>
-      <h2>Chi richiama il cliente?</h2>
-      <p>A fine turno arriva una richiesta di preventivo. Il turno successivo la trova in una casella condivisa. Come si capisce se qualcuno ha già risposto?</p>
-      <p>Chiederei al team chi prende in carico la richiesta, entro quando e cosa fare se arriva due volte. Prova a tradurre queste risposte in una regola CRM.</p>
-      <p class="note">Simulazione con dati fittizi. Nessun CRM collegato, nessun invio.</p>
-    </div>
-    <div class="panel">
-      <div class="panelTop"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6V3h8v3M2 11q10 6 20 0M12 12v4"/><rect x="2" y="6" width="20" height="15" rx="3"/></svg> Configurazione CRM
-        <button id="reset" type="button"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></svg>Ricomincia</button>
-      </div>
-      <div class="fields">
-        <label>Assegna a
-          <select id="owner">
-            <option>Team vendite</option>
-            <option>Referente di turno</option>
-          </select>
-        </label>
-        <label>Primo contatto
-          <select id="delay">
-            <option value="1">Entro 1 ora</option>
-            <option value="3">Entro 3 ore</option>
-          </select>
-        </label>
-      </div>
-      <div class="record">
-        <b>Richiesta #104 · 15:00</b>
-        <p>«Vorrei un preventivo per una sala da 20 persone.»</p>
-      </div>
-      <p id="result" role="status">Nuova · Team vendite · Da contattare entro le 16:00</p>
-      <div class="actions">
-        <button type="button" class="button" id="accept">Prendi in carico</button>
-        <button type="button" class="button alt" id="duplicate" style="display:none">Simula duplicato</button>
-      </div>
-      <div id="feedback" role="status"></div>
-      <noscript>Per provare i comandi serve JavaScript. Puoi leggere l’esercizio qui sotto.</noscript>
-    </div>
-    <div class="guide" id="how">
-      <details>
-        <summary>Come formerei il team</summary>
-        <p>Mostro come assegnare la richiesta. Poi lascio la tastiera a un collega e gli chiedo di impostare il referente di turno e un’ora di tempo. Chi deve rispondere entro le 16? Cosa succede se il cliente scrive di nuovo?</p>
-        <p>Prova pratica per il cambio turno. Prendi in carico la richiesta, prova cosa succede se il cliente scrive di nuovo e segna la richiesta come già gestita. Il collega deve ritrovare una sola scheda con responsabile, scadenza e stato aggiornato.</p>
-      </details>
-      <details>
-        <summary>Cosa verificherei dopo una settimana</summary>
-        <p>Con il referente confronterei le richieste con responsabile e scadenza con il totale delle richieste uniche. Guarderei a parte quelle scadute senza risposta, per distinguere una configurazione incompleta da un problema di carico.</p>
-        <p>Se una scheda resta senza responsabile, chiederei al team di rifare il passaggio e correggerei la regola prima di estenderla. Sono criteri di verifica proposti.</p>
-      </details>
-    </div>
-  </div>
-</section>
-<script src="assets/crm.js" defer></script>
+<div class="wrap lab" id="crm">
+<div><h2>Dal preventivo all’evento</h2><p>Un team di Milano gestisce richieste di sale, preventivi e conferme. Prova il CRM con dati fittizi. Le modifiche restano nel browser e non parte nessun messaggio.</p></div>
+<div class="panel" id="how"><h3>Spazio CRM</h3><p>Apri il workshop di Arco Studio, registra una telefonata e conferma la trattativa. Verifica il passaggio al team operativo e controlla le attività scadute con i colleghi.</p><a class="button" href="crm/index.html">Apri Spazio CRM</a></div>
+</div></section>
 <section class="wrap section" id="cases">
   <h2>AI e analisi dei processi</h2>
   <div class="projects">

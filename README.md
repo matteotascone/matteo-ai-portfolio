@@ -8,9 +8,7 @@ Ho lavorato tre anni come Bid & Proposal Specialist in Leonardo Helicopters su o
 
 ## Una prova di onboarding
 
-[Prova la simulazione CRM](https://matteotascone.github.io/matteo-ai-portfolio/#crm). Al cambio turno arriva una richiesta di preventivo per una sala. Scegli chi deve rispondere ed entro quando. Simula un duplicato e lascia al turno successivo una sola scheda aggiornata.
-
-L’esercizio usa dati fittizi e funziona nel browser, senza collegamenti a CRM o invii. La [guida per il team](https://matteotascone.github.io/matteo-ai-portfolio/#how) propone una prova in autonomia e un controllo dell’adozione dopo una settimana.
+[Apri Spazio CRM](https://matteotascone.github.io/matteo-ai-portfolio/crm/index.html). Crea una trattativa, registra la telefonata con il referente e pianifica il prossimo passo. Alla conferma, il CRM genera un’attività per il passaggio al team operativo. La demo usa dati fittizi e salva le modifiche nel browser.
 
 ## Altri progetti
 

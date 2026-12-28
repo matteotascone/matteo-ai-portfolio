@@ -2,7 +2,7 @@
 
 ## Onboarding e assistenza
 
-- [Simulazione CRM](https://matteotascone.github.io/matteo-ai-portfolio/#crm) con dati fittizi, esercizio per il cambio turno e verifica dell’adozione proposta.
+- [Simulazione CRM](https://matteotascone.github.io/matteo-ai-portfolio/crm/index.html) con dati fittizi, trattative, attività e storico dei contatti.
 - [Approvazione delle bozze AI](https://matteotascone.github.io/matteo-ai-portfolio/work/approval-automation/) con test di approvazione, modifica ed errore.
 - [Assistente con fonti](https://matteotascone.github.io/matteo-ai-portfolio/work/ai-assistant/) in versione demo.
 
