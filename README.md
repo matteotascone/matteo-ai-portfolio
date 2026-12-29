@@ -4,7 +4,7 @@
 
 Cerco un ruolo a Milano e dintorni in cui lavorare in team a contatto con le aziende clienti. Mi interessano l’implementazione di CRM e software SaaS, la formazione degli utenti e l’uso dell’AI per analizzare e risolvere problemi operativi.
 
-Ho lavorato tre anni come Bid & Proposal Specialist in Leonardo Helicopters su offerte internazionali. Ho dodici anni di esperienza nell’ospitalità, anche come supervisore e manager. Insegno italiano su Preply. Sono madrelingua italiano con un ottimo inglese, maturato in 7 anni di lavoro a Londra.
+Ho lavorato tre anni come Bid & Proposal Specialist in Leonardo Helicopters su offerte internazionali. Prima ho lavorato tre anni in G.M.F. Autoricambi, tra magazzino e vendita, e sette anni nell’ospitalità a Londra. Ho lavorato anche in Scozia, in Australia e in Italia. Insegno italiano su Preply. Sono madrelingua italiano con un ottimo inglese.
 
 ## Una prova di onboarding
 
